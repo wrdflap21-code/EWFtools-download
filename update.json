@@ -1,11 +1,11 @@
 {
-  "version": "1.4.5",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/b278494f4579cccecfbaca2d9a299246cc4e40ac/EWFtools-Setup.exe",
-  "sha256": "be26ed1cf7f41412968c5681fe9d88754c647d5f18abb6c175b948dc282913f1",
-  "sig": "ZSrn9cHoIox04uJC+puyLN/jS1OrTOiQXoaDNEbf0BNVLNnPfvl+HpZ00VzFsYtRZPjtlT78EabJG009azHuog==",
+  "version": "1.4.6",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/fdae7c69e874c7943c910dd9ce1dceb1b48afc31/EWFtools-Setup.exe",
+  "sha256": "748231d0783e7d0d65ecb3b945069261b994b8ce5bab8e459355735ecfbfcb78",
+  "sig": "R7K/4E6t0aG2YWB30iUPH7vpI95/vQi/4Flmi8X5e2wqudZv6oqnIwfpc7i/aBeZHkbbskjC6eS9xWo+prP16g==",
   "restart": false,
   "notes": {
-    "en": "Parallax: new \"Animate in After\" button. Background and character arrive as 3D layers, with Position, Zoom and Rotation controls in Effect Controls.",
-    "pt": "Parallax: botão novo \"Animar no After\". Fundo e personagem chegam em camadas 3D, com controles de Position, Zoom e Rotation em Effect Controls."
+    "en": "Parallax \"Animate in After\": scenery split into depth layers, camera and null ready to animate, new Point of View and BG Blur controls, and a better character cutout.",
+    "pt": "Parallax \"Animar no After\": cenário separado em camadas de profundidade, câmera e nulo prontos para animar, controles novos Point of View e BG Blur, e recorte melhor do personagem."
   }
 }
