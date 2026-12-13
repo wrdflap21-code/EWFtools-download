@@ -1,11 +1,11 @@
 {
-  "version": "1.5.0",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/b0216f9eb487f935b3e2e2aa41266ed2c9e3c1b6/EWFtools-Setup.exe",
-  "sha256": "6d8c01c8e8486556239f710adca6d0d56939f5f7ec56c5aac9c08794e8faa126",
-  "sig": "2hGC2LTD8jmauZdRz86vgXRHJ3DxJsMO41up/r9c4egou0txOrtbe8uGkZ4kxmT5OnjLj7mjP55XHf6fQQ8yxw==",
+  "version": "1.5.1",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/b2c8e878ed224c4fc42ee0cd6a7f87d729d927aa/EWFtools-Setup.exe",
+  "sha256": "3e8198d138cd41d19e9a328663ec5feeeedd7cfe541e6a0aacdd231a905dc0dc",
+  "sig": "hE/ydpBtnjwQfo3I5Qg9EAJXQLOuvbYdM6UKJ2D7rrYxdqHIbAypL8nFXZsXAxxzIUbdUF+N+tFmMfIin1ZYXg==",
   "restart": false,
   "notes": {
-    "en": "New: a welcome screen (language, folders, tools and a short tutorial), a compact two-column Home and Spanish.",
-    "pt": "Novo: tela de boas-vindas (idioma, pastas, ferramentas e um tutorial curto), home compacta em duas colunas e espanhol."
+    "en": "Step-by-step help: the first time you open each tab, a small box walks you through it. See it again in Settings > Tutorial.",
+    "pt": "Passo a passo: na primeira vez em cada aba, uma caixinha te guia. Para rever, Ajustes > Tutorial."
   }
 }
