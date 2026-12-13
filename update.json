@@ -1,11 +1,11 @@
 {
-  "version": "1.3.0",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/main/EWFtools-Setup.exe?v=1.3.0",
-  "sha256": "dfab0cd3d761554c87fb75875fff752fb50752fc855661968f86e96147705e61",
-  "sig": "Omd4wdU6EK86kff+nq9w4xOgmRiPgU05c6Brxqs4BTV+QKSHsn1Si8Cos2g/i1A+XXqnCbRaqZ9KpHTtiFGJig==",
+  "version": "1.4.0",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/main/EWFtools-Setup.exe?v=1.4.0",
+  "sha256": "20d23db8888183d3293b80810c67b0dced9a18c8c4947c315eb21c0b96eb71fb",
+  "sig": "9euLC0bcN0VW3LE+LxIBDx2JgEX7mfJ02x29GatyeSw5q5gIqwPfoAKXAZY0cPRfoBImkDXLGpMrGaExrTHqlA==",
   "restart": false,
   "notes": {
-    "en": "Relight now has manga shadows (flat tone and screentone), works on still images and compositions, and no longer freezes Time Remap clips.",
-    "pt": "O Relight agora tem sombra de mangá (tom chapado e retícula), funciona em imagens e composições e não congela mais clipes com Time Remap."
+    "en": "New Parallax tab next to Relight: rebuilds the background behind the character and moves a virtual camera. To use it, run the installer once to download its models (about 300 MB). The normal map view was removed.",
+    "pt": "Nova aba Parallax ao lado do Relight: reconstrói o fundo atrás do personagem e move uma câmera virtual. Para usar, rode o instalador uma vez para baixar os modelos (cerca de 300 MB). A vista do normal map saiu."
   }
 }
