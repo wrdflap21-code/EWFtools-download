@@ -1,11 +1,11 @@
 {
-  "version": "1.4.7",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/a6d6cea876dd6846d44f6844832f925b3d85ca50/EWFtools-Setup.exe",
-  "sha256": "4862f68f8675fb09148d567cd899bea4fe3fe331d69f1a1113745f161cc6354b",
-  "sig": "lbGwScHhHVqqDxRN0LtIbgOHP3efgasllhQd033ul4l9SWs4AZRPAdEnOJdlv+/x78M2ZE2Vwb8VTi2i+JLZ1w==",
+  "version": "1.4.8",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/dc24bf26132b8d83fe91fee481ac1ce5cd4c6b7d/EWFtools-Setup.exe",
+  "sha256": "a41a4410b563490c87007e86bbaab51226223e742ea2e5d092a97488f8ad6a8a",
+  "sig": "vPq863TBFubXTTV9keXoFABb0yez5dKWnK2JTa1EbRNKJWZ0LpOyE6gPaMyaX8pwnoqc4uPZ1k/dEsAGxwrJGQ==",
   "restart": false,
   "notes": {
-    "en": "Parallax: the arrow next to \"Animate in After\" now lets you get one composition or loose layers in your timeline. Motion Tile removed, and the camera Zoom can be edited directly.",
-    "pt": "Parallax: a setinha do \"Animar no After\" deixa escolher entre uma composição ou camadas soltas na timeline. Sem Motion Tile, e o Zoom da câmera pode ser mexido direto."
+    "en": "Parallax: new Cutouts view showing each layer, Character Position (X, Y, Z) control in After, no autoplay, and fewer side menus. Relight and Parallax: side panels now close only with the new X.",
+    "pt": "Parallax: vista nova de Recortes mostrando cada camada, controle Character Position (X, Y, Z) no After, sem play automático e menos menus. Relight e Parallax: as abinhas agora só fecham no X."
   }
 }
