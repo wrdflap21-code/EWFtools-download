@@ -1,0 +1,10 @@
+{
+  "version": "1.1.1",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/main/EWFtools-Setup.exe?v=1.1.1",
+  "sha256": "4d89afa798904bb82cc8b6b8890b92e24e320b433b0a3f5279ae9601c254d6a8",
+  "sig": "RVG//0qHF6eR9DY0MbXplPhtCD1mv70hjGvuV2Voi/Q3H9bdt8bgjUhrVzvt7u9hTqayOS829oXDXRDu8oN6UA==",
+  "notes": {
+    "en": "Test update: English by default, language option and automatic updates.",
+    "pt": "Atualização de teste: inglês por padrão, escolha de idioma e atualização automática."
+  }
+}
