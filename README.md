@@ -40,7 +40,7 @@ EWFtools is a panel for After Effects, made for anime clips. Available in **Engl
 
 ## Updates
 
-From version 1.1 on, the panel tells you when a new version is out. Click **Update**, then restart After Effects. Your models and key stay as they are.
+From version 1.1 on, the panel tells you when a new version is out. Click **Update** and the panel reloads by itself on the new version. Your models and key stay as they are.
 
 ## License
 
