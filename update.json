@@ -1,11 +1,11 @@
 {
-  "version": "1.5.2",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/52f94301629ed597f27b841b3c7ae8ae6c057f18/EWFtools-Setup.exe",
-  "sha256": "aeb486e2f5ee13c50c4dea89e78fc6650c58bd600989f785c946895cbb30e50f",
-  "sig": "ZiJaGTct1eFNZRNBtmYVPiuFqvImgNe88xXGWIhKn3fnmZNOKtMFBp+hIyzMxZjuwzd5xwNsR/AHaq9nqQLang==",
+  "version": "1.6.0",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/1930a07ecd8585dea488dfd1526ccefdf3064fb7/EWFtools-Setup.exe",
+  "sha256": "9c27acb2989348364e4493b04038ff965354d9df31b4ae95a29ecb526bcf6602",
+  "sig": "xy/M1Uosu6NfnsdvJgvxjiacgAY6HHbiBDSLt10PrBtSgiE5L57AujTa9TeASZcyUz1+ZKMhPjYy/NJy0ZP/vA==",
   "restart": false,
   "notes": {
-    "en": "Parallax: the sky is now separated on its own, and scenes like alleys get depth layers automatically.",
-    "pt": "Parallax: agora separa o céu sozinho e cria camadas de profundidade em cenas como becos."
+    "en": "Parallax on still images now separates whole objects (front bars, characters, furniture, buildings with poles and wires, sky) and can erase titles and text. Already installed? Run EWFtools-Setup again with Relight checked to download the new models (about 1.8 GB, NVIDIA).",
+    "pt": "Parallax em imagem parada agora separa objetos inteiros (grade na frente, personagens, móveis, prédios com postes e fios, céu) e pode apagar título e texto. Já tem instalado? Rode o EWFtools-Setup de novo com o Relight marcado para baixar os modelos novos (cerca de 1,8 GB, NVIDIA)."
   }
 }
