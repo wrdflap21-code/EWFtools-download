@@ -17,6 +17,8 @@ The installer downloads these components from their authors' own addresses. Each
 | LaMa (advimman), TorchScript build from Sanster/models | Parallax background | Apache-2.0 |
 | Depth Anything V2 Small | Parallax depth | Apache-2.0 |
 | DINOv2 (Meta), code included in the panel | Parallax depth | Apache-2.0 |
+| Grounding DINO base (IDEA-Research) | Parallax: finds objects by name | Apache-2.0 |
+| SAM 2.1 hiera large (Meta) | Parallax: cuts objects out | Apache-2.0 |
 
 **Powered by Stability AI.** The Community License allows commercial use of Stable Video Diffusion for those
 with less than US$ 1 million in yearly revenue, after registering at https://stability.ai/license.
