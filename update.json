@@ -1,11 +1,11 @@
 {
-  "version": "1.4.8",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/dc24bf26132b8d83fe91fee481ac1ce5cd4c6b7d/EWFtools-Setup.exe",
-  "sha256": "a41a4410b563490c87007e86bbaab51226223e742ea2e5d092a97488f8ad6a8a",
-  "sig": "vPq863TBFubXTTV9keXoFABb0yez5dKWnK2JTa1EbRNKJWZ0LpOyE6gPaMyaX8pwnoqc4uPZ1k/dEsAGxwrJGQ==",
+  "version": "1.4.9",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/c6ac2e923edac5cd6f13f006c23e9a12c83fa697/EWFtools-Setup.exe",
+  "sha256": "0966f13758def82b83f7b304895bb7d103ad079757e887a0d2ea69ea18404e52",
+  "sig": "kikj5SEnUkdwofYLWlI3t75Q0Pk9xTGx6MVkTQtDAUyzWGv3T1Ih8T1Ro68DPbB1kB/NxmKpS1SNzOxakcNvYQ==",
   "restart": false,
   "notes": {
-    "en": "Parallax: new Cutouts view showing each layer, Character Position (X, Y, Z) control in After, no autoplay, and fewer side menus. Relight and Parallax: side panels now close only with the new X.",
-    "pt": "Parallax: vista nova de Recortes mostrando cada camada, controle Character Position (X, Y, Z) no After, sem play automático e menos menus. Relight e Parallax: as abinhas agora só fecham no X."
+    "en": "Parallax: simpler tab with a Photoshop-style layers panel (show/hide each layer) and \"Animate in After\" as the main button. \"Apply to clip\" and the in-app animation were removed: the movement is now done in After Effects.",
+    "pt": "Parallax: aba mais simples, com painel de camadas igual ao do Photoshop (mostra/esconde cada uma) e \"Animar no After\" como botão principal. Saíram o \"Aplicar no clip\" e a animação dentro do app: o movimento agora é feito no After."
   }
 }
