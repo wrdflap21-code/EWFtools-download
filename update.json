@@ -1,11 +1,11 @@
 {
-  "version": "1.4.9",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/c6ac2e923edac5cd6f13f006c23e9a12c83fa697/EWFtools-Setup.exe",
-  "sha256": "0966f13758def82b83f7b304895bb7d103ad079757e887a0d2ea69ea18404e52",
-  "sig": "kikj5SEnUkdwofYLWlI3t75Q0Pk9xTGx6MVkTQtDAUyzWGv3T1Ih8T1Ro68DPbB1kB/NxmKpS1SNzOxakcNvYQ==",
+  "version": "1.4.10",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/381196e20c6492f80397ae6e8ed531e51deefa65/EWFtools-Setup.exe",
+  "sha256": "5aa99571f257b40e72f0ac73fc729bb3cb08ddd4c554da54c40ed121d415fce7",
+  "sig": "cVkyuEHgKmHZqgudOM4gF0TZ4+FX/5JaXB6FimJ5bVGJqoF/XD9p7DRaAB1IPBeCtqtHpZ3Lh9ZC5kq1xeEP9A==",
   "restart": false,
   "notes": {
-    "en": "Parallax: simpler tab with a Photoshop-style layers panel (show/hide each layer) and \"Animate in After\" as the main button. \"Apply to clip\" and the in-app animation were removed: the movement is now done in After Effects.",
-    "pt": "Parallax: aba mais simples, com painel de camadas igual ao do Photoshop (mostra/esconde cada uma) e \"Animar no After\" como botão principal. Saíram o \"Aplicar no clip\" e a animação dentro do app: o movimento agora é feito no After."
+    "en": "Relight: better character cutout (dark pieces such as skirts are no longer left out). Prepared clips are prepared again once.",
+    "pt": "Relight: recorte do personagem melhor (peças escuras, como saias, não ficam mais de fora). Os clips já preparados são preparados de novo uma vez."
   }
 }
