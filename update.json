@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/main/EWFtools-Setup.exe?v=1.4.0",
-  "sha256": "20d23db8888183d3293b80810c67b0dced9a18c8c4947c315eb21c0b96eb71fb",
-  "sig": "9euLC0bcN0VW3LE+LxIBDx2JgEX7mfJ02x29GatyeSw5q5gIqwPfoAKXAZY0cPRfoBImkDXLGpMrGaExrTHqlA==",
+  "version": "1.4.1",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/main/EWFtools-Setup.exe?v=1.4.1",
+  "sha256": "f7e63b59acf146dc9ffcf1f6b5546d00d0e54f5371f898912631d3f731551a10",
+  "sig": "7e4F4OtkJNlPbw0SMVO6+FqOHy5gIKMG1TO7U3helHl7ddvMjE5NK9t/7SrK6vt+Wlx5SlxSwd0TRXCdbdulIw==",
   "restart": false,
   "notes": {
-    "en": "New Parallax tab next to Relight: rebuilds the background behind the character and moves a virtual camera. To use it, run the installer once to download its models (about 300 MB). The normal map view was removed.",
-    "pt": "Nova aba Parallax ao lado do Relight: reconstrói o fundo atrás do personagem e move uma câmera virtual. Para usar, rode o instalador uma vez para baixar os modelos (cerca de 300 MB). A vista do normal map saiu."
+    "en": "Parallax is now a tool in the panel, with camera Position, Rotation and keyframes. AMD RX 7800 XT can now use Max interpolation (GMFSS): download the installer again.",
+    "pt": "O Parallax agora é uma ferramenta no painel, com Position, Rotation e keyframes da câmera. A AMD RX 7800 XT já pode usar a interpolação Máxima (GMFSS): baixe o instalador de novo."
   }
 }
