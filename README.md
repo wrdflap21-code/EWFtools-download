@@ -38,6 +38,8 @@ EWFtools is a panel for After Effects, made for anime clips. Available in **Engl
 2. Buy a key at [ko-fi.com/flapwrd](https://ko-fi.com/flapwrd) and send the PC code with your purchase.
 3. Paste the key you receive and click **Activate**.
 
+The key is tied to your PC and keeps working after you reformat it. Keep it somewhere safe.
+
 ## Updates
 
 From version 1.1 on, the panel tells you when a new version is out. Click **Update** and the panel reloads by itself on the new version. Your models and key stay as they are.

@@ -1,10 +1,11 @@
 {
-  "version": "1.1.2",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/main/EWFtools-Setup.exe?v=1.1.2",
-  "sha256": "83b27b94e70c01b494ddabf31568456c79950bfdf58d4a3aaab0411244097d17",
-  "sig": "4yGn/PiGMaWbHTJp1g0mmFbOmsycOm4Ie58MQi69ikYYL78Eo83dgnp7vi2PxoRFsy/tC+UchvU3v8BTDuyByg==",
+  "version": "1.2.0",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/main/EWFtools-Setup.exe?v=1.2.0",
+  "sha256": "e201103558428cb06d3744324ce8157ca644379690bf1fb544761ce72a3ab3aa",
+  "sig": "MDFYnETmQZpkT7H2K57XZJA/sFNScQ7cGik52iTeLPDt/XyyGOM3cQF9jrIXwEQfh7KzVvT05proLr5W1Q9puA==",
+  "restart": false,
   "notes": {
-    "en": "Updates now apply inside the panel, without restarting After Effects.",
-    "pt": "A atualização agora acontece dentro do painel, sem reiniciar o After Effects."
+    "en": "Your key now keeps working after you reformat your PC, the PC code is easier to find and copy, and the installer shows when it is already up to date.",
+    "pt": "A key agora continua valendo depois de formatar o PC, o código do PC está mais fácil de achar e copiar, e o instalador mostra quando já está atualizado."
   }
 }
