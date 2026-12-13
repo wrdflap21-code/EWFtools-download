@@ -1,11 +1,11 @@
 {
-  "version": "1.5.1",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/b2c8e878ed224c4fc42ee0cd6a7f87d729d927aa/EWFtools-Setup.exe",
-  "sha256": "3e8198d138cd41d19e9a328663ec5feeeedd7cfe541e6a0aacdd231a905dc0dc",
-  "sig": "hE/ydpBtnjwQfo3I5Qg9EAJXQLOuvbYdM6UKJ2D7rrYxdqHIbAypL8nFXZsXAxxzIUbdUF+N+tFmMfIin1ZYXg==",
+  "version": "1.5.2",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/52f94301629ed597f27b841b3c7ae8ae6c057f18/EWFtools-Setup.exe",
+  "sha256": "aeb486e2f5ee13c50c4dea89e78fc6650c58bd600989f785c946895cbb30e50f",
+  "sig": "ZiJaGTct1eFNZRNBtmYVPiuFqvImgNe88xXGWIhKn3fnmZNOKtMFBp+hIyzMxZjuwzd5xwNsR/AHaq9nqQLang==",
   "restart": false,
   "notes": {
-    "en": "Step-by-step help: the first time you open each tab, a small box walks you through it. See it again in Settings > Tutorial.",
-    "pt": "Passo a passo: na primeira vez em cada aba, uma caixinha te guia. Para rever, Ajustes > Tutorial."
+    "en": "Parallax: the sky is now separated on its own, and scenes like alleys get depth layers automatically.",
+    "pt": "Parallax: agora separa o céu sozinho e cria camadas de profundidade em cenas como becos."
   }
 }
