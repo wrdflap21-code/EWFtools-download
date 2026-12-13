@@ -1,11 +1,11 @@
 {
-  "version": "1.4.1",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/main/EWFtools-Setup.exe?v=1.4.1",
-  "sha256": "f7e63b59acf146dc9ffcf1f6b5546d00d0e54f5371f898912631d3f731551a10",
-  "sig": "7e4F4OtkJNlPbw0SMVO6+FqOHy5gIKMG1TO7U3helHl7ddvMjE5NK9t/7SrK6vt+Wlx5SlxSwd0TRXCdbdulIw==",
+  "version": "1.4.2",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/main/EWFtools-Setup.exe?v=1.4.2",
+  "sha256": "c2037c0893ef74c443bcd2044356a25db5b8c83c590c17f953e9a603b5229b10",
+  "sig": "5fs94NxFtWDK4ErDyin8fg0z7CtlIHyu3h5Mn5q4t2Rx2IyV6eLDyKCItpb3YdhFOjabgfKQNulOXGo8eyDEqg==",
   "restart": false,
   "notes": {
-    "en": "Parallax is now a tool in the panel, with camera Position, Rotation and keyframes. AMD RX 7800 XT can now use Max interpolation (GMFSS): download the installer again.",
-    "pt": "O Parallax agora é uma ferramenta no painel, com Position, Rotation e keyframes da câmera. A AMD RX 7800 XT já pode usar a interpolação Máxima (GMFSS): baixe o instalador de novo."
+    "en": "AMD RX: Relight and Parallax can now be installed (experimental, not tested on AMD yet). The installer shows that it is still working while it writes PyTorch: download the installer again.",
+    "pt": "AMD RX: agora dá para instalar o Relight e o Parallax (experimental, ainda não testado em AMD). O instalador mostra que continua trabalhando enquanto grava o PyTorch: baixe o instalador de novo."
   }
 }
