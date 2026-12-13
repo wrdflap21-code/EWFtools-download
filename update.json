@@ -1,11 +1,11 @@
 {
-  "version": "1.4.2",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/main/EWFtools-Setup.exe?v=1.4.2",
-  "sha256": "c2037c0893ef74c443bcd2044356a25db5b8c83c590c17f953e9a603b5229b10",
-  "sig": "5fs94NxFtWDK4ErDyin8fg0z7CtlIHyu3h5Mn5q4t2Rx2IyV6eLDyKCItpb3YdhFOjabgfKQNulOXGo8eyDEqg==",
+  "version": "1.4.3",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/main/EWFtools-Setup.exe?v=1.4.3",
+  "sha256": "631430025244e0f7366beea0623af7d6edb8f77ba1f3ac27b3de20e727d0cf85",
+  "sig": "m1XN0CcW7PMAMzXhClqWrz4Kq9qp3Qy0RcM+H5dIkA45JEPAX48e12SGF5rCnlnqj3omzjQjEFq82FXen1AzUg==",
   "restart": false,
   "notes": {
-    "en": "AMD RX: Relight and Parallax can now be installed (experimental, not tested on AMD yet). The installer shows that it is still working while it writes PyTorch: download the installer again.",
-    "pt": "AMD RX: agora dá para instalar o Relight e o Parallax (experimental, ainda não testado em AMD). O instalador mostra que continua trabalhando enquanto grava o PyTorch: baixe o instalador de novo."
+    "en": "Parallax has a new screen, like Relight, with a timeline. New modes: Layers (nothing stretches) and Depth, plus a Relief control.",
+    "pt": "O Parallax ganhou uma tela nova, igual à do Relight, com linha do tempo. Modos novos: Camadas (nada estica) e Profundidade, além do controle de Relevo."
   }
 }
