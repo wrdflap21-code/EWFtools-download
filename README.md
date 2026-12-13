@@ -6,7 +6,7 @@
   <a href="https://ko-fi.com/flapwrd"><b>Get a Pro key</b></a>
 </p>
 
-EWFtools is a panel for After Effects, made for anime clips. The app interface is currently in **Portuguese**.
+EWFtools is a panel for After Effects, made for anime clips. Available in **English** (default) and **Portuguese**.
 
 ## Free and Pro
 
@@ -29,14 +29,18 @@ EWFtools is a panel for After Effects, made for anime clips. The app interface i
 ## Install
 
 1. Download `EWFtools-Setup.exe` and run it. The installer is not code-signed, so Windows may show "Windows protected your PC": click **More info**, then **Run anyway**.
-2. Choose what to install and click **Instalar**. The models are downloaded from their authors' own addresses.
+2. Choose what to install and click **Install**. The models are downloaded from their authors' own addresses.
 3. Restart After Effects and open **Window > Extensions > EWFtools**.
 
 ## Getting Pro
 
-1. Open the installer or the panel and copy your **PC code** (Ajustes > Key).
+1. Open the installer or the panel and copy your **PC code** (Settings > Key).
 2. Buy a key at [ko-fi.com/flapwrd](https://ko-fi.com/flapwrd) and send the PC code with your purchase.
-3. Paste the key you receive and click **Ativar**.
+3. Paste the key you receive and click **Activate**.
+
+## Updates
+
+From version 1.1 on, the panel tells you when a new version is out. Click **Update**, then restart After Effects. Your models and key stay as they are.
 
 ## License
 
