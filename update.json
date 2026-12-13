@@ -1,11 +1,11 @@
 {
-  "version": "1.4.3",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/main/EWFtools-Setup.exe?v=1.4.3",
-  "sha256": "631430025244e0f7366beea0623af7d6edb8f77ba1f3ac27b3de20e727d0cf85",
-  "sig": "m1XN0CcW7PMAMzXhClqWrz4Kq9qp3Qy0RcM+H5dIkA45JEPAX48e12SGF5rCnlnqj3omzjQjEFq82FXen1AzUg==",
+  "version": "1.4.4",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/main/EWFtools-Setup.exe?v=1.4.4",
+  "sha256": "e42d9931eb466065559b5d8e9828136928a14ec0e3e1f631f938d25e3a1d0eea",
+  "sig": "uIwvBQfJ3W+CX0d9qt4HrCvyaYAVfd0IsaEkDxh9YcUbbwMmvB8R3t4dRLPq/YC9AT1xblmEXQu9vFuXliXFEA==",
   "restart": false,
   "notes": {
-    "en": "Parallax has a new screen, like Relight, with a timeline. New modes: Layers (nothing stretches) and Depth, plus a Relief control.",
-    "pt": "O Parallax ganhou uma tela nova, igual à do Relight, com linha do tempo. Modos novos: Camadas (nada estica) e Profundidade, além do controle de Relevo."
+    "en": "Installer: repairs an AI engine left half installed (\"import cv2\" error in Relight). Download the installer again if you saw that error.",
+    "pt": "Instalador: conserta o motor de IA instalado pela metade (erro \"import cv2\" no Relight). Baixe o instalador de novo se apareceu esse erro."
   }
 }
