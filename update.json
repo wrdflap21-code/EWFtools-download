@@ -1,11 +1,11 @@
 {
-  "version": "1.4.10",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/381196e20c6492f80397ae6e8ed531e51deefa65/EWFtools-Setup.exe",
-  "sha256": "5aa99571f257b40e72f0ac73fc729bb3cb08ddd4c554da54c40ed121d415fce7",
-  "sig": "cVkyuEHgKmHZqgudOM4gF0TZ4+FX/5JaXB6FimJ5bVGJqoF/XD9p7DRaAB1IPBeCtqtHpZ3Lh9ZC5kq1xeEP9A==",
+  "version": "1.5.0",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/b0216f9eb487f935b3e2e2aa41266ed2c9e3c1b6/EWFtools-Setup.exe",
+  "sha256": "6d8c01c8e8486556239f710adca6d0d56939f5f7ec56c5aac9c08794e8faa126",
+  "sig": "2hGC2LTD8jmauZdRz86vgXRHJ3DxJsMO41up/r9c4egou0txOrtbe8uGkZ4kxmT5OnjLj7mjP55XHf6fQQ8yxw==",
   "restart": false,
   "notes": {
-    "en": "Relight: better character cutout (dark pieces such as skirts are no longer left out). Prepared clips are prepared again once.",
-    "pt": "Relight: recorte do personagem melhor (peças escuras, como saias, não ficam mais de fora). Os clips já preparados são preparados de novo uma vez."
+    "en": "New: a welcome screen (language, folders, tools and a short tutorial), a compact two-column Home and Spanish.",
+    "pt": "Novo: tela de boas-vindas (idioma, pastas, ferramentas e um tutorial curto), home compacta em duas colunas e espanhol."
   }
 }
