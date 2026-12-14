@@ -1,11 +1,11 @@
 {
-  "version": "1.6.1",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/e649d61622a8d9c8432c0d9acd46bc9a9adb0342/EWFtools-Setup.exe",
-  "sha256": "529794f705c7b275ce00514b8bb5ccdcfbcd3979867cb77cfd6ce0e084576ac1",
-  "sig": "pJboRa0a+i6syFuy9hmmJ2fCQa9S8FCLOAY4hN/i+q6IkD6GztnbLNqJoHvYIn0CG8ipj4YkkSdlRww2QLFXiQ==",
-  "restart": true,
+  "version": "1.6.2",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/2e7c3c57dd4bf1c71ef980cabc571c08b93deeb6/EWFtools-Setup.exe",
+  "sha256": "2e32027f8533fa9dfd2957720fd50defc1c294ee3b8fa487c04db542fe33bdfc",
+  "sig": "6I30yJRXnY8LeFFDJoUL31BRCYI6AMfb+7nSxT8dENtQkbmSUNqPT3FWfF6BCtlVDrzZGnEnBBzR/S1mKMGJ8A==",
+  "restart": false,
   "notes": {
-    "en": "Faster Parallax on still images and repeated frames, plus a new Quick mode. Dead Frames now starts on Character only and shows a progress window. Time estimates removed: spinner and progress bar only.",
-    "pt": "Parallax mais rápido em imagem parada e em frames repetidos, com novo Modo rápido. O Dead Frames já vem em Só o personagem e mostra uma janela de progresso. Sem previsão de tempo: só a bolinha e a barra."
+    "en": "New Updates screen with the history of every version. The update notice shows up faster and no longer stays on screen after updating. The Dead Frames progress window is now small, without the white bar.",
+    "pt": "Nova tela Atualizações com o histórico de todas as versões. O aviso de atualização aparece mais rápido e não fica mais preso depois de atualizar. A janela de progresso do Dead Frames ficou pequena e sem a barra branca."
   }
 }
