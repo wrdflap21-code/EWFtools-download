@@ -1,11 +1,11 @@
 {
-  "version": "1.6.2",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/2e7c3c57dd4bf1c71ef980cabc571c08b93deeb6/EWFtools-Setup.exe",
-  "sha256": "2e32027f8533fa9dfd2957720fd50defc1c294ee3b8fa487c04db542fe33bdfc",
-  "sig": "6I30yJRXnY8LeFFDJoUL31BRCYI6AMfb+7nSxT8dENtQkbmSUNqPT3FWfF6BCtlVDrzZGnEnBBzR/S1mKMGJ8A==",
+  "version": "1.6.3",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/1be416e40d80a9742be6dd0f6a1e4415e9eb84d7/EWFtools-Setup.exe",
+  "sha256": "8c770f6cca4e4a1a04c849d827d81dfc4fd9d31e976044b040901e747770cd71",
+  "sig": "YAn2YnAgH7qyoNqM5+gyvg4MyJ5QCkD3uuXx6pQs6NUKnFcs0w9Nkwm0t+M7rzcIEOE9KHTDAdRigC1Q7xNTPQ==",
   "restart": false,
   "notes": {
-    "en": "New Updates screen with the history of every version. The update notice shows up faster and no longer stays on screen after updating. The Dead Frames progress window is now small, without the white bar.",
-    "pt": "Nova tela Atualizações com o histórico de todas as versões. O aviso de atualização aparece mais rápido e não fica mais preso depois de atualizar. A janela de progresso do Dead Frames ficou pequena e sem a barra branca."
+    "en": "New Install tab in the panel shows what is missing on each PC. The installer has a What's new screen and can now update itself. Parallax is now listed in the installer with the right size. Cleaner screen design.",
+    "pt": "Nova aba Instalar no painel mostra o que falta em cada PC. O instalador ganhou a tela Novidades e passa a se atualizar sozinho. O Parallax agora aparece no instalador com o tamanho certo. Telas com visual mais limpo."
   }
 }
