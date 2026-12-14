@@ -2,10 +2,11 @@
 
 <p align="center">
   <a href="https://github.com/wrdflap21-code/EWFtools-download/raw/main/EWFtools-Setup.exe"><img src="assets/download.png" alt="Download the EWFtools installer for Windows" width="220"></a>
+  <a href="https://ko-fi.com/flapwrd"><img src="assets/buy-key.png" alt="Buy a Pro key on Ko-fi" width="142"></a>
 </p>
 
 <p align="center">
-  <a href="https://ko-fi.com/flapwrd">Get a Pro key</a> &nbsp;·&nbsp; English, Português, Español &nbsp;·&nbsp; After Effects 2022+
+  English, Português, Español &nbsp;·&nbsp; After Effects 2022+
 </p>
 
 <p align="center">
