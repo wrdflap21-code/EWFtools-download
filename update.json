@@ -1,11 +1,11 @@
 {
-  "version": "1.6.0",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/1930a07ecd8585dea488dfd1526ccefdf3064fb7/EWFtools-Setup.exe",
-  "sha256": "9c27acb2989348364e4493b04038ff965354d9df31b4ae95a29ecb526bcf6602",
-  "sig": "xy/M1Uosu6NfnsdvJgvxjiacgAY6HHbiBDSLt10PrBtSgiE5L57AujTa9TeASZcyUz1+ZKMhPjYy/NJy0ZP/vA==",
-  "restart": false,
+  "version": "1.6.1",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/e649d61622a8d9c8432c0d9acd46bc9a9adb0342/EWFtools-Setup.exe",
+  "sha256": "529794f705c7b275ce00514b8bb5ccdcfbcd3979867cb77cfd6ce0e084576ac1",
+  "sig": "pJboRa0a+i6syFuy9hmmJ2fCQa9S8FCLOAY4hN/i+q6IkD6GztnbLNqJoHvYIn0CG8ipj4YkkSdlRww2QLFXiQ==",
+  "restart": true,
   "notes": {
-    "en": "Parallax on still images now separates whole objects (front bars, characters, furniture, buildings with poles and wires, sky) and can erase titles and text. Already installed? Run EWFtools-Setup again with Relight checked to download the new models (about 1.8 GB, NVIDIA).",
-    "pt": "Parallax em imagem parada agora separa objetos inteiros (grade na frente, personagens, móveis, prédios com postes e fios, céu) e pode apagar título e texto. Já tem instalado? Rode o EWFtools-Setup de novo com o Relight marcado para baixar os modelos novos (cerca de 1,8 GB, NVIDIA)."
+    "en": "Faster Parallax on still images and repeated frames, plus a new Quick mode. Dead Frames now starts on Character only and shows a progress window. Time estimates removed: spinner and progress bar only.",
+    "pt": "Parallax mais rápido em imagem parada e em frames repetidos, com novo Modo rápido. O Dead Frames já vem em Só o personagem e mostra uma janela de progresso. Sem previsão de tempo: só a bolinha e a barra."
   }
 }
