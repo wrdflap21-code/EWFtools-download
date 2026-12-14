@@ -1,11 +1,11 @@
 {
-  "version": "1.6.3",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/1be416e40d80a9742be6dd0f6a1e4415e9eb84d7/EWFtools-Setup.exe",
-  "sha256": "8c770f6cca4e4a1a04c849d827d81dfc4fd9d31e976044b040901e747770cd71",
-  "sig": "YAn2YnAgH7qyoNqM5+gyvg4MyJ5QCkD3uuXx6pQs6NUKnFcs0w9Nkwm0t+M7rzcIEOE9KHTDAdRigC1Q7xNTPQ==",
+  "version": "1.6.4",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/3be352c9a11cd62552e0318d02638799e6bee80c/EWFtools-Setup.exe",
+  "sha256": "ddbb1bb8a5f52ff3efb3f3ba5408befdd62f53c6d01275fc4c9c525aebe7cc59",
+  "sig": "/zX5GA7ALudw5pC/Sr11R8MwQupMj9FuPdm7c2j4Dwoq8jaWBNqjs3LSI+Ob8XTExmLq2Fn4GvkrrXSFNPZxKQ==",
   "restart": false,
   "notes": {
-    "en": "New Install tab in the panel shows what is missing on each PC. The installer has a What's new screen and can now update itself. Parallax is now listed in the installer with the right size. Cleaner screen design.",
-    "pt": "Nova aba Instalar no painel mostra o que falta em cada PC. O instalador ganhou a tela Novidades e passa a se atualizar sozinho. O Parallax agora aparece no instalador com o tamanho certo. Telas com visual mais limpo."
+    "en": "Simpler What's new screen in the installer. Clearer download messages.",
+    "pt": "Novidades mais simples no instalador. Mensagens de download mais claras."
   }
 }
