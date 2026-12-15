@@ -1,11 +1,11 @@
 {
-  "version": "1.6.4",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/3be352c9a11cd62552e0318d02638799e6bee80c/EWFtools-Setup.exe",
-  "sha256": "ddbb1bb8a5f52ff3efb3f3ba5408befdd62f53c6d01275fc4c9c525aebe7cc59",
-  "sig": "/zX5GA7ALudw5pC/Sr11R8MwQupMj9FuPdm7c2j4Dwoq8jaWBNqjs3LSI+Ob8XTExmLq2Fn4GvkrrXSFNPZxKQ==",
+  "version": "1.6.5",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/0bf649bc565a7dd0f9889838fe7e45b23b74fb7e/EWFtools-Setup.exe",
+  "sha256": "0d72d56a5d1c654bf957001f869cc413942b3c3ffe219735e08f8692af39f366",
+  "sig": "MLu5Npsv7S3suLlCrkTtSD+dSOal6v+VV3VDSky+ekHzg76RPfluBW+zeogwlxZq6GvzA2e4OpPmyHST3lGOHw==",
   "restart": false,
   "notes": {
-    "en": "Simpler What's new screen in the installer. Clearer download messages.",
-    "pt": "Novidades mais simples no instalador. Mensagens de download mais claras."
+    "en": "Relight: two new modes for weaker PCs, Light (less video memory) and Basic (no volume AI). Progress bar while a clip is computed. AMD Radeon RX 7600 and other RX 7000 cards can now install the AI tools (experimental): download the installer again.",
+    "pt": "Relight: dois modos novos para PC mais fraco, Leve (menos memória de vídeo) e Básico (sem IA de volume). Barra de progresso enquanto o clip é calculado. AMD Radeon RX 7600 e outras RX 7000 já podem instalar as ferramentas de IA (experimental): baixe o instalador de novo."
   }
 }
