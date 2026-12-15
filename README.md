@@ -41,8 +41,8 @@
 | System | Windows 10 or 11, 64-bit |
 | After Effects | 2022 or newer (built on 2027, older versions are not tested) |
 | Disk | about 1 GB for the free setup, up to about 20 GB with every Pro model |
-| Relight and Parallax | NVIDIA GPU. AMD Radeon RX is experimental and not tested |
-| Interpolate Max | NVIDIA, or AMD Radeon RX 9070 / 9070 XT / 9060 XT / 7900 XTX / 7700 with driver 26.2.2 or newer (AMD not tested) |
+| Relight and Parallax | NVIDIA GPU. AMD Radeon RX 9000 and 7000 (including the RX 7600) is experimental and not tested. Relight has lighter modes for weaker cards |
+| Interpolate Max | NVIDIA, or AMD Radeon RX 9070 / 9060 XT / 7900 / 7800 XT / 7700 / 7650 / 7600 with an up-to-date driver (AMD not tested) |
 
 ## Getting Pro
 
