@@ -1,11 +1,11 @@
 {
-  "version": "1.8.2",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/2e558a4b03ac083b5ec2103f76f5620d73040712/EWFtools-Setup.exe",
-  "sha256": "4545d16980c7ddd80a0325cf668849203c1ef9ec03aef0c622ecfa48715e5216",
-  "sig": "PwehftTe3OlFRAbNa1jKvw67QovpEGm3IrSWMBHB94eupyzKQOYWlymj93a7LA7eczcD7hpooIuRN1OAvkzhog==",
+  "version": "1.8.3",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/6655da122e99b19bc3920e151fcff761cf44ae7f/EWFtools-Setup.exe",
+  "sha256": "bef5d18af8fe44f2f5e24cac9b715e69c8473c2e16adce608d9ef48ed8cde5a0",
+  "sig": "Ham3NTBU/sw/HSAGrnSv6ff5SdRiss6wSJcSDS7MNpb1tuYnKoP0hzHT7fl9h/Lu/olZv2JQpULcAsyxIy5sHg==",
   "restart": false,
   "notes": {
-    "en": "Upscale and Interpolate now work on compositions: select the comp and click Render composition. Relight is faster after Dead Frames: it only calculates the frames that actually show on the timeline.",
-    "pt": "Upscale e Interpolação agora funcionam com composições: selecione a comp e clique em Renderizar composição. O Relight ficou mais rápido depois do Dead Frames: ele só calcula os frames que aparecem na timeline."
+    "en": "Fixed an error when rendering a composition if the After Effects render queue already had a finished item.",
+    "pt": "Corrigido um erro ao renderizar uma composição quando a fila de render do After Effects já tinha um item renderizado."
   }
 }
