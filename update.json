@@ -1,11 +1,11 @@
 {
-  "version": "1.6.6",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/abfd1883a2323cec005065da2609e5257c3c4cf8/EWFtools-Setup.exe",
-  "sha256": "280590f39d90d44fc8ed237819cabe4c457a0029f23d2fe7d00bda4ae7edf3fd",
-  "sig": "iCOnjedUy473ZtA0xdGANCe5HxcLRhN6Zw2+f9ZozAci+PrRcvkU2cu/K2wZf5uqrCjqsmMQnn8wT+imx46mzA==",
+  "version": "1.6.7",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/6fcf38490cb123db0cf13039e0ee695ef4a48994/EWFtools-Setup.exe",
+  "sha256": "987d137ec5907185751371628ea83d461f5c1b734002adb7beeb604a6263c5f7",
+  "sig": "FND+GPfO9OCehrhldJQtW2l+fVfrNRvKhLO8xSEhKfkqv7uaBfXBEnzTfApn8RKx482BsawCfLVoyrGvH/lyCA==",
   "restart": false,
   "notes": {
-    "en": "Relight: three modes now, Quality, Normal and Low, and Normal is faster and steadier. New controls in After Effects after applying: intensity, light position, hair, brightness, glow, color and show original. New Lighting only view. Fixes for AMD cards and for the installer asking to update every time it opens.",
-    "pt": "Relight: agora são três modos, Qualidade, Normal e Fraco, e o Normal está mais rápido e mais estável. Controles novos no After Effects depois de aplicar: intensidade, posição da luz, cabelo, brilho, glow, cor e ver original. Visão nova Só a luz. Consertos para placas AMD e para o instalador que pedia atualização toda vez que abria."
+    "en": "Relight with three modes: Quality, Normal and Low. New Lighting only view. New controls in After Effects after you apply the light.",
+    "pt": "Relight com três modos: Qualidade, Normal e Fraco. Visão nova Só a luz. Controles novos no After Effects depois de aplicar a luz."
   }
 }
