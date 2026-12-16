@@ -1,11 +1,11 @@
 {
-  "version": "1.6.8",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/c53ad6149068a8322ce3ceea7ee3186cad07bc9c/EWFtools-Setup.exe",
-  "sha256": "4b4d010c92e8670cea980b972d8075b9a6702340e21117d6db98deb8ff7db199",
-  "sig": "XD1YaIJv8O0/aV834wEhRYMdhF3GVBo8lkFCnhnRTtSca1ypROJkYJgIO5hXeGJKfut6y4YEGFlPiWMeUXAK1g==",
+  "version": "1.6.9",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/ed19478d6c67fda52a28b71f3ecafdae3eba040f/EWFtools-Setup.exe",
+  "sha256": "8fb7b5cb7ef56d8e2ccabd7dbd90e530b346c50948236a08903906b9c7635bcf",
+  "sig": "/7Y4aigtwm0pefwD8a/zCqZKWdbc1vZZ4V98oiveT3NpoSIcFIQWZh/vrO8F3U5OUVQ9d7GKvcQDOUGSajGCog==",
   "restart": false,
   "notes": {
-    "en": "Relight: select a layer in After Effects, click Edit layer and change the light live, on the same layer. Simpler controls in Effect Controls. Fixed the Install and Open installer buttons. After an update, the panel tells you if you need to restart After Effects.",
-    "pt": "Relight: selecione a camada no After, clique em Editar camada e mude a luz ao vivo, na mesma camada. Controles mais simples no Effect Controls. Consertados os botões Instalar e Abrir o instalador. Depois de atualizar, o painel avisa se precisa reiniciar o After Effects."
+    "en": "Relight is simpler: Apply creates a clean layer with no extra effects, and the light is edited in the Relight window.",
+    "pt": "Relight mais simples: o Aplicar cria uma camada limpa, sem efeitos a mais, e a luz é editada na janela do Relight."
   }
 }
