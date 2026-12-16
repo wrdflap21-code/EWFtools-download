@@ -1,11 +1,11 @@
 {
-  "version": "1.8.0",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/87a908ef314efde1e72fb56664388d26df757cfa/EWFtools-Setup.exe",
-  "sha256": "99ec4bdedc0aeb29e5a96170591059792e44dfe20bafa2034ba88cc10c20809a",
-  "sig": "6vfXPLo6puWnAPeo2t9rrLvWcWvbwgWLAz9oDHmX05HPHvnyN7+ZK6r1A5lpK8CLMbme/YsFNrlqYciQnS25og==",
+  "version": "1.8.1",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/6c72584af9ab1fe1df3905b4d68e89aa2bdae5a3/EWFtools-Setup.exe",
+  "sha256": "2c38c11190ad7d7bd4c95271ad5119ab92e171dfb4ea476ea14912e97943aebd",
+  "sig": "cI41ZdsRfyer9EwX5iMr5PB6BFF+4thqEwfC+evXzNqhu6imuV45FJ1ffdeJ+tfYVPElgaJi6Ic8z3ghOAikVg==",
   "restart": false,
   "notes": {
-    "en": "New: 3D Depth (Beta), turn any clip into a stable depth map video, with a Quality and an Eco mode. Relight: cleaner rim light, faster Normal mode, now marked as recommended. New Optimizations tab, and a one-click Clear cache button in the sidebar.",
-    "pt": "Novo: 3D Depth (Beta), transforma o clip num vídeo de depth map estável, com modo Qualidade e Eco. Relight: luz de contorno mais limpa, modo Normal mais rápido e agora recomendado. Aba nova de Otimizações e botão de limpar o cache em um clique na barra lateral."
+    "en": "Home screen reorganized: the 4 main steps on top, Parallax and 3D Depth under Extras, each with a short explanation. Updates and Install are now one button with two tabs. The installer is now kept inside the panel, so the Install button opens it right away.",
+    "pt": "Tela inicial reorganizada: os 4 passos principais em cima, Parallax e 3D Depth em Extras, cada um com uma explicação curta. Atualizações e Instalar agora são um botão só, com duas abas. O instalador agora fica guardado dentro do painel, então o botão Instalar abre ele na hora."
   }
 }
