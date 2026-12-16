@@ -1,11 +1,11 @@
 {
-  "version": "1.8.3",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/6655da122e99b19bc3920e151fcff761cf44ae7f/EWFtools-Setup.exe",
-  "sha256": "bef5d18af8fe44f2f5e24cac9b715e69c8473c2e16adce608d9ef48ed8cde5a0",
-  "sig": "Ham3NTBU/sw/HSAGrnSv6ff5SdRiss6wSJcSDS7MNpb1tuYnKoP0hzHT7fl9h/Lu/olZv2JQpULcAsyxIy5sHg==",
+  "version": "1.8.4",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/66a50b866f3153579c63e7bce15731d5bcbdce92/EWFtools-Setup.exe",
+  "sha256": "14f1b4b3d4939f19908a0823a6af8b1ae62567b66e33bba8658ea8b4592559d4",
+  "sig": "z05seYIcvbwOhfT3qEjKLw3kFmqncqeMsowdqoScFyZMsUEa7+PwB0EzOH/OU6/vHE2yL4+i6Y7uU9Bl8lvjag==",
   "restart": false,
   "notes": {
-    "en": "Fixed an error when rendering a composition if the After Effects render queue already had a finished item.",
-    "pt": "Corrigido um erro ao renderizar uma composição quando a fila de render do After Effects já tinha um item renderizado."
+    "en": "Interpolate now works on clips with a Time Remap graph and keeps your curve. Upscale is much lighter on those clips: only the frames your graph shows go through the AI. Fixed an Upscale error that wrongly said the graphics card was not supported.",
+    "pt": "A Interpolação agora funciona em clips com gráfico de Time Remap e mantém a sua curva. O Upscale ficou bem mais leve nesses clips: só os frames que o gráfico mostra passam pela IA. Corrigido um erro do Upscale que dizia, errado, que a placa de vídeo não era compatível."
   }
 }
