@@ -1,11 +1,11 @@
 {
-  "version": "1.6.9",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/ed19478d6c67fda52a28b71f3ecafdae3eba040f/EWFtools-Setup.exe",
-  "sha256": "8fb7b5cb7ef56d8e2ccabd7dbd90e530b346c50948236a08903906b9c7635bcf",
-  "sig": "/7Y4aigtwm0pefwD8a/zCqZKWdbc1vZZ4V98oiveT3NpoSIcFIQWZh/vrO8F3U5OUVQ9d7GKvcQDOUGSajGCog==",
+  "version": "1.7.0",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/aba4d037bb8af7aa32a15b116abc5cdbb97913fe/EWFtools-Setup.exe",
+  "sha256": "1603324b7432290df55832fb4edaeb36aa19063413d769ae543adc427536bb3d",
+  "sig": "5tbLFWuO28FqMpYIW6/eFaMSQ5jQ/IPzCglzr0HgDLtwZ+9pZAFJ7Zli6Z5uGfsDBuOT31oGQ4eym81hQoOS5g==",
   "restart": false,
   "notes": {
-    "en": "Relight is simpler: Apply creates a clean layer with no extra effects, and the light is edited in the Relight window.",
-    "pt": "Relight mais simples: o Aplicar cria uma camada limpa, sem efeitos a mais, e a luz é editada na janela do Relight."
+    "en": "Relight: new Light PNG button, renders only the lights as a transparent PNG and puts it over your clip. New look for the Lighting only view. The home screen now shows the best order to use the tools.",
+    "pt": "Relight: botão novo PNG da luz, renderiza só as luzes em PNG transparente e coloca em cima do seu clip. Visual novo no Só a luz. A tela inicial agora mostra a melhor ordem para usar as ferramentas."
   }
 }
