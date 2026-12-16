@@ -1,11 +1,11 @@
 {
-  "version": "1.7.0",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/aba4d037bb8af7aa32a15b116abc5cdbb97913fe/EWFtools-Setup.exe",
-  "sha256": "1603324b7432290df55832fb4edaeb36aa19063413d769ae543adc427536bb3d",
-  "sig": "5tbLFWuO28FqMpYIW6/eFaMSQ5jQ/IPzCglzr0HgDLtwZ+9pZAFJ7Zli6Z5uGfsDBuOT31oGQ4eym81hQoOS5g==",
+  "version": "1.8.0",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/87a908ef314efde1e72fb56664388d26df757cfa/EWFtools-Setup.exe",
+  "sha256": "99ec4bdedc0aeb29e5a96170591059792e44dfe20bafa2034ba88cc10c20809a",
+  "sig": "6vfXPLo6puWnAPeo2t9rrLvWcWvbwgWLAz9oDHmX05HPHvnyN7+ZK6r1A5lpK8CLMbme/YsFNrlqYciQnS25og==",
   "restart": false,
   "notes": {
-    "en": "Relight: new Light PNG button, renders only the lights as a transparent PNG and puts it over your clip. New look for the Lighting only view. The home screen now shows the best order to use the tools.",
-    "pt": "Relight: botão novo PNG da luz, renderiza só as luzes em PNG transparente e coloca em cima do seu clip. Visual novo no Só a luz. A tela inicial agora mostra a melhor ordem para usar as ferramentas."
+    "en": "New: 3D Depth (Beta), turn any clip into a stable depth map video, with a Quality and an Eco mode. Relight: cleaner rim light, faster Normal mode, now marked as recommended. New Optimizations tab, and a one-click Clear cache button in the sidebar.",
+    "pt": "Novo: 3D Depth (Beta), transforma o clip num vídeo de depth map estável, com modo Qualidade e Eco. Relight: luz de contorno mais limpa, modo Normal mais rápido e agora recomendado. Aba nova de Otimizações e botão de limpar o cache em um clique na barra lateral."
   }
 }
