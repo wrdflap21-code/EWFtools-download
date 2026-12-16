@@ -25,6 +25,7 @@
 | **Upscale** | raises the resolution, up to 8× | | ✔ |
 | **Relight** | puts new light in the scene, with manga shadows | | ✔ |
 | **Parallax** | splits an image into layers and moves a 3D camera in After Effects | | ✔ |
+| **3D Depth** (beta) | makes a stable depth map video of your clip and puts it on the timeline | | ✔ |
 
 ## Install
 
