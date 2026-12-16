@@ -1,11 +1,11 @@
 {
-  "version": "1.6.5",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/0bf649bc565a7dd0f9889838fe7e45b23b74fb7e/EWFtools-Setup.exe",
-  "sha256": "0d72d56a5d1c654bf957001f869cc413942b3c3ffe219735e08f8692af39f366",
-  "sig": "MLu5Npsv7S3suLlCrkTtSD+dSOal6v+VV3VDSky+ekHzg76RPfluBW+zeogwlxZq6GvzA2e4OpPmyHST3lGOHw==",
+  "version": "1.6.6",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/abfd1883a2323cec005065da2609e5257c3c4cf8/EWFtools-Setup.exe",
+  "sha256": "280590f39d90d44fc8ed237819cabe4c457a0029f23d2fe7d00bda4ae7edf3fd",
+  "sig": "iCOnjedUy473ZtA0xdGANCe5HxcLRhN6Zw2+f9ZozAci+PrRcvkU2cu/K2wZf5uqrCjqsmMQnn8wT+imx46mzA==",
   "restart": false,
   "notes": {
-    "en": "Relight: two new modes for weaker PCs, Light (less video memory) and Basic (no volume AI). Progress bar while a clip is computed. AMD Radeon RX 7600 and other RX 7000 cards can now install the AI tools (experimental): download the installer again.",
-    "pt": "Relight: dois modos novos para PC mais fraco, Leve (menos memória de vídeo) e Básico (sem IA de volume). Barra de progresso enquanto o clip é calculado. AMD Radeon RX 7600 e outras RX 7000 já podem instalar as ferramentas de IA (experimental): baixe o instalador de novo."
+    "en": "Relight: three modes now, Quality, Normal and Low, and Normal is faster and steadier. New controls in After Effects after applying: intensity, light position, hair, brightness, glow, color and show original. New Lighting only view. Fixes for AMD cards and for the installer asking to update every time it opens.",
+    "pt": "Relight: agora são três modos, Qualidade, Normal e Fraco, e o Normal está mais rápido e mais estável. Controles novos no After Effects depois de aplicar: intensidade, posição da luz, cabelo, brilho, glow, cor e ver original. Visão nova Só a luz. Consertos para placas AMD e para o instalador que pedia atualização toda vez que abria."
   }
 }
