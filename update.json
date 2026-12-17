@@ -1,11 +1,11 @@
 {
-  "version": "1.8.11",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/c911cfec829a10c11a88d1415b4df49a997bb6b9/EWFtools-Setup.exe",
-  "sha256": "9fe5a135bcd4229b38f503f39776457e0325c31113a43cbba4dbb95926d34f00",
-  "sig": "dy9QFWR5XOr5APGV7WDXkdHHzpIs4G2mXicptCjNAUnJeQWZTOT1udKqDKaTCnzaLKgH5dacteoM8x45wXMgRQ==",
-  "restart": true,
+  "version": "1.8.12",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/7e56ad42250e84547b6870547cff6baf328d38ba/EWFtools-Setup.exe",
+  "sha256": "f634c18be7165463694229e2c56426faf8a7759dcecaad6978ec708ee725bdeb",
+  "sig": "C+HszQU/cR7vuB/5ZzigJLKPXs1Cv/s69qhwYSCmIToyroQWbjN6seBEd2IPMmGtOrUgE576B8rIotXWGWG83w==",
+  "restart": false,
   "notes": {
-    "en": "Smart Mask now shows up in the Install tab and in the installer (the new Anime model, 323 MB). Smart Mask can also run on compatible AMD cards (RX 9070, 9060 XT, 7900, 7800 XT, 7700, 7650, 7600), still in testing. Restart After Effects after updating.",
-    "pt": "Smart Mask agora aparece na aba Instalar e no instalador (o modelo Anime novo, 323 MB). O Smart Mask também pode rodar em placas AMD compatíveis (RX 9070, 9060 XT, 7900, 7800 XT, 7700, 7650, 7600), ainda em teste. Reinicie o After Effects depois de atualizar."
+    "en": "Smart Mask: when the model isn't installed, the message now says what to do (Install tab, then Install) instead of two confusing warnings.",
+    "pt": "Smart Mask: quando o modelo não está instalado, a mensagem agora diz o que fazer (aba Install, depois Instalar) em vez de dois avisos confusos."
   }
 }
