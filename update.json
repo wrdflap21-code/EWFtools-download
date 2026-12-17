@@ -1,11 +1,11 @@
 {
-  "version": "1.8.10",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/1abf7b720908ed9e19b0625c197f7f68a83ef8e1/EWFtools-Setup.exe",
-  "sha256": "0506e95283985dead7977af28ee6a9876d8e5f6f3f496d4b4607c7c6e4a7c3eb",
-  "sig": "Rp40inXfVXplZFTTR4KHSVJA5p0bRXopbvJHicgYp15PLtMUi5Ots+TLNwaeB0Tm9+j3IjBBR8k7QkpCtVzi/w==",
-  "restart": false,
+  "version": "1.8.11",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/c911cfec829a10c11a88d1415b4df49a997bb6b9/EWFtools-Setup.exe",
+  "sha256": "9fe5a135bcd4229b38f503f39776457e0325c31113a43cbba4dbb95926d34f00",
+  "sig": "dy9QFWR5XOr5APGV7WDXkdHHzpIs4G2mXicptCjNAUnJeQWZTOT1udKqDKaTCnzaLKgH5dacteoM8x45wXMgRQ==",
+  "restart": true,
   "notes": {
-    "en": "New Fix panel button in the installer: if EWFtools doesn't show up in After Effects, click it, restart After Effects and the panel appears.",
-    "pt": "Novo botão Corrigir painel no instalador: se o EWFtools não aparece no After Effects, clique nele, reabra o After e o painel aparece."
+    "en": "Smart Mask now shows up in the Install tab and in the installer (the new Anime model, 323 MB). Smart Mask can also run on compatible AMD cards (RX 9070, 9060 XT, 7900, 7800 XT, 7700, 7650, 7600), still in testing. Restart After Effects after updating.",
+    "pt": "Smart Mask agora aparece na aba Instalar e no instalador (o modelo Anime novo, 323 MB). O Smart Mask também pode rodar em placas AMD compatíveis (RX 9070, 9060 XT, 7900, 7800 XT, 7700, 7650, 7600), ainda em teste. Reinicie o After Effects depois de atualizar."
   }
 }
