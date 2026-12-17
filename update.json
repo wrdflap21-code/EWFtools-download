@@ -1,11 +1,11 @@
 {
-  "version": "1.8.9",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/bc245c76026c4a8564e8f3ed09ab3802fb9bb9c2/EWFtools-Setup.exe",
-  "sha256": "56d419b761a4dd59d05af3897675901aeff59329ab5e71d4b620703a9e5d2817",
-  "sig": "xSnq/QxuXg6TEZ6aYZVth74NNITn85UyY7Ijfc2hSsAWsHlLlZfR8DDeY7Yuidu07uUbdE6I5iMoJes1adPN1w==",
-  "restart": true,
+  "version": "1.8.10",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/1abf7b720908ed9e19b0625c197f7f68a83ef8e1/EWFtools-Setup.exe",
+  "sha256": "0506e95283985dead7977af28ee6a9876d8e5f6f3f496d4b4607c7c6e4a7c3eb",
+  "sig": "Rp40inXfVXplZFTTR4KHSVJA5p0bRXopbvJHicgYp15PLtMUi5Ots+TLNwaeB0Tm9+j3IjBBR8k7QkpCtVzi/w==",
+  "restart": false,
   "notes": {
-    "en": "Smart Mask Beta 08: new Anime mode (on by default) with better hair threads, cleaner gaps between hair, clothes and ribbons, less leftover background and less flicker. The previous mode is still in the Edge menu. Open the installer to download the new mode (323 MB), the old one keeps working until then.",
-    "pt": "Smart Mask Beta 08: modo Anime novo (ligado por padrão), com mais fios de cabelo, vãos mais limpos entre cabelo, roupa e fitas, menos resíduo do fundo e menos flicker. O modo anterior continua no menu Borda. Abra o instalador para baixar o modo novo (323 MB); até lá o antigo continua funcionando."
+    "en": "New Fix panel button in the installer: if EWFtools doesn't show up in After Effects, click it, restart After Effects and the panel appears.",
+    "pt": "Novo botão Corrigir painel no instalador: se o EWFtools não aparece no After Effects, clique nele, reabra o After e o painel aparece."
   }
 }
