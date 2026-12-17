@@ -1,11 +1,11 @@
 {
-  "version": "1.8.7",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/12da6372d3ef8816e902c948f0829417a8cf2efb/EWFtools-Setup.exe",
-  "sha256": "38f74dc54ab547460a5b618967a5b83306ed1ee4f8c28a3768a88216c8361c33",
-  "sig": "9ud/3nLXgyJWV7hFl8l3QSsWuv31z5t/cN4apo0PSS9DCuTsuCWjB5l/46Y/n/IV4JIDG3o7gAMfp7jm1WkHrQ==",
-  "restart": false,
+  "version": "1.8.8",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/cb33d4aa045453214a2c4d502dfd02c8f89532a0/EWFtools-Setup.exe",
+  "sha256": "0f02d0db7b5260d5ef70a294cca18ff545004f7715a905b73ec927b9d9429792",
+  "sig": "9jz1zjSP8KXzatj4z7Dqp4E0y3Xoof3qxwtvBoy/IvSV2Atx/wADRN9PWyGZdx1vK0l9ZOG7A5F6cvhalWucLg==",
+  "restart": true,
   "notes": {
-    "en": "Installer: it now opens in front of After Effects, and the Open the installer button works even if it is already open. Relight and Parallax show as turned on when they are already installed.",
-    "pt": "Instalador: agora abre na frente do After Effects, e o botão Abrir o instalador funciona mesmo com ele já aberto. Relight e Parallax aparecem ligados quando já estão instalados."
+    "en": "New: Smart Mask (Beta). Click the character and get a cutout matte for the whole clip, sent to After Effects as a new comp with a Luma Matte. Still in testing: check hair, fine threads and scene cuts.",
+    "pt": "Novo: Smart Mask (Beta). Clique no personagem e gere o recorte do clip inteiro, enviado ao After Effects numa composição nova com Luma Matte. Ainda em testes: confira cabelos, fios finos e cortes de cena."
   }
 }
