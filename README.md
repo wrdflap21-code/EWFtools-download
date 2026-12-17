@@ -26,6 +26,7 @@
 | **Relight** | puts new light in the scene, with manga shadows | | ✔ |
 | **Parallax** | splits an image into layers and moves a 3D camera in After Effects | | ✔ |
 | **3D Depth** (beta) | makes a stable depth map video of your clip and puts it on the timeline | | ✔ |
+| **Smart Mask** (beta) | click the character and get a cutout matte for the whole clip, sent to After Effects as a new comp with a Luma Matte | | ✔ |
 
 ## Install
 
