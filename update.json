@@ -1,11 +1,11 @@
 {
-  "version": "1.8.4",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/66a50b866f3153579c63e7bce15731d5bcbdce92/EWFtools-Setup.exe",
-  "sha256": "14f1b4b3d4939f19908a0823a6af8b1ae62567b66e33bba8658ea8b4592559d4",
-  "sig": "z05seYIcvbwOhfT3qEjKLw3kFmqncqeMsowdqoScFyZMsUEa7+PwB0EzOH/OU6/vHE2yL4+i6Y7uU9Bl8lvjag==",
+  "version": "1.8.5",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/6d2b3e9caa0288e9580050eba1fd429c4138f556/EWFtools-Setup.exe",
+  "sha256": "3259c4fdd98dd8e6aae4a9b9b07770975dc31ee5f6f83f1f3e0f4fb73a2da09a",
+  "sig": "LVKxlFSU1L4XRfTr7NvHdowjlZQakbNTn9BEEWQo2IZjkrglw7jyodpXWrI1dmu7ugGHTpYsla62luHwD+adYQ==",
   "restart": false,
   "notes": {
-    "en": "Interpolate now works on clips with a Time Remap graph and keeps your curve. Upscale is much lighter on those clips: only the frames your graph shows go through the AI. Fixed an Upscale error that wrongly said the graphics card was not supported.",
-    "pt": "A Interpolação agora funciona em clips com gráfico de Time Remap e mantém a sua curva. O Upscale ficou bem mais leve nesses clips: só os frames que o gráfico mostra passam pela IA. Corrigido um erro do Upscale que dizia, errado, que a placa de vídeo não era compatível."
+    "en": "New Library: see the clips you made with EWFtools, open their folder or delete them. Optimizations now shows tested graphics cards, with a button to time your own. 3D Depth is steadier. Relight: the timeline with your video is back, and so is the light Position with keyframes. New order on the home screen: interpolate before you upscale.",
+    "pt": "Nova Biblioteca: veja os clips que você fez com o EWFtools, abra a pasta ou delete. A aba Otimizações mostra as placas de vídeo testadas, com um botão para testar a sua. 3D Depth mais estável. Relight: a linha do tempo com o vídeo voltou, e o Position da luz com keyframe também. Ordem nova na tela inicial: interpolar antes do upscale."
   }
 }
