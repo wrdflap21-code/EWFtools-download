@@ -1,11 +1,11 @@
 {
-  "version": "1.8.6",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/de341178b43baa30ff59cb87bd83d5dd8637b61d/EWFtools-Setup.exe",
-  "sha256": "963e0cafb67c624cfa21b360cc652cbf4365b12a36a5af4288c54cc22e9c7696",
-  "sig": "1re14/OwxjKJ9wqOH9/Ov8mrnqpLgFkRfneKnF+kPYams1JG0CaxlVw7NXBnzsGC7qCJnRQU7gvTyEfz/HVlXw==",
+  "version": "1.8.7",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/12da6372d3ef8816e902c948f0829417a8cf2efb/EWFtools-Setup.exe",
+  "sha256": "38f74dc54ab547460a5b618967a5b83306ed1ee4f8c28a3768a88216c8361c33",
+  "sig": "9ud/3nLXgyJWV7hFl8l3QSsWuv31z5t/cN4apo0PSS9DCuTsuCWjB5l/46Y/n/IV4JIDG3o7gAMfp7jm1WkHrQ==",
   "restart": false,
   "notes": {
-    "en": "Library: no more flickering, and you can select several clips and delete them at once, with a confirm button. The installer now shows 3D Depth on its own line.",
-    "pt": "Biblioteca: não pisca mais, e dá para selecionar vários clips e deletar de uma vez, com botão de confirmar. O instalador agora mostra o 3D Depth numa linha própria."
+    "en": "Installer: it now opens in front of After Effects, and the Open the installer button works even if it is already open. Relight and Parallax show as turned on when they are already installed.",
+    "pt": "Instalador: agora abre na frente do After Effects, e o botão Abrir o instalador funciona mesmo com ele já aberto. Relight e Parallax aparecem ligados quando já estão instalados."
   }
 }
