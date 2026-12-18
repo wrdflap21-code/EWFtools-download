@@ -1,11 +1,11 @@
 {
-  "version": "1.8.16",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/cf019b9ebf6a0fe125a9166252f741c94623b684/EWFtools-Setup.exe",
-  "sha256": "fe9324682c6210b003fef4e542919ca7e06a307034161e45069f289b92dda9e2",
-  "sig": "Xf8wWcR3Vqu9P1g8p3zZ77E4smp4EKmhW7Jc4+AZ/eAXt/fWIhOykX47Fw1hhqE8ojuIqG4l9PWeo8F5OvJmNQ==",
+  "version": "1.8.17",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/e062fdac9d934e215d98e2194596c36695455879/EWFtools-Setup.exe",
+  "sha256": "d0c8120244c1d55e613e8ce34319923ede60fbbf551910684a67b4fb2ec22160",
+  "sig": "xg3clGGDImAd9Zt/LpB9erMZUhvwG35wknURt+SWTwJ1PhTFRV5nJNfiuAyf+6Rpf4QaSS8mpmup+rUyRfl9kQ==",
   "restart": true,
   "notes": {
-    "en": "Applying a result no longer fails with 'clip not found' when another composition is open.",
-    "pt": "Aplicar um resultado não falha mais com 'clip não encontrado' quando outra composição está aberta."
+    "en": "Fixed an error (layerByID) when placing the result on the timeline.",
+    "pt": "Corrigido o erro (layerByID) ao colocar o resultado na timeline."
   }
 }
