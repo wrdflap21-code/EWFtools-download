@@ -1,11 +1,11 @@
 {
-  "version": "1.8.14",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/637dab7f153148a5e1a36d6cabac9017c2501bf4/EWFtools-Setup.exe",
-  "sha256": "75e21dfc5d166f3b8920ab7c16bd5fdd4232e94699fe4a089ddf73b687b21ccb",
-  "sig": "IQZBy2hD7q8neOAP4sw73a6wtzWEi7Te1uz6j9gKKebx4JUiNJz1nIfgtaKC7t9IrOoP3z2ukShvKS3pgSF2qQ==",
+  "version": "1.8.15",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/99716d781b5e3b2f24ac982e903663dc7bcc482f/EWFtools-Setup.exe",
+  "sha256": "5ac7be26499a21dd90a8cc842fd3af74a8bfb2bd1e4994ecdc5a70c0ebb98fe4",
+  "sig": "fR+j2uRMtY/n9Xn6NpYVJXjMgnteZFrvBM1kgKWar2UJ7g+f9kYHddSqg1m9U2IVQ9C1gHQzXtckoYA2ZfROtQ==",
   "restart": false,
   "notes": {
-    "en": "Fixes the installer closing right after opening on PCs with a virtual or unreadable drive. Upscale no longer offers scales that would produce 8K video.",
-    "pt": "Corrige o instalador que fechava logo ao abrir em PCs com disco virtual ou com erro de leitura. O Upscale não oferece mais escalas que gerariam vídeo 8K."
+    "en": "A download whose connection drops now shows an error instead of waiting forever. Upscale, Interpolate and 3D Depth now say clearly when the disk is full.",
+    "pt": "Um download com a conexão caída agora mostra erro em vez de ficar esperando para sempre. Upscale, Interpolar e 3D Depth agora avisam claramente quando o disco está cheio."
   }
 }
