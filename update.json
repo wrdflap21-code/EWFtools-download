@@ -1,11 +1,11 @@
 {
-  "version": "1.8.15",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/99716d781b5e3b2f24ac982e903663dc7bcc482f/EWFtools-Setup.exe",
-  "sha256": "5ac7be26499a21dd90a8cc842fd3af74a8bfb2bd1e4994ecdc5a70c0ebb98fe4",
-  "sig": "fR+j2uRMtY/n9Xn6NpYVJXjMgnteZFrvBM1kgKWar2UJ7g+f9kYHddSqg1m9U2IVQ9C1gHQzXtckoYA2ZfROtQ==",
-  "restart": false,
+  "version": "1.8.16",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/cf019b9ebf6a0fe125a9166252f741c94623b684/EWFtools-Setup.exe",
+  "sha256": "fe9324682c6210b003fef4e542919ca7e06a307034161e45069f289b92dda9e2",
+  "sig": "Xf8wWcR3Vqu9P1g8p3zZ77E4smp4EKmhW7Jc4+AZ/eAXt/fWIhOykX47Fw1hhqE8ojuIqG4l9PWeo8F5OvJmNQ==",
+  "restart": true,
   "notes": {
-    "en": "A download whose connection drops now shows an error instead of waiting forever. Upscale, Interpolate and 3D Depth now say clearly when the disk is full.",
-    "pt": "Um download com a conexão caída agora mostra erro em vez de ficar esperando para sempre. Upscale, Interpolar e 3D Depth agora avisam claramente quando o disco está cheio."
+    "en": "Applying a result no longer fails with 'clip not found' when another composition is open.",
+    "pt": "Aplicar um resultado não falha mais com 'clip não encontrado' quando outra composição está aberta."
   }
 }
