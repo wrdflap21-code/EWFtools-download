@@ -1,11 +1,11 @@
 {
-  "version": "1.8.12",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/7e56ad42250e84547b6870547cff6baf328d38ba/EWFtools-Setup.exe",
-  "sha256": "f634c18be7165463694229e2c56426faf8a7759dcecaad6978ec708ee725bdeb",
-  "sig": "C+HszQU/cR7vuB/5ZzigJLKPXs1Cv/s69qhwYSCmIToyroQWbjN6seBEd2IPMmGtOrUgE576B8rIotXWGWG83w==",
+  "version": "1.8.13",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/ea0800ecbf79a72310b3a420122b117ee3acc3b3/EWFtools-Setup.exe",
+  "sha256": "390769e77041a928be8e73b3819ce5799c42a3e658c4950cc89d12ba12d69cf9",
+  "sig": "13HwKgmKAtZ4JsL58F+5uKBR6vsMdwOKD2iT2lKGbUUVvoiluyq2XnYlUmMrLynzxjVNY+u7aiIoIJuoj5a0Ew==",
   "restart": false,
   "notes": {
-    "en": "Smart Mask: when the model isn't installed, the message now says what to do (Install tab, then Install) instead of two confusing warnings.",
-    "pt": "Smart Mask: quando o modelo não está instalado, a mensagem agora diz o que fazer (aba Install, depois Instalar) em vez de dois avisos confusos."
+    "en": "Cache counter now includes the Relight previews and clears them. New RX 7600 result in the tested cards list, tucked behind an arrow. Manga and screentone shadows now light the whole image, so the shadow reaches the background.",
+    "pt": "O contador de cache agora inclui as prévias do Relight e limpa elas. Resultado novo da RX 7600 na lista de placas testadas, escondida atrás de uma setinha. As sombras de mangá e retícula agora iluminam a imagem toda, então a sombra pega no fundo."
   }
 }
