@@ -1,11 +1,11 @@
 {
-  "version": "1.8.13",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/ea0800ecbf79a72310b3a420122b117ee3acc3b3/EWFtools-Setup.exe",
-  "sha256": "390769e77041a928be8e73b3819ce5799c42a3e658c4950cc89d12ba12d69cf9",
-  "sig": "13HwKgmKAtZ4JsL58F+5uKBR6vsMdwOKD2iT2lKGbUUVvoiluyq2XnYlUmMrLynzxjVNY+u7aiIoIJuoj5a0Ew==",
+  "version": "1.8.14",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/637dab7f153148a5e1a36d6cabac9017c2501bf4/EWFtools-Setup.exe",
+  "sha256": "75e21dfc5d166f3b8920ab7c16bd5fdd4232e94699fe4a089ddf73b687b21ccb",
+  "sig": "IQZBy2hD7q8neOAP4sw73a6wtzWEi7Te1uz6j9gKKebx4JUiNJz1nIfgtaKC7t9IrOoP3z2ukShvKS3pgSF2qQ==",
   "restart": false,
   "notes": {
-    "en": "Cache counter now includes the Relight previews and clears them. New RX 7600 result in the tested cards list, tucked behind an arrow. Manga and screentone shadows now light the whole image, so the shadow reaches the background.",
-    "pt": "O contador de cache agora inclui as prévias do Relight e limpa elas. Resultado novo da RX 7600 na lista de placas testadas, escondida atrás de uma setinha. As sombras de mangá e retícula agora iluminam a imagem toda, então a sombra pega no fundo."
+    "en": "Fixes the installer closing right after opening on PCs with a virtual or unreadable drive. Upscale no longer offers scales that would produce 8K video.",
+    "pt": "Corrige o instalador que fechava logo ao abrir em PCs com disco virtual ou com erro de leitura. O Upscale não oferece mais escalas que gerariam vídeo 8K."
   }
 }
