@@ -1,11 +1,11 @@
 {
-  "version": "1.8.17",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/e062fdac9d934e215d98e2194596c36695455879/EWFtools-Setup.exe",
-  "sha256": "d0c8120244c1d55e613e8ce34319923ede60fbbf551910684a67b4fb2ec22160",
-  "sig": "xg3clGGDImAd9Zt/LpB9erMZUhvwG35wknURt+SWTwJ1PhTFRV5nJNfiuAyf+6Rpf4QaSS8mpmup+rUyRfl9kQ==",
-  "restart": true,
+  "version": "1.8.18",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/348e0a5c05e78f75baf9dd487886a2e83442a556/EWFtools-Setup.exe",
+  "sha256": "c6c0ae28e40e12ade4e3d73af46ca0bca9663675fe7f1e6312fc349016849c57",
+  "sig": "xuqoc+6qk18h8bzABTwdEUYdY7lI6tNmbe8eTrU9iE1q35HqwCyNOaNgjhhKrb2GZ4s1/fx4jVoIT5S4jN/ZrQ==",
+  "restart": false,
   "notes": {
-    "en": "Fixed an error (layerByID) when placing the result on the timeline.",
-    "pt": "Corrigido o erro (layerByID) ao colocar o resultado na timeline."
+    "en": "Fixed Windows antivirus blocking a panel file.",
+    "pt": "Corrigido o antivírus do Windows bloqueando um arquivo do painel."
   }
 }
