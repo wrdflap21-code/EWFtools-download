@@ -21,12 +21,20 @@
 |---|---|:---:|:---:|
 | **Dead Frames** | removes repeated frames, measuring only the character | ✔ | ✔ |
 | **Interpolate** | creates in-between frames, up to 4×, keeping transparency | ✔ | ✔ |
-| **Interpolate Max** | above 4×, with a mode made for anime | | ✔ |
+| **Interpolate Max** | above 4×, up to 16×, with a mode made for anime and RIFE 4.26 for less ghosting | | ✔ |
 | **Upscale** | raises the resolution, up to 8× | | ✔ |
 | **Relight** | puts new light in the scene, with manga shadows | | ✔ |
 | **Parallax** | splits an image into layers and moves a 3D camera in After Effects | | ✔ |
 | **3D Depth** (beta) | makes a stable depth map video of your clip and puts it on the timeline | | ✔ |
 | **Smart Mask** (beta) | click the character and get a cutout matte for the whole clip, sent to After Effects as a new comp with a Luma Matte | | ✔ |
+
+## The panel
+
+<p align="center"><img src="assets/themes.png" alt="The panel home in three of its themes" width="820"></p>
+
+- **Themes:** pick the look in Settings, including one with your own background photo.
+- **Tool search:** open the **+** menu and type the tool name.
+- **Library:** find the videos you made and clear the cache.
 
 ## Install
 
@@ -45,8 +53,8 @@ To free disk space later, click **Remove models** in the installer or in the pan
 | System | Windows 10 or 11, 64-bit |
 | After Effects | 2022 or newer (built on 2027, older versions are not tested) |
 | Disk | about 1 GB for the free setup, up to about 20 GB with every Pro model |
-| Relight and Parallax | NVIDIA GPU. AMD Radeon RX 9000 and 7000 (including the RX 7600) is experimental and not tested. Relight has lighter modes for weaker cards |
-| Interpolate Max | NVIDIA, or AMD Radeon RX 9070 / 9060 XT / 7900 / 7800 XT / 7700 / 7650 / 7600 with an up-to-date driver (AMD not tested) |
+| Relight and Parallax | NVIDIA GPU. AMD Radeon RX 9000 and 7000 (including the RX 7600) is experimental. Relight runs much faster on AMD in Normal mode since 1.8.22, and has lighter modes for weaker cards |
+| Interpolate Max | NVIDIA, or AMD Radeon RX 9070 / 9060 XT / 7900 / 7800 XT / 7700 / 7650 / 7600 with an up-to-date driver (AMD is experimental) |
 
 ## Getting Pro
 
