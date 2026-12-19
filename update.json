@@ -1,11 +1,11 @@
 {
-  "version": "1.8.23",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/e711399fb04bb849dd9aa4ddb6dce71e86314060/EWFtools-Setup.exe",
-  "sha256": "9dcbbb4aa559c3fd66feac90c4bce9561f59ebba6bbc1db3982b832729588460",
-  "sig": "rwaDdYmn9l8N9QnmVW8sEb1xwHXnUwrgiKEfHAgIO7ElY1klnwsqJO1ckAOHD/g6MijZ08WS0D+9PyFWhL2Z1A==",
+  "version": "1.8.24",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/5c23fc091ab7ff6051b166e7f96a7ebe526ceaa7/EWFtools-Setup.exe",
+  "sha256": "0c7d52a3ba3abc9c0b4f48fbb11bb2893c36bd67c817659ca8a064644ec7f292",
+  "sig": "R0mjL7/bhZqzmlt6vHxggaWAiFsT2cjWsyRB7i6SPGzZDJHGESgZty1gvzE48ihm4tQK7f4E6mR8mKMijs2iOw==",
   "restart": true,
   "notes": {
-    "en": "Smart Mask now shows a loading bar while the AI model loads. Fixed the + menu being covered by the theme cards. Restart After Effects after updating.",
-    "pt": "O Smart Mask agora mostra uma barrinha enquanto o modelo de IA carrega. Corrigido o menu + que ficava atrás das cartas de tema. Reinicie o After Effects depois de atualizar."
+    "en": "Smart Mask: the option to refine hair strands against the blue sky is now visible at the top of the editor. Restart After Effects after updating.",
+    "pt": "Smart Mask: a opção de refinar os fios no céu azul agora fica visível no topo do editor. Reinicie o After Effects depois de atualizar."
   }
 }
