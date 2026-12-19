@@ -36,6 +36,8 @@
 2. Choose what to install and click **Install**. Models are downloaded from their authors' own addresses.
 3. Restart After Effects and open **Window > Extensions > EWFtools**.
 
+To free disk space later, click **Remove models** in the installer or in the panel's Install tab. You can download them again at any time.
+
 ## Requirements
 
 | | |
