@@ -10,6 +10,7 @@ The installer downloads these components from their authors' own addresses. Each
 | Real-ESRGAN (xinntao) and Real-CUGAN (bilibili), ncnn builds | upscale | BSD-3-Clause / MIT |
 | rife-ncnn-vulkan (nihui) and RIFE models | interpolation | MIT |
 | GMFSS_Fortuna (98mxr) | interpolation for anime | MIT |
+| Practical-RIFE 4.26 (hzwer), network code in `ai/rife426` and weights | interpolation with less ghosting | MIT |
 | PyTorch, ROCm (AMD) | runs the models | BSD / AMD licenses |
 | NormalCrafter (Bin et al.), code only, no weights | Relight engine | Apache-2.0 |
 | Grounding DINO base (IDEA-Research) | Parallax: finds objects by name | Apache-2.0 |
