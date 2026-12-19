@@ -20,7 +20,7 @@
 | | What it does | Free | Pro |
 |---|---|:---:|:---:|
 | **Dead Frames** | removes repeated frames, measuring only the character | ✔ | ✔ |
-| **Interpolate** | creates in-between frames, up to 4× | ✔ | ✔ |
+| **Interpolate** | creates in-between frames, up to 4×, keeping transparency | ✔ | ✔ |
 | **Interpolate Max** | above 4×, with a mode made for anime | | ✔ |
 | **Upscale** | raises the resolution, up to 8× | | ✔ |
 | **Relight** | puts new light in the scene, with manga shadows | | ✔ |
