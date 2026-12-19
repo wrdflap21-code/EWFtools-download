@@ -1,11 +1,11 @@
 {
-  "version": "1.8.22",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/14b8e3a260d716f142bae4236e803dc89df9a2d7/EWFtools-Setup.exe",
-  "sha256": "22e5a824ccea350607de05ed5b6f87929f5f367f4083e92e082e91617adeb7c7",
-  "sig": "9uNwSmVJAgkZ75HJyAjvjNu7sKEsrju4u0hXEjms6LvhGupdp0oIOX+Rw5OmOS6E4cAacpM/QRq3ru6rNppnqA==",
+  "version": "1.8.23",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/e711399fb04bb849dd9aa4ddb6dce71e86314060/EWFtools-Setup.exe",
+  "sha256": "9dcbbb4aa559c3fd66feac90c4bce9561f59ebba6bbc1db3982b832729588460",
+  "sig": "rwaDdYmn9l8N9QnmVW8sEb1xwHXnUwrgiKEfHAgIO7ElY1klnwsqJO1ckAOHD/g6MijZ08WS0D+9PyFWhL2Z1A==",
   "restart": true,
   "notes": {
-    "en": "3D Relight: much faster Normal mode on AMD cards (experimental). New interpolation option with less ghosting. Three new themes, including one with your own background photo. Tool search in the + menu, a model list that opens with an arrow and a more compact layout. Restart After Effects after updating.",
-    "pt": "3D Relight: modo Normal bem mais rápido em placas AMD (experimental). Nova opção de interpolação com menos fantasma. Três temas novos, um deles com a sua própria foto de fundo. Busca de ferramentas no menu +, lista de modelos que abre com uma setinha e telas mais compactas. Reinicie o After Effects depois de atualizar."
+    "en": "Smart Mask now shows a loading bar while the AI model loads. Fixed the + menu being covered by the theme cards. Restart After Effects after updating.",
+    "pt": "O Smart Mask agora mostra uma barrinha enquanto o modelo de IA carrega. Corrigido o menu + que ficava atrás das cartas de tema. Reinicie o After Effects depois de atualizar."
   }
 }
