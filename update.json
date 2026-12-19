@@ -1,11 +1,11 @@
 {
-  "version": "1.8.19",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/fa7cbf5edd62e62bc2f9d08a0b4f0ea95d88f843/EWFtools-Setup.exe",
-  "sha256": "83a91f04d92dfd97cf61ca5b38347e84169584daa3819a511614fbc50926dc8b",
-  "sig": "KcL142AUpyIpM4dhkco4+H8PgrlsTsY+wSw5h72OpgELoM/ukQBefocjVrHM6FCrKNfngw+hP3pNSXbRcnWmSw==",
-  "restart": false,
+  "version": "1.8.20",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/d654e06071eacd6780ed182877d716593d7aef73/EWFtools-Setup.exe",
+  "sha256": "c9d0575adec94db6b2c7b94037f59a6dec78f88dba68cbd0bce76668545cc0ba",
+  "sig": "6mc63DJKzo/TSRXbKyGYy0ohMkU9Qs3EtCKFO+ANv3iFwD4GT7Oa52kqtPEUt48n1T9jEnggeRLiSQbSPZh/Ww==",
+  "restart": true,
   "notes": {
-    "en": "New: Remove models button in the installer and in the Install tab, to free disk space. Relight: faster and steadier engine, and the Quality mode was removed. Smart Mask no longer erases blue hair or clothes by default. Upscale on a clip with Dead Frames now renders only the part the clip uses.",
-    "pt": "Novo: botão Remover modelos no instalador e na aba Instalar, para liberar espaço. Relight: motor mais rápido e estável, e o modo Qualidade saiu. O Smart Mask não apaga mais cabelo ou roupa azul por padrão. O Upscale em clip com Dead Frames agora gera só o trecho que o clip usa."
+    "en": "Interpolate now keeps the transparency of a transparent video (saved as ProRes 4444 .mov, takes about twice as long). Fixed 16x interpolations not showing up in the Library.",
+    "pt": "A Interpolação agora mantém a transparência de um vídeo com fundo transparente (salva em .mov ProRes 4444 e demora cerca do dobro). Corrigido: as interpolações em 16x não apareciam na Biblioteca."
   }
 }
