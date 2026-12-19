@@ -1,11 +1,11 @@
 {
-  "version": "1.8.18",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/348e0a5c05e78f75baf9dd487886a2e83442a556/EWFtools-Setup.exe",
-  "sha256": "c6c0ae28e40e12ade4e3d73af46ca0bca9663675fe7f1e6312fc349016849c57",
-  "sig": "xuqoc+6qk18h8bzABTwdEUYdY7lI6tNmbe8eTrU9iE1q35HqwCyNOaNgjhhKrb2GZ4s1/fx4jVoIT5S4jN/ZrQ==",
+  "version": "1.8.19",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/fa7cbf5edd62e62bc2f9d08a0b4f0ea95d88f843/EWFtools-Setup.exe",
+  "sha256": "83a91f04d92dfd97cf61ca5b38347e84169584daa3819a511614fbc50926dc8b",
+  "sig": "KcL142AUpyIpM4dhkco4+H8PgrlsTsY+wSw5h72OpgELoM/ukQBefocjVrHM6FCrKNfngw+hP3pNSXbRcnWmSw==",
   "restart": false,
   "notes": {
-    "en": "Fixed Windows antivirus blocking a panel file.",
-    "pt": "Corrigido o antivírus do Windows bloqueando um arquivo do painel."
+    "en": "New: Remove models button in the installer and in the Install tab, to free disk space. Relight: faster and steadier engine, and the Quality mode was removed. Smart Mask no longer erases blue hair or clothes by default. Upscale on a clip with Dead Frames now renders only the part the clip uses.",
+    "pt": "Novo: botão Remover modelos no instalador e na aba Instalar, para liberar espaço. Relight: motor mais rápido e estável, e o modo Qualidade saiu. O Smart Mask não apaga mais cabelo ou roupa azul por padrão. O Upscale em clip com Dead Frames agora gera só o trecho que o clip usa."
   }
 }
