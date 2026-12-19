@@ -1,11 +1,11 @@
 {
-  "version": "1.8.20",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/d654e06071eacd6780ed182877d716593d7aef73/EWFtools-Setup.exe",
-  "sha256": "c9d0575adec94db6b2c7b94037f59a6dec78f88dba68cbd0bce76668545cc0ba",
-  "sig": "6mc63DJKzo/TSRXbKyGYy0ohMkU9Qs3EtCKFO+ANv3iFwD4GT7Oa52kqtPEUt48n1T9jEnggeRLiSQbSPZh/Ww==",
+  "version": "1.8.21",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/76f037637ec4120e3cbb777a1a791bf801d15799/EWFtools-Setup.exe",
+  "sha256": "a5f64dc7f31fef12f956cb537ccaa3f8477cf04d443a2dab8caec0f0a4752d44",
+  "sig": "2WZYsgM8iIdUHTIQFePWNYWED5S1vEzloC/RPTUmKgu/Z4KCN68pAGl6/ERxdyfOX04mAf6BQdeU3vQTyM+BmQ==",
   "restart": true,
   "notes": {
-    "en": "Interpolate now keeps the transparency of a transparent video (saved as ProRes 4444 .mov, takes about twice as long). Fixed 16x interpolations not showing up in the Library.",
-    "pt": "A Interpolação agora mantém a transparência de um vídeo com fundo transparente (salva em .mov ProRes 4444 e demora cerca do dobro). Corrigido: as interpolações em 16x não apareciam na Biblioteca."
+    "en": "Transparent clips stay transparent after interpolation, with far less ghosting and no stripe lines. Render composition now adds the video to your timeline. The interpolated layer is no longer hidden behind another video. The Library shows previews of MOV files and the Interpolate filter works. Restart After Effects after updating.",
+    "pt": "Clips transparentes continuam transparentes na interpolação, com bem menos fantasma e sem riscos. Renderizar composição agora coloca o vídeo na timeline. A camada interpolada não fica mais escondida atrás de outro vídeo. A Biblioteca mostra miniatura dos arquivos MOV e o filtro Interpolar funciona. Reinicie o After Effects depois de atualizar."
   }
 }
