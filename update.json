@@ -1,11 +1,11 @@
 {
-  "version": "1.8.21",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/76f037637ec4120e3cbb777a1a791bf801d15799/EWFtools-Setup.exe",
-  "sha256": "a5f64dc7f31fef12f956cb537ccaa3f8477cf04d443a2dab8caec0f0a4752d44",
-  "sig": "2WZYsgM8iIdUHTIQFePWNYWED5S1vEzloC/RPTUmKgu/Z4KCN68pAGl6/ERxdyfOX04mAf6BQdeU3vQTyM+BmQ==",
+  "version": "1.8.22",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/14b8e3a260d716f142bae4236e803dc89df9a2d7/EWFtools-Setup.exe",
+  "sha256": "22e5a824ccea350607de05ed5b6f87929f5f367f4083e92e082e91617adeb7c7",
+  "sig": "9uNwSmVJAgkZ75HJyAjvjNu7sKEsrju4u0hXEjms6LvhGupdp0oIOX+Rw5OmOS6E4cAacpM/QRq3ru6rNppnqA==",
   "restart": true,
   "notes": {
-    "en": "Transparent clips stay transparent after interpolation, with far less ghosting and no stripe lines. Render composition now adds the video to your timeline. The interpolated layer is no longer hidden behind another video. The Library shows previews of MOV files and the Interpolate filter works. Restart After Effects after updating.",
-    "pt": "Clips transparentes continuam transparentes na interpolação, com bem menos fantasma e sem riscos. Renderizar composição agora coloca o vídeo na timeline. A camada interpolada não fica mais escondida atrás de outro vídeo. A Biblioteca mostra miniatura dos arquivos MOV e o filtro Interpolar funciona. Reinicie o After Effects depois de atualizar."
+    "en": "3D Relight: much faster Normal mode on AMD cards (experimental). New interpolation option with less ghosting. Three new themes, including one with your own background photo. Tool search in the + menu, a model list that opens with an arrow and a more compact layout. Restart After Effects after updating.",
+    "pt": "3D Relight: modo Normal bem mais rápido em placas AMD (experimental). Nova opção de interpolação com menos fantasma. Três temas novos, um deles com a sua própria foto de fundo. Busca de ferramentas no menu +, lista de modelos que abre com uma setinha e telas mais compactas. Reinicie o After Effects depois de atualizar."
   }
 }
