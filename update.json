@@ -1,11 +1,11 @@
 {
-  "version": "1.8.28",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/635e9a4d7ce197214b4bcd584070c806e16c042e/EWFtools-Setup.exe",
-  "sha256": "580bf3bdc8bffeecd6d398dab6b046b8167c338b1b0a34e7b3739f1e75427781",
-  "sig": "kFPqggFlDcl+cL/bONpaRRQ0FlTUN4xBpcVc+/DSSsOXbW1c+GJG5fSDbPHs0oXDBiMmGU0vlz94P/LCLQKalA==",
+  "version": "1.8.29",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/cde15fd6526380296bad854991bb10d1d11f425a/EWFtools-Setup.exe",
+  "sha256": "23733c9638120897631d595da6af60313b24f679828bb7a79634be7b8c1c56f0",
+  "sig": "4IUHI7uRpX99cPbigolSeZtVKu3zSIm6BjwhYtCNHT+dT3DEeDRdLq12fMZezdSZbb9XCYKAT3G4PPqQ3KaKzg==",
   "restart": true,
   "notes": {
-    "en": "Editor window now has the Windows minimize button next to maximize and close",
-    "pt": "A janela do editor agora tem o botão de minimizar do Windows, junto do maximizar e do X"
+    "en": "Smart Mask: the new model is now always on (removed the \"New model\" checkbox)",
+    "pt": "Smart Mask: o modelo novo agora fica sempre ligado (saiu a caixinha \"Modelo novo\")"
   }
 }
