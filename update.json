@@ -1,11 +1,11 @@
 {
-  "version": "1.8.33",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/dd1de6985d885fd6bab719bdab45d4e8fbf45c93/EWFtools-Setup.exe",
-  "sha256": "de7cebf4f78acf529ec3a42305bb805c3ab21deb68f039a326efb46aaa3ec07d",
-  "sig": "GCql2E90GBD1PtRbeCC68aJXwWMRUZ5RGyqVDQ7rpXdumU0HSwwKzmLfihA6L8RGQhF5PagBbP0YUiSmHKfI2Q==",
+  "version": "1.8.34",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/d3d259d449f5a7988b7475eff89782ca2fa7e51e/EWFtools-Setup.exe",
+  "sha256": "abf76c9b5719ba49e13d6786360657ec1d923e2728dc56757bb04f34ca5effa0",
+  "sig": "ch+nKD+LP6Er348MESeeRo7lAqyzR3fsJmyCSUkH7yska0c0K5VKvOJCMT7B7iEXwrA7dyiEuhB+Zh9wlzCqyQ==",
   "restart": false,
   "notes": {
-    "en": "The What's new screen now shows a picture of what actually changed, instead of the same installer photo on every version. See the new Smart Mask in the 1.8.32 notes.",
-    "pt": "A tela de novidades agora mostra uma foto do que realmente mudou, em vez da mesma foto do instalador em todas as versões. Veja o Smart Mask novo nas notas da 1.8.32."
+    "en": "Diagnostics no longer stays yellow because of an old error: only recent errors you haven't seen yet count, and checking again clears them.",
+    "pt": "O Diagnóstico não fica mais amarelo por causa de um erro antigo: só contam erros recentes que você ainda não viu, e conferir de novo limpa eles."
   }
 }
