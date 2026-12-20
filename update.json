@@ -1,11 +1,11 @@
 {
-  "version": "1.8.25",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/b2ee896d40e67637a47762b66d91a3e9eba4df86/EWFtools-Setup.exe",
-  "sha256": "0021eb5578ab22cf8e031998d04140fa13ae37386bcc36f403c144c5166cb474",
-  "sig": "67oQc6a/hzVwT+gpjG3PTdTf0OnIjQcI7an4NMDCpZIPjX5N7jTuLklMiPV2Fmlb8HlDd+Qqaacth94rBeGCfA==",
+  "version": "1.8.26",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/496065933713b11da8721e510d82087771d0d31b/EWFtools-Setup.exe",
+  "sha256": "0f24f0272691f54f45a3bc0533efd9ef02d393f3cf50b4e8d011cde11b8ac12d",
+  "sig": "H4oUEseLvpfJyOjjCEef07Yb8+hmFgPpnoZ8kjmyT82e4gbu2CfU5IhMr/ipmLT6uN6Ch+mhMl8w77gzrT19YQ==",
   "restart": true,
   "notes": {
-    "en": "Max interpolation (with the new RIFE 4.26) now comes selected in the installer, plus a new \"Enable all\" checkbox",
-    "pt": "A interpolação Máxima (com o novo RIFE 4.26) agora vem marcada no instalador, e há uma caixinha \"Ativar todos\""
+    "en": "3D Relight: mini map while zoomed (drag the lights on it), full screen button, colored lights and shadows in manga styles, and a Clear cache button at the top of the Library",
+    "pt": "3D Relight: mini mapa no zoom (dá para arrastar as luzes por ele), botão de tela cheia, luzes e sombras coloridas no estilo mangá, e Limpar cache no topo da Biblioteca"
   }
 }
