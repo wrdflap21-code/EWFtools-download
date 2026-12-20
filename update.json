@@ -1,11 +1,11 @@
 {
-  "version": "1.8.31",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/d1c6166ca0c70dd4e63983c7729b43bc27e383cf/EWFtools-Setup.exe",
-  "sha256": "51faaf36cc62d99bd7717af9300f65c5fb5b206496d2dd7244472b334d439563",
-  "sig": "8yNbWZudR0GqiRIGAVOd1P19QQHS4bouPJD+eGx8VOGMqC/RTS6z3KwUfPycOJbRQWshBFNHrBZlu3hMDDjiHA==",
+  "version": "1.8.32",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/cb4d5421332f604584b002fe3af45262f6d0ff2c/EWFtools-Setup.exe",
+  "sha256": "b572acaa41c49c994cecffb74979a82f3c1cb01f6ac119392b984ecc5ced45c0",
+  "sig": "iKVb0aJ8nvM/fPFHIXpB+3mwrsCOtHvVtNUFsEt2ZJOdOdeWUyfeXn44bP6pmbnrhQAQepZTKKPUhOShfausRA==",
   "restart": true,
   "notes": {
-    "en": "New Smart Mask (better sky refine, keeps blue hair) and it opens long videos much faster. Dead Frames can now render a composition first",
-    "pt": "Smart Mask novo (refino do céu melhor, mantém cabelo azul) e abre vídeos longos muito mais rápido. O Dead Frames agora renderiza uma composição antes"
+    "en": "Smart Mask now handles several objects, with play and loop, shortcuts, mouse zoom, a new timeline, and you can add points after tracking. New Prepare clip presets and a Diagnostics tab. Upscale keeps transparency. The Relight and Parallax editors now respect Dead Frames. Restart After Effects after updating.",
+    "pt": "O Smart Mask agora aceita vários objetos, com play e loop, atalhos, zoom com o mouse, timeline nova, e dá para adicionar pontos depois do tracking. Presets de Preparar clip e aba Diagnóstico. O Upscale mantém a transparência. Os editores de Relight e Parallax agora respeitam os Dead Frames. Reinicie o After Effects depois de atualizar."
   }
 }
