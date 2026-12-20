@@ -1,11 +1,11 @@
 {
-  "version": "1.8.29",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/cde15fd6526380296bad854991bb10d1d11f425a/EWFtools-Setup.exe",
-  "sha256": "23733c9638120897631d595da6af60313b24f679828bb7a79634be7b8c1c56f0",
-  "sig": "4IUHI7uRpX99cPbigolSeZtVKu3zSIm6BjwhYtCNHT+dT3DEeDRdLq12fMZezdSZbb9XCYKAT3G4PPqQ3KaKzg==",
+  "version": "1.8.30",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/2efa400833edfe2929aa5c662b92944a622c3302/EWFtools-Setup.exe",
+  "sha256": "4d4a404982c5f1202f2fb88450a99faa0e198f37b45b4b5d8e62c5b3bcd56bad",
+  "sig": "cINlLwmq/7zZFjSY0qX9UBsZKiLhPh6HS93dNneCNZvv2DiB0hDa0d6xjDpzgpSgddG7LgNjvfXFSXlGDI29ZA==",
   "restart": true,
   "notes": {
-    "en": "Smart Mask: the new model is now always on (removed the \"New model\" checkbox)",
-    "pt": "Smart Mask: o modelo novo agora fica sempre ligado (saiu a caixinha \"Modelo novo\")"
+    "en": "Smart Mask: with dead frames applied, only the frames shown in the clip are processed and counted",
+    "pt": "Smart Mask: com dead frames aplicado, processa e conta só os frames que aparecem no clip"
   }
 }
