@@ -1,11 +1,11 @@
 {
-  "version": "1.8.32",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/cb4d5421332f604584b002fe3af45262f6d0ff2c/EWFtools-Setup.exe",
-  "sha256": "b572acaa41c49c994cecffb74979a82f3c1cb01f6ac119392b984ecc5ced45c0",
-  "sig": "iKVb0aJ8nvM/fPFHIXpB+3mwrsCOtHvVtNUFsEt2ZJOdOdeWUyfeXn44bP6pmbnrhQAQepZTKKPUhOShfausRA==",
-  "restart": true,
+  "version": "1.8.33",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/dd1de6985d885fd6bab719bdab45d4e8fbf45c93/EWFtools-Setup.exe",
+  "sha256": "de7cebf4f78acf529ec3a42305bb805c3ab21deb68f039a326efb46aaa3ec07d",
+  "sig": "GCql2E90GBD1PtRbeCC68aJXwWMRUZ5RGyqVDQ7rpXdumU0HSwwKzmLfihA6L8RGQhF5PagBbP0YUiSmHKfI2Q==",
+  "restart": false,
   "notes": {
-    "en": "Smart Mask now handles several objects, with play and loop, shortcuts, mouse zoom, a new timeline, and you can add points after tracking. New Prepare clip presets and a Diagnostics tab. Upscale keeps transparency. The Relight and Parallax editors now respect Dead Frames. Restart After Effects after updating.",
-    "pt": "O Smart Mask agora aceita vários objetos, com play e loop, atalhos, zoom com o mouse, timeline nova, e dá para adicionar pontos depois do tracking. Presets de Preparar clip e aba Diagnóstico. O Upscale mantém a transparência. Os editores de Relight e Parallax agora respeitam os Dead Frames. Reinicie o After Effects depois de atualizar."
+    "en": "The What's new screen now shows a picture of what actually changed, instead of the same installer photo on every version. See the new Smart Mask in the 1.8.32 notes.",
+    "pt": "A tela de novidades agora mostra uma foto do que realmente mudou, em vez da mesma foto do instalador em todas as versões. Veja o Smart Mask novo nas notas da 1.8.32."
   }
 }
