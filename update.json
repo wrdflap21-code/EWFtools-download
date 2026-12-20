@@ -1,11 +1,11 @@
 {
-  "version": "1.8.30",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/2efa400833edfe2929aa5c662b92944a622c3302/EWFtools-Setup.exe",
-  "sha256": "4d4a404982c5f1202f2fb88450a99faa0e198f37b45b4b5d8e62c5b3bcd56bad",
-  "sig": "cINlLwmq/7zZFjSY0qX9UBsZKiLhPh6HS93dNneCNZvv2DiB0hDa0d6xjDpzgpSgddG7LgNjvfXFSXlGDI29ZA==",
+  "version": "1.8.31",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/d1c6166ca0c70dd4e63983c7729b43bc27e383cf/EWFtools-Setup.exe",
+  "sha256": "51faaf36cc62d99bd7717af9300f65c5fb5b206496d2dd7244472b334d439563",
+  "sig": "8yNbWZudR0GqiRIGAVOd1P19QQHS4bouPJD+eGx8VOGMqC/RTS6z3KwUfPycOJbRQWshBFNHrBZlu3hMDDjiHA==",
   "restart": true,
   "notes": {
-    "en": "Smart Mask: with dead frames applied, only the frames shown in the clip are processed and counted",
-    "pt": "Smart Mask: com dead frames aplicado, processa e conta só os frames que aparecem no clip"
+    "en": "New Smart Mask (better sky refine, keeps blue hair) and it opens long videos much faster. Dead Frames can now render a composition first",
+    "pt": "Smart Mask novo (refino do céu melhor, mantém cabelo azul) e abre vídeos longos muito mais rápido. O Dead Frames agora renderiza uma composição antes"
   }
 }
