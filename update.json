@@ -1,11 +1,11 @@
 {
-  "version": "1.8.26",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/496065933713b11da8721e510d82087771d0d31b/EWFtools-Setup.exe",
-  "sha256": "0f24f0272691f54f45a3bc0533efd9ef02d393f3cf50b4e8d011cde11b8ac12d",
-  "sig": "H4oUEseLvpfJyOjjCEef07Yb8+hmFgPpnoZ8kjmyT82e4gbu2CfU5IhMr/ipmLT6uN6Ch+mhMl8w77gzrT19YQ==",
+  "version": "1.8.27",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/493c0ffbdb4199d3af8fc02c14c9b0c910acb5a7/EWFtools-Setup.exe",
+  "sha256": "406a245eca762e59d00d2d413df11fd7fe95af8e77d38f0adc4f425d639dfd39",
+  "sig": "AUIXkdLy+B6cY63H8p+106gvbIzYN8VnEMtz3zg9bd4LfN3b5nviuGYbCR/e1kp0xO7rtNc5p7Q3G2EecByJCg==",
   "restart": true,
   "notes": {
-    "en": "3D Relight: mini map while zoomed (drag the lights on it), full screen button, colored lights and shadows in manga styles, and a Clear cache button at the top of the Library",
-    "pt": "3D Relight: mini mapa no zoom (dá para arrastar as luzes por ele), botão de tela cheia, luzes e sombras coloridas no estilo mangá, e Limpar cache no topo da Biblioteca"
+    "en": "Smart Mask: new model with cleaner edges (untick \"New model\" to go back). 3D Relight: bigger mini map, and the Windows maximize button next to the X",
+    "pt": "Smart Mask: modelo novo com bordas mais limpas (desmarque \"Modelo novo\" para voltar). 3D Relight: mini mapa maior e o botão de maximizar do Windows ao lado do X"
   }
 }
