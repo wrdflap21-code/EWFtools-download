@@ -10,6 +10,8 @@
   <b>EWF</b> = <b>E</b>dit <b>W</b>ork <b>F</b>low &nbsp;·&nbsp; English, Português, Español &nbsp;·&nbsp; Windows &nbsp;·&nbsp; After Effects 2022+
 </p>
 
+> **Windows only.** EWFtools works on Windows 10 and 11 (64-bit). There is no macOS or Linux version.
+
 EWFtools is an After Effects panel made for anime editors. It cleans up a clip, adds the frames it is missing, makes it sharper, relights it and cuts the character out, all without leaving After Effects. Dead Frames and Interpolate up to 4× are free. The other tools need a Pro key.
 
 ## Tools
@@ -72,7 +74,7 @@ To free disk space later, click **Remove models** in the installer or in the pan
 
 | | |
 |---|---|
-| System | Windows 10 or 11, 64-bit |
+| System | Windows 10 or 11, 64-bit (Windows only, no macOS or Linux) |
 | After Effects | 2022 or newer (built on 2027, older versions are not tested) |
 | Disk | about 1 GB for the free setup, up to about 20 GB with every Pro model |
 | Relight and Parallax | NVIDIA GPU. AMD Radeon RX 9000 and 7000 (including the RX 7600) is experimental. Relight runs much faster on AMD in Normal mode since 1.8.22, and has lighter modes for weaker cards |
