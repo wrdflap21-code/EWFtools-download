@@ -1,11 +1,17 @@
 {
-  "version": "1.8.34",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/d3d259d449f5a7988b7475eff89782ca2fa7e51e/EWFtools-Setup.exe",
-  "sha256": "abf76c9b5719ba49e13d6786360657ec1d923e2728dc56757bb04f34ca5effa0",
-  "sig": "ch+nKD+LP6Er348MESeeRo7lAqyzR3fsJmyCSUkH7yska0c0K5VKvOJCMT7B7iEXwrA7dyiEuhB+Zh9wlzCqyQ==",
+  "version": "1.8.35",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/b7e4ea4e27a31d054b5029707a8c4b134238814b/EWFtools-Setup.exe",
+  "sha256": "4e3f412a1b51687f70525e9a32947dd57026acb103968ead2894d8d717f87a36",
+  "sig": "MNF2LC6GlYBMu//mqS9unFy4aE2ruTF8w4yiE4TeScy1J0duHnmQacuohBNMSMYt80cIMyun7a8nlEVyoHLSWg==",
   "restart": false,
   "notes": {
-    "en": "Diagnostics no longer stays yellow because of an old error: only recent errors you haven't seen yet count, and checking again clears them.",
-    "pt": "O Diagnóstico não fica mais amarelo por causa de um erro antigo: só contam erros recentes que você ainda não viu, e conferir de novo limpa eles."
+    "en": "Go back to the previous version from the Updates tab. Errors now have a Copy report button for support, the speed test shows the time of each step, and 3D Depth skips the frames removed by Dead Frames.",
+    "pt": "Dá para voltar para a versão anterior na aba Atualizações. Os erros ganharam um botão para copiar o relatório para o suporte, o teste de velocidade mostra o tempo de cada etapa e o 3D Depth pula os frames removidos pelos Dead Frames."
+  },
+  "previous": {
+    "version": "1.8.34",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/d3d259d449f5a7988b7475eff89782ca2fa7e51e/EWFtools-Setup.exe",
+    "sha256": "abf76c9b5719ba49e13d6786360657ec1d923e2728dc56757bb04f34ca5effa0",
+    "sig": "ch+nKD+LP6Er348MESeeRo7lAqyzR3fsJmyCSUkH7yska0c0K5VKvOJCMT7B7iEXwrA7dyiEuhB+Zh9wlzCqyQ=="
   }
 }
