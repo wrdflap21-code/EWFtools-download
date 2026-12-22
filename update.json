@@ -1,17 +1,17 @@
 {
-  "version": "1.8.36",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/1f1f4c62ead10bcc9539b064988a8a7ae410f833/EWFtools-Setup.exe",
-  "sha256": "5e0034c9e0e57e5022d58ad4305b8eea3a8881a64271da4453c4951c1015ece7",
-  "sig": "Tif2JrcBZicvNdPxQXT268D9Hy+nalecRFGNj3Pv0xnP3+ndv/JEqQNwvU91lfOayv7qqEOuxXRq1SPW2W9lwA==",
-  "restart": true,
+  "version": "1.8.37",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/eb40419431c8ecc25540429ccd90ea8d4f4407ca/EWFtools-Setup.exe",
+  "sha256": "748b985299e15e6d25eaade8bab96faea8f3a3201b834aec355b27a239655729",
+  "sig": "vuiiFF8eZsspiCH59s8DMK1YTdWjgbLE+sft4J/DKZAuf3pKr+kOGDobJPBWD6/v2pEo1ecPOR3+umbtq4WimA==",
+  "restart": false,
   "notes": {
-    "en": "New editor layout: tools with descriptions, settings docked on the right, step-by-step Smart Mask. Smart Mask now places the cutout on top of the clip, in the same composition. Clip thumbnail in Dead Frames, health strip on Home, labeled sidebar, tidier Settings and Library.",
-    "pt": "Editor reorganizado: ferramentas com descrição, ajustes fixos à direita e passo a passo no Smart Mask. O Smart Mask agora coloca o recorte em cima do clip, na mesma composição. Miniatura do clip no Dead Frames, faixa de saúde na Home, lateral com nomes, Ajustes e Biblioteca mais organizados."
+    "en": "Sound when a tool finishes (can be turned off in Settings). Clip thumbnail now also in Upscale, Interpolate, Relight and 3D Depth.",
+    "pt": "Som quando uma ferramenta termina (dá para desligar em Ajustes). Miniatura do clip também no Upscale, Interpolar, Relight e 3D Depth."
   },
   "previous": {
-    "version": "1.8.35",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/b7e4ea4e27a31d054b5029707a8c4b134238814b/EWFtools-Setup.exe",
-    "sha256": "4e3f412a1b51687f70525e9a32947dd57026acb103968ead2894d8d717f87a36",
-    "sig": "MNF2LC6GlYBMu//mqS9unFy4aE2ruTF8w4yiE4TeScy1J0duHnmQacuohBNMSMYt80cIMyun7a8nlEVyoHLSWg=="
+    "version": "1.8.36",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/1f1f4c62ead10bcc9539b064988a8a7ae410f833/EWFtools-Setup.exe",
+    "sha256": "5e0034c9e0e57e5022d58ad4305b8eea3a8881a64271da4453c4951c1015ece7",
+    "sig": "Tif2JrcBZicvNdPxQXT268D9Hy+nalecRFGNj3Pv0xnP3+ndv/JEqQNwvU91lfOayv7qqEOuxXRq1SPW2W9lwA=="
   }
 }
