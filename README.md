@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="EWFtools: anime clip tools for After Effects" width="860"></p>
+<p align="center"><img src="assets/banner.svg" alt="EWFtools: Edit Work Flow tools for After Effects" width="860"></p>
 
 <p align="center">
   <a href="https://github.com/wrdflap21-code/EWFtools-download/raw/main/EWFtools-Setup.exe"><img src="assets/download.svg" alt="Download the EWFtools installer for Windows" width="260"></a>
@@ -31,11 +31,13 @@ EWFtools is an After Effects panel made for anime editors. It cleans up a clip, 
 
 ## The panel
 
-<p align="center">
-  <img src="assets/themes-anim.png" alt="The panel home, switching between three of its themes" width="300">
-  <img src="assets/home.png" alt="The panel home with every tool" width="260">
-  <img src="assets/dead-frames.png" alt="Dead Frames removing repeated frames" width="260">
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><img src="assets/win-home.png" alt="The panel home with every tool" width="270"><br><sub><b>Home</b>: every tool in one place</sub></td>
+    <td align="center"><img src="assets/win-dead.png" alt="Dead Frames removing repeated frames" width="300"><br><sub><b>Dead Frames</b>: clip, range and detection</sub></td>
+    <td align="center"><img src="assets/win-themes.png" alt="The panel home, switching between three of its themes" width="270"><br><sub><b>Themes</b>: pick your look</sub></td>
+  </tr>
+</table>
 
 - **Themes:** pick the look in Settings, including one with your own background photo.
 - **Tool search:** open the **+** menu and type the tool name. Main tools and Extras are grouped.
@@ -58,7 +60,7 @@ The full list is in the panel (**Updates**) and in the installer (**What's new**
 
 ## Install
 
-<p align="center"><img src="assets/installer.png" alt="The EWFtools installer" width="640"></p>
+<p align="center"><img src="assets/win-installer.png" alt="The EWFtools installer" width="640"></p>
 
 1. Download `EWFtools-Setup.exe` and run it. It is not code-signed, so Windows may show "Windows protected your PC": click **More info**, then **Run anyway**.
 2. Choose what to install and click **Install**. Models are downloaded from their authors' own addresses.
