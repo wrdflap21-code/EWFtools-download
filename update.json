@@ -1,17 +1,17 @@
 {
-  "version": "1.8.37",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/eb40419431c8ecc25540429ccd90ea8d4f4407ca/EWFtools-Setup.exe",
-  "sha256": "748b985299e15e6d25eaade8bab96faea8f3a3201b834aec355b27a239655729",
-  "sig": "vuiiFF8eZsspiCH59s8DMK1YTdWjgbLE+sft4J/DKZAuf3pKr+kOGDobJPBWD6/v2pEo1ecPOR3+umbtq4WimA==",
+  "version": "1.8.38",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/bc1dada0e9e260e8bfb5720149a26e6f1f02584e/EWFtools-Setup.exe",
+  "sha256": "3fa37bc1ca4cbe03dcdf579586cff121f69a8d42feba5313bb24351233e7f302",
+  "sig": "OokTC7TFcIjVOYIhSGrjDpuzmxfOqXUPUCW8c8AdUTMn/+IHlAUzD6IL+DHdNax5QQJsdztcUY6CBYKt43IaQg==",
   "restart": false,
   "notes": {
-    "en": "Sound when a tool finishes (can be turned off in Settings). Clip thumbnail now also in Upscale, Interpolate, Relight and 3D Depth.",
-    "pt": "Som quando uma ferramenta termina (dá para desligar em Ajustes). Miniatura do clip também no Upscale, Interpolar, Relight e 3D Depth."
+    "en": "Dead Frames now ignores camera moves, so frames where only the camera drifts are removed. New button to pack the Time Remap keys you marked by hand, one per frame.",
+    "pt": "O Dead Frames agora ignora o movimento de câmera: frames em que só a câmera se mexe são removidos. Botão novo para colar as keys do Time Remap que você marcou na mão, uma por frame."
   },
   "previous": {
-    "version": "1.8.36",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/1f1f4c62ead10bcc9539b064988a8a7ae410f833/EWFtools-Setup.exe",
-    "sha256": "5e0034c9e0e57e5022d58ad4305b8eea3a8881a64271da4453c4951c1015ece7",
-    "sig": "Tif2JrcBZicvNdPxQXT268D9Hy+nalecRFGNj3Pv0xnP3+ndv/JEqQNwvU91lfOayv7qqEOuxXRq1SPW2W9lwA=="
+    "version": "1.8.37",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/eb40419431c8ecc25540429ccd90ea8d4f4407ca/EWFtools-Setup.exe",
+    "sha256": "748b985299e15e6d25eaade8bab96faea8f3a3201b834aec355b27a239655729",
+    "sig": "vuiiFF8eZsspiCH59s8DMK1YTdWjgbLE+sft4J/DKZAuf3pKr+kOGDobJPBWD6/v2pEo1ecPOR3+umbtq4WimA=="
   }
 }
