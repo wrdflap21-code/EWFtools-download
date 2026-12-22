@@ -1,17 +1,17 @@
 {
-  "version": "1.8.39",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/45b927d6397d3035a3641ac9821b7f8ce41555e7/EWFtools-Setup.exe",
-  "sha256": "cb2f09691ae186cfd856a7072b75bb71cb70946cce33920fdae9ba02b39534d4",
-  "sig": "biGstJU6+nzKzNKiw5N6BodCreSxdnZB2hCdOUSBYvX78TwDVkBcte6gGq8RwNx6OB8L/oJ3LKZQ0Q1ckIpEsw==",
+  "version": "1.8.40",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/0e6f64b9aca5f94abbd9096714359a2e99bb9f8a/EWFtools-Setup.exe",
+  "sha256": "85a170c3b070bcf9aa8a2f0b5531e54050469428edbae01a6184e86abcb04170",
+  "sig": "yvSYC+aTinQY51JzsZ9wcFDG6QSYQy5Gu0KCpBUt6mr8jN2Flj5iOX201zyqkKr04z+Chu3cCuajbVxCGWxWGg==",
   "restart": false,
   "notes": {
-    "en": "The + menu now has a search box and groups (Main and Extras). Fixed an error when interpolating a clip whose composition frame rate was already very high.",
-    "pt": "O menu do + agora tem busca e grupos (Principais e Extras). Corrigido um erro ao interpolar um clip cuja composição já estava com fps muito alto."
+    "en": "New EWF 2 theme: step-by-step home, one clip for the whole panel, new Library with small cards and the cache on top. Blue is the default color. Diagnostics checks appear one by one.",
+    "pt": "Novo tema EWF 2: home em etapas, um clipe só para o painel inteiro, Biblioteca nova com cartões pequenos e o cache no topo. Azul como cor padrão. As checagens do Diagnóstico aparecem uma por uma."
   },
   "previous": {
-    "version": "1.8.38",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/bc1dada0e9e260e8bfb5720149a26e6f1f02584e/EWFtools-Setup.exe",
-    "sha256": "3fa37bc1ca4cbe03dcdf579586cff121f69a8d42feba5313bb24351233e7f302",
-    "sig": "OokTC7TFcIjVOYIhSGrjDpuzmxfOqXUPUCW8c8AdUTMn/+IHlAUzD6IL+DHdNax5QQJsdztcUY6CBYKt43IaQg=="
+    "version": "1.8.39",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/45b927d6397d3035a3641ac9821b7f8ce41555e7/EWFtools-Setup.exe",
+    "sha256": "cb2f09691ae186cfd856a7072b75bb71cb70946cce33920fdae9ba02b39534d4",
+    "sig": "biGstJU6+nzKzNKiw5N6BodCreSxdnZB2hCdOUSBYvX78TwDVkBcte6gGq8RwNx6OB8L/oJ3LKZQ0Q1ckIpEsw=="
   }
 }
