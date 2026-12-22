@@ -1,17 +1,17 @@
 {
-  "version": "1.8.41",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/1623ca6e5cd979ccf49f46ca633000f276e1ec52/EWFtools-Setup.exe",
-  "sha256": "5e0e9d639ebbc8ee22b65d6592c76c9e07b378a55c28fb89103edb4fd38c2f65",
-  "sig": "FYvPz5wk4AGaNHkxTo8urB++kjdxiSCyxKWblcSN3fYOlwtAhwUgDPXBQ3B16pv8qXIvu9u5t1k8sFxBNIJ6qQ==",
+  "version": "1.8.42",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/c33b99f0b4b45b17f4bb8b9450d0ab75ebe8b315/EWFtools-Setup.exe",
+  "sha256": "bd4c4059dd169545db667414459f8afb0ddec428c1f8596e0b949e6a19601032",
+  "sig": "kzgKL4RfSSNpdH09uXNLdWRs/otvGUAM5A++VfK5O2LcrO/aI1TJfI3akJr42jnPxYUsiSyZXUalLH9fRWxcYA==",
   "restart": false,
   "notes": {
-    "en": "The installer is now blue. The Open editor button has no shadow.",
-    "pt": "O instalador agora é azul. O botão Abrir editor ficou sem sombra."
+    "en": "The installer has a short logo animation on start and blue icon backgrounds.",
+    "pt": "O instalador tem uma animação curta do logo ao abrir e as caixinhas dos ícones em azul."
   },
   "previous": {
-    "version": "1.8.40",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/0e6f64b9aca5f94abbd9096714359a2e99bb9f8a/EWFtools-Setup.exe",
-    "sha256": "85a170c3b070bcf9aa8a2f0b5531e54050469428edbae01a6184e86abcb04170",
-    "sig": "yvSYC+aTinQY51JzsZ9wcFDG6QSYQy5Gu0KCpBUt6mr8jN2Flj5iOX201zyqkKr04z+Chu3cCuajbVxCGWxWGg=="
+    "version": "1.8.41",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/1623ca6e5cd979ccf49f46ca633000f276e1ec52/EWFtools-Setup.exe",
+    "sha256": "5e0e9d639ebbc8ee22b65d6592c76c9e07b378a55c28fb89103edb4fd38c2f65",
+    "sig": "FYvPz5wk4AGaNHkxTo8urB++kjdxiSCyxKWblcSN3fYOlwtAhwUgDPXBQ3B16pv8qXIvu9u5t1k8sFxBNIJ6qQ=="
   }
 }
