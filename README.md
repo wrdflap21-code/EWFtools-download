@@ -52,6 +52,7 @@ EWFtools is an After Effects panel made for anime editors. It cleans up a clip, 
 
 | Version | What changed |
 |---|---|
+| **1.8.41** | The installer is now blue. The Open editor button has no shadow. |
 | **1.8.40** | New **EWF 2** theme: step-by-step home, one clip for the whole panel, a new Library with small cards and the cache on top. Blue is now the default color. Diagnostics checks appear one by one. |
 | **1.8.39** | The + menu has a search box and groups (Main and Extras). Fixed an error when interpolating a clip whose composition frame rate was already very high. |
 | **1.8.38** | Dead Frames now ignores camera moves, so frames where only the camera drifts are removed. New button to pack the Time Remap keys you marked by hand, one per frame. |
