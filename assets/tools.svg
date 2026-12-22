@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 520" width="1280" height="520" role="img" aria-label="The EWFtools tools: Dead Frames, Interpolate, Upscale, Relight, Parallax, Smart Mask and 3D Depth">
+  <style>
+    .t { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+    .card { animation: rise .6s ease-out backwards; }
+    .k1 { animation-delay: .1s } .k2 { animation-delay: .25s } .k3 { animation-delay: .4s } .k4 { animation-delay: .55s }
+    .k5 { animation-delay: .7s } .k6 { animation-delay: .85s } .k7 { animation-delay: 1s }
+    .n { font-size: 26px; font-weight: 700; fill: #f4f4f6; } .d { font-size: 17px; fill: #9a9aa2; }
+    .tag { font-size: 14px; font-weight: 700; fill: #7db5ff; }
+    .fx, .fx * { transform-box: fill-box; transform-origin: center; }
+    .dead1 { animation: gone 4s ease-in-out infinite; } .dead2 { animation: gone 4s ease-in-out .5s infinite; }
+    .grow { animation: big 3.6s ease-in-out infinite; }
+    .orbit { transform-origin: 0 0; animation: spin 4s linear infinite; }
+    .far { animation: drift 5s ease-in-out infinite; } .mid { animation: drift 3.4s ease-in-out infinite; } .near { animation: drift 2.2s ease-in-out infinite; }
+    .march { stroke-dasharray: 7 6; animation: march 1.2s linear infinite; }
+    .st1 { animation: lift 3s ease-in-out infinite; } .st2 { animation: lift 3s ease-in-out .3s infinite; } .st3 { animation: lift 3s ease-in-out .6s infinite; }
+    .mid-dot { animation: appear 3.2s ease-in-out infinite; }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px) } }
+    @keyframes gone { 0%, 25% { opacity: 1; transform: scaleX(1) } 50%, 80% { opacity: 0; transform: scaleX(.1) } 100% { opacity: 1; transform: scaleX(1) } }
+    @keyframes big { 0%, 20% { transform: scale(.55) } 55%, 85% { transform: scale(1) } 100% { transform: scale(.55) } }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    @keyframes drift { 0%, 100% { transform: translateX(-9px) } 50% { transform: translateX(9px) } }
+    @keyframes march { to { stroke-dashoffset: -26 } }
+    @keyframes lift { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-9px) } }
+    @keyframes appear { 0%, 20% { opacity: 0; transform: scale(.3) } 50%, 80% { opacity: 1; transform: scale(1) } 100% { opacity: 0; transform: scale(.3) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="1280" height="520" rx="28" fill="#141416"/>
+  <rect x="0.5" y="0.5" width="1279" height="519" rx="27.5" fill="none" stroke="#26262a"/>
+
+  <!-- Dead Frames -->
+  <g class="card k1" transform="translate(32 32)">
+    <rect width="290" height="224" rx="20" fill="#1c1c20"/>
+    <g transform="translate(30 36)" fill="#3e8bff"><rect width="30" height="44" rx="6"/><rect class="fx dead1" x="40" width="30" height="44" rx="6" fill="#4a4a52"/><rect class="fx dead2" x="80" width="30" height="44" rx="6" fill="#4a4a52"/><rect x="120" width="30" height="44" rx="6"/><rect x="160" width="30" height="44" rx="6"/></g>
+    <text class="t n" x="30" y="136">Dead Frames</text><text class="t d" x="30" y="164">Removes repeated frames</text><text class="t d" x="30" y="188">and camera-only moves</text>
+  </g>
+  <!-- Interpolate -->
+  <g class="card k2" transform="translate(335 32)">
+    <rect width="290" height="224" rx="20" fill="#1c1c20"/>
+    <g transform="translate(30 36)"><path d="M10 50Q75 -8 140 50" fill="none" stroke="#3a3a42" stroke-width="3" stroke-dasharray="4 6"/><circle cx="10" cy="50" r="8" fill="#f4f4f6"/><circle cx="140" cy="50" r="8" fill="#f4f4f6"/><circle class="fx mid-dot" cx="75" cy="21" r="8" fill="#3e8bff"/></g>
+    <text class="t n" x="30" y="136">Interpolate</text><text class="t d" x="30" y="164">Makes in-between frames,</text><text class="t d" x="30" y="188">up to 16× with Pro</text>
+  </g>
+  <!-- Upscale -->
+  <g class="card k3" transform="translate(638 32)">
+    <rect width="290" height="224" rx="20" fill="#1c1c20"/>
+    <g transform="translate(30 36)"><rect x="0" y="0" width="64" height="64" rx="8" fill="none" stroke="#3a3a42" stroke-width="3"/><rect class="fx grow" x="0" y="0" width="64" height="64" rx="8" fill="#3e8bff"/></g>
+    <text class="t n" x="30" y="136">Upscale</text><text class="t d" x="30" y="164">Raises the resolution</text><text class="t d" x="30" y="188">up to 8×</text><text class="t tag" x="262" y="38" text-anchor="end">PRO</text>
+  </g>
+  <!-- Relight -->
+  <g class="card k4" transform="translate(941 32)">
+    <rect width="290" height="224" rx="20" fill="#1c1c20"/>
+    <g transform="translate(80 66)"><circle r="30" fill="#2a2a30"/><g class="orbit"><circle cx="46" cy="0" r="9" fill="#3e8bff"/></g></g>
+    <text class="t n" x="30" y="136">Relight</text><text class="t d" x="30" y="164">New light in the scene,</text><text class="t d" x="30" y="188">with manga shadows</text><text class="t tag" x="262" y="38" text-anchor="end">PRO</text>
+  </g>
+  <!-- Parallax -->
+  <g class="card k5" transform="translate(32 268)">
+    <rect width="290" height="224" rx="20" fill="#1c1c20"/>
+    <g transform="translate(30 30)"><rect class="far" x="10" y="8" width="90" height="56" rx="8" fill="#2f2f36"/><rect class="mid" x="30" y="22" width="70" height="46" rx="8" fill="#4a5f86"/><rect class="near" x="50" y="36" width="52" height="40" rx="8" fill="#3e8bff"/></g>
+    <text class="t n" x="30" y="136">Parallax</text><text class="t d" x="30" y="164">Splits an image into layers</text><text class="t d" x="30" y="188">and moves the camera</text><text class="t tag" x="262" y="38" text-anchor="end">PRO</text>
+  </g>
+  <!-- Smart Mask -->
+  <g class="card k6" transform="translate(335 268)">
+    <rect width="290" height="224" rx="20" fill="#1c1c20"/>
+    <g transform="translate(34 28)"><circle cx="30" cy="22" r="14" fill="#2f2f36"/><rect x="8" y="42" width="44" height="34" rx="14" fill="#2f2f36"/><g class="march" fill="none" stroke="#3e8bff" stroke-width="3"><circle cx="30" cy="22" r="17"/><rect x="5" y="39" width="50" height="40" rx="16"/></g></g>
+    <text class="t n" x="30" y="136">Smart Mask</text><text class="t d" x="30" y="164">Click the character,</text><text class="t d" x="30" y="188">get the matte for the clip</text><text class="t tag" x="262" y="38" text-anchor="end">PRO · BETA</text>
+  </g>
+  <!-- 3D Depth -->
+  <g class="card k7" transform="translate(638 268)">
+    <rect width="290" height="224" rx="20" fill="#1c1c20"/>
+    <g transform="translate(30 30)" fill="#2f2f36"><path class="st3" d="M50 44l44 20-44 20L6 64z" fill="#2f2f36"/><path class="st2" d="M50 30l44 20-44 20L6 50z" fill="#4a5f86"/><path class="st1" d="M50 16l44 20-44 20L6 36z" fill="#3e8bff"/></g>
+    <text class="t n" x="30" y="136">3D Depth</text><text class="t d" x="30" y="164">A steady depth map video</text><text class="t d" x="30" y="188">of your clip</text><text class="t tag" x="262" y="38" text-anchor="end">PRO · BETA</text>
+  </g>
+  <!-- Free note -->
+  <g class="card k7" transform="translate(941 268)">
+    <rect width="290" height="224" rx="20" fill="#0f2038"/>
+    <text class="t n" x="30" y="70" fill="#f4f4f6">Free to start</text>
+    <text class="t d" x="30" y="108" style="fill:#b9d4ff">Dead Frames and</text><text class="t d" x="30" y="132" style="fill:#b9d4ff">Interpolate up to 4×</text><text class="t d" x="30" y="156" style="fill:#b9d4ff">are free.</text>
+    <text class="t d" x="30" y="190" style="fill:#7db5ff">Pro unlocks the rest.</text>
+  </g>
+</svg>

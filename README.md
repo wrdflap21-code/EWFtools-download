@@ -1,25 +1,24 @@
-<p align="center"><img src="assets/banner.png" alt="EWFtools: anime clip tools for After Effects" width="820"></p>
+<p align="center"><img src="assets/banner.svg" alt="EWFtools: anime clip tools for After Effects" width="860"></p>
 
 <p align="center">
-  <a href="https://github.com/wrdflap21-code/EWFtools-download/raw/main/EWFtools-Setup.exe"><img src="assets/download.png" alt="Download the EWFtools installer for Windows" width="220"></a>
-  <a href="https://ko-fi.com/flapwrd"><img src="assets/buy-key.png" alt="Buy a Pro key on Ko-fi" width="142"></a>
+  <a href="https://github.com/wrdflap21-code/EWFtools-download/raw/main/EWFtools-Setup.exe"><img src="assets/download.svg" alt="Download the EWFtools installer for Windows" width="260"></a>
+  &nbsp;
+  <a href="https://ko-fi.com/flapwrd"><img src="assets/buy-key.svg" alt="Buy a Pro key on Ko-fi" width="170"></a>
 </p>
 
 <p align="center">
-  English, Português, Español &nbsp;·&nbsp; After Effects 2022+
+  <b>EWF</b> = <b>E</b>dit <b>W</b>ork <b>F</b>low &nbsp;·&nbsp; English, Português, Español &nbsp;·&nbsp; Windows &nbsp;·&nbsp; After Effects 2022+
 </p>
 
-<p align="center">
-  <img src="assets/home.png" alt="The panel home with every tool" width="260">
-  <img src="assets/dead-frames.png" alt="Dead Frames removing repeated frames" width="260">
-  <img src="assets/install.png" alt="The Install tab showing what is installed" width="260">
-</p>
+EWFtools is an After Effects panel made for anime editors. It cleans up a clip, adds the frames it is missing, makes it sharper, relights it and cuts the character out, all without leaving After Effects. Dead Frames and Interpolate up to 4× are free. The other tools need a Pro key.
 
 ## Tools
 
+<p align="center"><img src="assets/tools.svg" alt="The EWFtools tools" width="860"></p>
+
 | | What it does | Free | Pro |
 |---|---|:---:|:---:|
-| **Dead Frames** | removes repeated frames, measuring only the character | ✔ | ✔ |
+| **Dead Frames** | removes repeated frames, measuring only the character. Frames where only the camera moves are removed too | ✔ | ✔ |
 | **Interpolate** | creates in-between frames, up to 4×, keeping transparency | ✔ | ✔ |
 | **Interpolate Max** | above 4×, up to 16×, with a mode made for anime and RIFE 4.26 for less ghosting | | ✔ |
 | **Upscale** | raises the resolution, up to 8× | | ✔ |
@@ -28,13 +27,34 @@
 | **3D Depth** (beta) | makes a stable depth map video of your clip and puts it on the timeline | | ✔ |
 | **Smart Mask** (beta) | click the character and get a cutout matte for the whole clip, sent to After Effects as a new comp with a Luma Matte | | ✔ |
 
+**Best order:** Dead Frames, Relight, Interpolate, then Upscale. Interpolate before you upscale: after the upscale the clip is too big to interpolate.
+
 ## The panel
 
-<p align="center"><img src="assets/themes.png" alt="The panel home in three of its themes" width="820"></p>
+<p align="center">
+  <img src="assets/themes.apng" alt="The panel home, switching between three of its themes" width="300">
+  <img src="assets/home.png" alt="The panel home with every tool" width="260">
+  <img src="assets/dead-frames.png" alt="Dead Frames removing repeated frames" width="260">
+</p>
 
 - **Themes:** pick the look in Settings, including one with your own background photo.
-- **Tool search:** open the **+** menu and type the tool name.
+- **Tool search:** open the **+** menu and type the tool name. Main tools and Extras are grouped.
+- **Prepare clip:** run several steps in one go with a preset, from the top of the home screen.
+- **Pack your keys:** marked the Time Remap keys by hand? Dead Frames has a button that packs them one per frame, like its own result.
 - **Library:** find the videos you made and clear the cache.
+- **Diagnostics:** Settings has a check that tells you what is wrong, with a report you can copy for support.
+
+## What's new
+
+| Version | What changed |
+|---|---|
+| **1.8.39** | The + menu has a search box and groups (Main and Extras). Fixed an error when interpolating a clip whose composition frame rate was already very high. |
+| **1.8.38** | Dead Frames now ignores camera moves, so frames where only the camera drifts are removed. New button to pack the Time Remap keys you marked by hand, one per frame. |
+| **1.8.37** | Sound when a tool finishes (can be turned off in Settings). Clip thumbnail also in Upscale, Interpolate, Relight and 3D Depth. |
+| **1.8.36** | New editor layout with tool descriptions and step-by-step Smart Mask. Smart Mask places the cutout on top of the clip, in the same composition. |
+| **1.8.35** | Go back to the previous version from the Updates tab. Errors have a Copy report button for support. |
+
+The full list is in the panel (**Updates**) and in the installer (**What's new**).
 
 ## Install
 
@@ -64,9 +84,41 @@ To free disk space later, click **Remove models** in the installer or in the pan
 
 The key is tied to your PC and keeps working after you reformat it. Keep it somewhere safe.
 
+## Questions
+
+<details>
+<summary><b>Windows says "Windows protected your PC". Is it safe?</b></summary>
+
+The installer is not code-signed, so Windows shows that warning for any new program. Click **More info**, then **Run anyway**.
+</details>
+
+<details>
+<summary><b>I can't find the panel in After Effects.</b></summary>
+
+Restart After Effects after installing, then open **Window > Extensions > EWFtools**.
+</details>
+
+<details>
+<summary><b>Something doesn't work. What do I do?</b></summary>
+
+Open **Settings > Diagnostics** in the panel. It checks the usual problems and lets you copy a report to send with your question.
+</details>
+
+<details>
+<summary><b>Do I lose my key if I reformat my PC?</b></summary>
+
+No. The key is tied to your PC and keeps working after you reformat it. Keep it somewhere safe.
+</details>
+
+<details>
+<summary><b>How do I free disk space?</b></summary>
+
+Click **Remove models** in the installer or in the panel's Install tab. You can download them again whenever you want.
+</details>
+
 ## Updates
 
-The panel tells you when a new version is out: click **Update** and restart After Effects if it asks. The installer updates itself too. What changed in each version is listed in the panel (**Updates**) and in the installer (**What's new**). Your models and key stay as they are.
+The panel tells you when a new version is out: click **Update** and restart After Effects if it asks. The installer updates itself too. If a new version gives you trouble, you can go back to the previous one from the **Updates** tab. Your models and key stay as they are.
 
 ## License
 

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 445 130" width="445" height="130" role="img" aria-label="Buy a Pro key">
+  <style>
+    .t { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+    .ring { animation: glow 2.8s ease-in-out infinite; }
+    .key { transform-box: fill-box; transform-origin: 30% 50%; animation: wiggle 3.2s ease-in-out infinite; }
+    @keyframes glow { 0%, 100% { stroke: #3e8bff } 50% { stroke: #9ccaff } }
+    @keyframes wiggle { 0%, 60%, 100% { transform: rotate(0) } 70% { transform: rotate(-14deg) } 80% { transform: rotate(10deg) } 90% { transform: rotate(-5deg) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect class="ring" x="3" y="3" width="439" height="124" rx="62" fill="#141416" stroke="#3e8bff" stroke-width="5"/>
+  <g class="key" fill="none" stroke="#7db5ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><circle cx="86" cy="65" r="15"/><path d="M101 65h38M127 65v13M139 65v9"/></g>
+  <text class="t" x="290" y="82" text-anchor="middle" font-size="42" font-weight="800" fill="#f4f4f6">Get Pro Key</text>
+</svg>
