@@ -1,17 +1,17 @@
 {
-  "version": "1.8.40",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/0e6f64b9aca5f94abbd9096714359a2e99bb9f8a/EWFtools-Setup.exe",
-  "sha256": "85a170c3b070bcf9aa8a2f0b5531e54050469428edbae01a6184e86abcb04170",
-  "sig": "yvSYC+aTinQY51JzsZ9wcFDG6QSYQy5Gu0KCpBUt6mr8jN2Flj5iOX201zyqkKr04z+Chu3cCuajbVxCGWxWGg==",
+  "version": "1.8.41",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/1623ca6e5cd979ccf49f46ca633000f276e1ec52/EWFtools-Setup.exe",
+  "sha256": "5e0e9d639ebbc8ee22b65d6592c76c9e07b378a55c28fb89103edb4fd38c2f65",
+  "sig": "FYvPz5wk4AGaNHkxTo8urB++kjdxiSCyxKWblcSN3fYOlwtAhwUgDPXBQ3B16pv8qXIvu9u5t1k8sFxBNIJ6qQ==",
   "restart": false,
   "notes": {
-    "en": "New EWF 2 theme: step-by-step home, one clip for the whole panel, new Library with small cards and the cache on top. Blue is the default color. Diagnostics checks appear one by one.",
-    "pt": "Novo tema EWF 2: home em etapas, um clipe só para o painel inteiro, Biblioteca nova com cartões pequenos e o cache no topo. Azul como cor padrão. As checagens do Diagnóstico aparecem uma por uma."
+    "en": "The installer is now blue. The Open editor button has no shadow.",
+    "pt": "O instalador agora é azul. O botão Abrir editor ficou sem sombra."
   },
   "previous": {
-    "version": "1.8.39",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/45b927d6397d3035a3641ac9821b7f8ce41555e7/EWFtools-Setup.exe",
-    "sha256": "cb2f09691ae186cfd856a7072b75bb71cb70946cce33920fdae9ba02b39534d4",
-    "sig": "biGstJU6+nzKzNKiw5N6BodCreSxdnZB2hCdOUSBYvX78TwDVkBcte6gGq8RwNx6OB8L/oJ3LKZQ0Q1ckIpEsw=="
+    "version": "1.8.40",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/0e6f64b9aca5f94abbd9096714359a2e99bb9f8a/EWFtools-Setup.exe",
+    "sha256": "85a170c3b070bcf9aa8a2f0b5531e54050469428edbae01a6184e86abcb04170",
+    "sig": "yvSYC+aTinQY51JzsZ9wcFDG6QSYQy5Gu0KCpBUt6mr8jN2Flj5iOX201zyqkKr04z+Chu3cCuajbVxCGWxWGg=="
   }
 }
