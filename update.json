@@ -1,17 +1,17 @@
 {
-  "version": "1.8.35",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/b7e4ea4e27a31d054b5029707a8c4b134238814b/EWFtools-Setup.exe",
-  "sha256": "4e3f412a1b51687f70525e9a32947dd57026acb103968ead2894d8d717f87a36",
-  "sig": "MNF2LC6GlYBMu//mqS9unFy4aE2ruTF8w4yiE4TeScy1J0duHnmQacuohBNMSMYt80cIMyun7a8nlEVyoHLSWg==",
-  "restart": false,
+  "version": "1.8.36",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/1f1f4c62ead10bcc9539b064988a8a7ae410f833/EWFtools-Setup.exe",
+  "sha256": "5e0034c9e0e57e5022d58ad4305b8eea3a8881a64271da4453c4951c1015ece7",
+  "sig": "Tif2JrcBZicvNdPxQXT268D9Hy+nalecRFGNj3Pv0xnP3+ndv/JEqQNwvU91lfOayv7qqEOuxXRq1SPW2W9lwA==",
+  "restart": true,
   "notes": {
-    "en": "Go back to the previous version from the Updates tab. Errors now have a Copy report button for support, the speed test shows the time of each step, and 3D Depth skips the frames removed by Dead Frames.",
-    "pt": "Dá para voltar para a versão anterior na aba Atualizações. Os erros ganharam um botão para copiar o relatório para o suporte, o teste de velocidade mostra o tempo de cada etapa e o 3D Depth pula os frames removidos pelos Dead Frames."
+    "en": "New editor layout: tools with descriptions, settings docked on the right, step-by-step Smart Mask. Smart Mask now places the cutout on top of the clip, in the same composition. Clip thumbnail in Dead Frames, health strip on Home, labeled sidebar, tidier Settings and Library.",
+    "pt": "Editor reorganizado: ferramentas com descrição, ajustes fixos à direita e passo a passo no Smart Mask. O Smart Mask agora coloca o recorte em cima do clip, na mesma composição. Miniatura do clip no Dead Frames, faixa de saúde na Home, lateral com nomes, Ajustes e Biblioteca mais organizados."
   },
   "previous": {
-    "version": "1.8.34",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/d3d259d449f5a7988b7475eff89782ca2fa7e51e/EWFtools-Setup.exe",
-    "sha256": "abf76c9b5719ba49e13d6786360657ec1d923e2728dc56757bb04f34ca5effa0",
-    "sig": "ch+nKD+LP6Er348MESeeRo7lAqyzR3fsJmyCSUkH7yska0c0K5VKvOJCMT7B7iEXwrA7dyiEuhB+Zh9wlzCqyQ=="
+    "version": "1.8.35",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/b7e4ea4e27a31d054b5029707a8c4b134238814b/EWFtools-Setup.exe",
+    "sha256": "4e3f412a1b51687f70525e9a32947dd57026acb103968ead2894d8d717f87a36",
+    "sig": "MNF2LC6GlYBMu//mqS9unFy4aE2ruTF8w4yiE4TeScy1J0duHnmQacuohBNMSMYt80cIMyun7a8nlEVyoHLSWg=="
   }
 }
