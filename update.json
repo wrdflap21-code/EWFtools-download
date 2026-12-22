@@ -1,17 +1,17 @@
 {
-  "version": "1.8.38",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/bc1dada0e9e260e8bfb5720149a26e6f1f02584e/EWFtools-Setup.exe",
-  "sha256": "3fa37bc1ca4cbe03dcdf579586cff121f69a8d42feba5313bb24351233e7f302",
-  "sig": "OokTC7TFcIjVOYIhSGrjDpuzmxfOqXUPUCW8c8AdUTMn/+IHlAUzD6IL+DHdNax5QQJsdztcUY6CBYKt43IaQg==",
+  "version": "1.8.39",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/45b927d6397d3035a3641ac9821b7f8ce41555e7/EWFtools-Setup.exe",
+  "sha256": "cb2f09691ae186cfd856a7072b75bb71cb70946cce33920fdae9ba02b39534d4",
+  "sig": "biGstJU6+nzKzNKiw5N6BodCreSxdnZB2hCdOUSBYvX78TwDVkBcte6gGq8RwNx6OB8L/oJ3LKZQ0Q1ckIpEsw==",
   "restart": false,
   "notes": {
-    "en": "Dead Frames now ignores camera moves, so frames where only the camera drifts are removed. New button to pack the Time Remap keys you marked by hand, one per frame.",
-    "pt": "O Dead Frames agora ignora o movimento de câmera: frames em que só a câmera se mexe são removidos. Botão novo para colar as keys do Time Remap que você marcou na mão, uma por frame."
+    "en": "The + menu now has a search box and groups (Main and Extras). Fixed an error when interpolating a clip whose composition frame rate was already very high.",
+    "pt": "O menu do + agora tem busca e grupos (Principais e Extras). Corrigido um erro ao interpolar um clip cuja composição já estava com fps muito alto."
   },
   "previous": {
-    "version": "1.8.37",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/eb40419431c8ecc25540429ccd90ea8d4f4407ca/EWFtools-Setup.exe",
-    "sha256": "748b985299e15e6d25eaade8bab96faea8f3a3201b834aec355b27a239655729",
-    "sig": "vuiiFF8eZsspiCH59s8DMK1YTdWjgbLE+sft4J/DKZAuf3pKr+kOGDobJPBWD6/v2pEo1ecPOR3+umbtq4WimA=="
+    "version": "1.8.38",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/bc1dada0e9e260e8bfb5720149a26e6f1f02584e/EWFtools-Setup.exe",
+    "sha256": "3fa37bc1ca4cbe03dcdf579586cff121f69a8d42feba5313bb24351233e7f302",
+    "sig": "OokTC7TFcIjVOYIhSGrjDpuzmxfOqXUPUCW8c8AdUTMn/+IHlAUzD6IL+DHdNax5QQJsdztcUY6CBYKt43IaQg=="
   }
 }
