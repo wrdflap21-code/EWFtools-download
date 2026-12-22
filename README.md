@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="EWFtools: Edit Work Flow tools for After Effects" width="860"></p>
+<p align="center"><img src="assets/banner-ewf.svg" alt="EWFtools: Edit Work Flow tools for After Effects" width="860"></p>
 
 <p align="center">
   <a href="https://github.com/wrdflap21-code/EWFtools-download/raw/main/EWFtools-Setup.exe"><img src="assets/download.svg" alt="Download the EWFtools installer for Windows" width="260"></a>
