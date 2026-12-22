@@ -32,7 +32,7 @@ EWFtools is an After Effects panel made for anime editors. It cleans up a clip, 
 ## The panel
 
 <p align="center">
-  <img src="assets/themes.apng" alt="The panel home, switching between three of its themes" width="300">
+  <img src="assets/themes-anim.png" alt="The panel home, switching between three of its themes" width="300">
   <img src="assets/home.png" alt="The panel home with every tool" width="260">
   <img src="assets/dead-frames.png" alt="Dead Frames removing repeated frames" width="260">
 </p>
