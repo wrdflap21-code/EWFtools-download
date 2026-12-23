@@ -52,6 +52,7 @@ EWFtools is an After Effects panel made for anime editors. It cleans up a clip, 
 
 | Version | What changed |
 |---|---|
+| **1.8.43** | Better Smart Mask in Anime mode: more covered gaps between hair and fingers open and stay open from frame to frame, fewer lost strands and leftovers from other frames. Generating the matte takes longer than before. |
 | **1.8.42** | The installer has a short logo animation on start and blue icon backgrounds. |
 | **1.8.41** | The installer is now blue. The Open editor button has no shadow. |
 | **1.8.40** | New **EWF 2** theme: step-by-step home, one clip for the whole panel, a new Library with small cards and the cache on top. Blue is now the default color. Diagnostics checks appear one by one. |

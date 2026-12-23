@@ -16,7 +16,7 @@ The installer downloads these components from their authors' own addresses. Each
 | Grounding DINO base (IDEA-Research) | Parallax: finds objects by name | Apache-2.0 |
 | SAM 2.1 hiera large (Meta) | Parallax: cuts objects out | Apache-2.0 |
 | LaMa big-lama (Samsung Research, advimman), file served by Sanster | Parallax: fills the area behind a moved object | Apache-2.0 |
-| SAM2Anime v1 (Zarxrax), a fine-tune of SAM 2.1 Hiera Base Plus (Meta), converted to Safetensors without retraining | Smart Mask: anime character mode | Apache-2.0 |
+| SAM2Anime v1 (Zarxrax), a fine-tune of SAM 2.1 Hiera Base Plus (Meta), converted to Safetensors; the mask decoder was retrained for EWFtools and is averaged with the original one | Smart Mask: anime character mode | Apache-2.0 |
 | Depth Anything V2 Small (Depth Anything Team) and DINOv2 (Meta); 3D Depth Eco is an INT8 ONNX conversion of it | 3D Depth and Parallax depth maps | Apache-2.0 |
 | Lotus (EnVision-Research), derived from Stable Diffusion 2 | Relight normal map | Apache-2.0 / CreativeML OpenRAIL++-M |
 
