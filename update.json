@@ -1,8 +1,8 @@
 {
   "version": "1.8.44",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/0686865968d7d4772f95be1d16fc96fb8ff4ace7/EWFtools-Setup.exe",
-  "sha256": "636a2f086ed8d25e1d05df1ee0ec532ea90427893200af98b371719bb986c589",
-  "sig": "yhUo4CyAQCB9nM2T6qZYYz0j32wpm2yCHWW5s27xaz9wawrSuaiScm775l05aIh1cJO8DHdZP/pkqFch1k3B7w==",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/8adbd89cc78036e0a1ecf826255e563f548959d8/EWFtools-Setup.exe",
+  "sha256": "1b93727da4384e744693f3879c63e64e191d41fbf3c96d273d2ea47248cff230",
+  "sig": "9GA+zKm1KMmekWO9HUDEjs61Awe5aooARHj8OL+H46eVmBxEdWmO3hxlgZd2hbiGYY0hbLT2ncTAwlcL5qLCVQ==",
   "restart": true,
   "notes": {
     "en": "Big update. Interpolation has a new tab, with a mask that guides the character, Even pace for smoother slow motion and straight cuts on scene changes. The Dead Frames result becomes the chosen clip in the other tabs. Simpler Upscale and many fixes. The full list is in Updates.",
