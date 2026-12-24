@@ -22,7 +22,7 @@ EWFtools is an After Effects panel made for anime editors. It cleans up a clip, 
 |---|---|:---:|:---:|
 | **Dead Frames** | removes repeated frames, measuring only the character. Frames where only the camera moves are removed too | ✔ | ✔ |
 | **Interpolate** | creates in-between frames, up to 4×, keeping transparency | ✔ | ✔ |
-| **Interpolate Max** | above 4×, up to 16×, with a mode made for anime and RIFE 4.26 for less ghosting | | ✔ |
+| **Interpolate Max** | above 4×, up to 16×, with a mode made for anime, RIFE 4.26 for less ghosting, a mask that guides the character and an even pace for slow motion | | ✔ |
 | **Upscale** | raises the resolution, up to 8× | | ✔ |
 | **Relight** | puts new light in the scene, with manga shadows | | ✔ |
 | **Parallax** | splits an image into layers and moves a 3D camera in After Effects | | ✔ |
@@ -52,6 +52,7 @@ EWFtools is an After Effects panel made for anime editors. It cleans up a clip, 
 
 | Version | What changed |
 |---|---|
+| **1.8.44** | **Interpolate** has a new 3-step tab. *Guide with the mask* moves the character apart from the background to reduce ghosting, and *Even pace* creates more frames where the motion is bigger, for smoother slow motion (both Pro). Scene changes cut straight in every model, and a notice tells you when the clip is too large for your graphics card. The **Dead Frames** result becomes the chosen clip in the other tabs. **Upscale** is simpler, without the single-frame preview. Choose the clip once and every tab uses it, in all themes. Fixes: the tutorial shows again in every tab, results keep the width of clips with non-square pixels, and the Smart Mask really stops when you cancel it. |
 | **1.8.43** | Better Smart Mask in Anime mode: more covered gaps between hair and fingers open and stay open from frame to frame, fewer lost strands and leftovers from other frames. Generating the matte takes longer than before. |
 | **1.8.42** | The installer has a short logo animation on start and blue icon backgrounds. |
 | **1.8.41** | The installer is now blue. The Open editor button has no shadow. |
