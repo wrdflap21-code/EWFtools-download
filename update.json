@@ -1,17 +1,17 @@
 {
-  "version": "1.8.44",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/8adbd89cc78036e0a1ecf826255e563f548959d8/EWFtools-Setup.exe",
-  "sha256": "1b93727da4384e744693f3879c63e64e191d41fbf3c96d273d2ea47248cff230",
-  "sig": "9GA+zKm1KMmekWO9HUDEjs61Awe5aooARHj8OL+H46eVmBxEdWmO3hxlgZd2hbiGYY0hbLT2ncTAwlcL5qLCVQ==",
+  "version": "1.8.45",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/41ea5709346e728c72421db2d71829a42bb741ed/EWFtools-Setup.exe",
+  "sha256": "72ee9b22d52321ee608ff98d8801277caea293bdec88d369a9c4b2cdcf876776",
+  "sig": "3z/MVPi9CQi7seCA7qqIDNroLq/NZAZloI4rt45E6qDuOhyr50BiS2AmXWIBubOqyXXbxL2y4uYNN6KeHO+2Sw==",
   "restart": true,
   "notes": {
-    "en": "Big update. Interpolation has a new tab, with a mask that guides the character, Even pace for smoother slow motion and straight cuts on scene changes. The Dead Frames result becomes the chosen clip in the other tabs. Simpler Upscale and many fixes. The full list is in Updates.",
-    "pt": "Atualização grande. A Interpolação tem uma aba nova, com máscara para guiar o personagem, Ritmo certo para uma câmera lenta mais lisa e corte direto nas trocas de cena. O resultado do Dead Frames já vira o clip escolhido nas outras abas. Upscale mais simples e muitos consertos. A lista completa está em Updates."
+    "en": "New installer: new look, Relight, Parallax and Smart Mask install separately, choose which After Effects versions show the panel, and What's new with pictures for each tool.",
+    "pt": "Instalador novo: visual novo, Relight, Parallax e Smart Mask instalados separados, escolha em quais versões do After Effects o painel aparece, e novidades com imagens de cada ferramenta."
   },
   "previous": {
-    "version": "1.8.43",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/8b6055f1247325187686af115b8bea0773000bed/EWFtools-Setup.exe",
-    "sha256": "089426e90bfc595206b5ac589724b6f58f430018a2131da8a587bf7640e0a506",
-    "sig": "OolPzs2rkS4qNWc6t+yWtxpBzLzZoKs8fr8jfsWIVU1npg+kKYFKRa6hr+GQCkTL4xhDLbXESVvdc3CTEtCGXg=="
+    "version": "1.8.44",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/8adbd89cc78036e0a1ecf826255e563f548959d8/EWFtools-Setup.exe",
+    "sha256": "1b93727da4384e744693f3879c63e64e191d41fbf3c96d273d2ea47248cff230",
+    "sig": "9GA+zKm1KMmekWO9HUDEjs61Awe5aooARHj8OL+H46eVmBxEdWmO3hxlgZd2hbiGYY0hbLT2ncTAwlcL5qLCVQ=="
   }
 }
