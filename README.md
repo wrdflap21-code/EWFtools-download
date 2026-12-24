@@ -52,6 +52,7 @@ EWFtools is an After Effects panel made for anime editors. It cleans up a clip, 
 
 | Version | What changed |
 |---|---|
+| **1.8.45** | The **installer** has a new look. Relight, Parallax and Smart Mask now install and are removed separately, so you download only what you use. A new After Effects tab shows the versions on your PC and lets you choose where the panel appears. What's new is grouped by tool, with pictures that open large when you click them. |
 | **1.8.44** | **Interpolate** has a new 3-step tab. *Guide with the mask* moves the character apart from the background to reduce ghosting, and *Even pace* creates more frames where the motion is bigger, for smoother slow motion (both Pro). Scene changes cut straight in every model, and a notice tells you when the clip is too large for your graphics card. The **Dead Frames** result becomes the chosen clip in the other tabs. **Upscale** is simpler, without the single-frame preview. Choose the clip once and every tab uses it, in all themes. Fixes: the tutorial shows again in every tab, results keep the width of clips with non-square pixels, and the Smart Mask really stops when you cancel it. |
 | **1.8.43** | Better Smart Mask in Anime mode: more covered gaps between hair and fingers open and stay open from frame to frame, fewer lost strands and leftovers from other frames. Generating the matte takes longer than before. |
 | **1.8.42** | The installer has a short logo animation on start and blue icon backgrounds. |
@@ -70,7 +71,8 @@ The full list is in the panel (**Updates**) and in the installer (**What's new**
 <p align="center"><img src="assets/win-installer.png" alt="The EWFtools installer" width="640"></p>
 
 1. Download `EWFtools-Setup.exe` and run it. It is not code-signed, so Windows may show "Windows protected your PC": click **More info**, then **Run anyway**.
-2. Choose what to install and click **Install**. Models are downloaded from their authors' own addresses.
+2. Choose what to install and click **Install**. Each tool can be installed on its own, and models are downloaded from their authors' own addresses.
+   - More than one After Effects? Open the **After Effects** tab and choose where the panel appears. After Effects 2021 and older are listed as not compatible.
 3. Restart After Effects and open **Window > Extensions > EWFtools**.
 
 To free disk space later, click **Remove models** in the installer or in the panel's Install tab. You can download them again at any time.
@@ -82,7 +84,8 @@ To free disk space later, click **Remove models** in the installer or in the pan
 | System | Windows 10 or 11, 64-bit (Windows only, no macOS or Linux) |
 | After Effects | 2022 or newer (built on 2027, older versions are not tested) |
 | Disk | about 1 GB for the free setup, up to about 20 GB with every Pro model |
-| Relight and Parallax | NVIDIA GPU. AMD Radeon RX 9000 and 7000 (including the RX 7600) is experimental. Relight runs much faster on AMD in Normal mode since 1.8.22, and has lighter modes for weaker cards |
+| Download per tool | Smart Mask 1.1 GB, Parallax 2 GB, Relight 4.1 GB. These three and Interpolate Max share an AI engine of 4.5 GB, downloaded once |
+| Relight, Parallax and Smart Mask | NVIDIA GPU. AMD Radeon RX 9000 and 7000 (including the RX 7600) is experimental. Relight runs much faster on AMD in Normal mode since 1.8.22, and has lighter modes for weaker cards |
 | Interpolate Max | NVIDIA, or AMD Radeon RX 9070 / 9060 XT / 7900 / 7800 XT / 7700 / 7650 / 7600 with an up-to-date driver (AMD is experimental) |
 
 ## Getting Pro
