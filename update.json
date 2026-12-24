@@ -1,17 +1,17 @@
 {
-  "version": "1.8.43",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/8b6055f1247325187686af115b8bea0773000bed/EWFtools-Setup.exe",
-  "sha256": "089426e90bfc595206b5ac589724b6f58f430018a2131da8a587bf7640e0a506",
-  "sig": "OolPzs2rkS4qNWc6t+yWtxpBzLzZoKs8fr8jfsWIVU1npg+kKYFKRa6hr+GQCkTL4xhDLbXESVvdc3CTEtCGXg==",
-  "restart": false,
+  "version": "1.8.44",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/0686865968d7d4772f95be1d16fc96fb8ff4ace7/EWFtools-Setup.exe",
+  "sha256": "636a2f086ed8d25e1d05df1ee0ec532ea90427893200af98b371719bb986c589",
+  "sig": "yhUo4CyAQCB9nM2T6qZYYz0j32wpm2yCHWW5s27xaz9wawrSuaiScm775l05aIh1cJO8DHdZP/pkqFch1k3B7w==",
+  "restart": true,
   "notes": {
-    "en": "Better Smart Mask in Anime mode: more covered gaps between hair and fingers now open and stay open from frame to frame, fewer lost strands and fewer leftovers from other frames. Generating the matte takes longer than before.",
-    "pt": "Smart Mask melhor no modo Anime: mais vãos entre cabelos e dedos abrem e continuam abertos de um quadro para o outro, menos fios perdidos e menos restos de outros quadros. Gerar o matte demora mais que antes."
+    "en": "Big update. Interpolation has a new tab, with a mask that guides the character, Even pace for smoother slow motion and straight cuts on scene changes. The Dead Frames result becomes the chosen clip in the other tabs. Simpler Upscale and many fixes. The full list is in Updates.",
+    "pt": "Atualização grande. A Interpolação tem uma aba nova, com máscara para guiar o personagem, Ritmo certo para uma câmera lenta mais lisa e corte direto nas trocas de cena. O resultado do Dead Frames já vira o clip escolhido nas outras abas. Upscale mais simples e muitos consertos. A lista completa está em Updates."
   },
   "previous": {
-    "version": "1.8.42",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/c33b99f0b4b45b17f4bb8b9450d0ab75ebe8b315/EWFtools-Setup.exe",
-    "sha256": "bd4c4059dd169545db667414459f8afb0ddec428c1f8596e0b949e6a19601032",
-    "sig": "kzgKL4RfSSNpdH09uXNLdWRs/otvGUAM5A++VfK5O2LcrO/aI1TJfI3akJr42jnPxYUsiSyZXUalLH9fRWxcYA=="
+    "version": "1.8.43",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/8b6055f1247325187686af115b8bea0773000bed/EWFtools-Setup.exe",
+    "sha256": "089426e90bfc595206b5ac589724b6f58f430018a2131da8a587bf7640e0a506",
+    "sig": "OolPzs2rkS4qNWc6t+yWtxpBzLzZoKs8fr8jfsWIVU1npg+kKYFKRa6hr+GQCkTL4xhDLbXESVvdc3CTEtCGXg=="
   }
 }
