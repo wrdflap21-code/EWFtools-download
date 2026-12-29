@@ -1,17 +1,17 @@
 {
-  "version": "1.8.45",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/41ea5709346e728c72421db2d71829a42bb741ed/EWFtools-Setup.exe",
-  "sha256": "72ee9b22d52321ee608ff98d8801277caea293bdec88d369a9c4b2cdcf876776",
-  "sig": "3z/MVPi9CQi7seCA7qqIDNroLq/NZAZloI4rt45E6qDuOhyr50BiS2AmXWIBubOqyXXbxL2y4uYNN6KeHO+2Sw==",
+  "version": "1.9.0",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/d85602d317e5b0fd5a0b01fe5309585aa6595f3a/EWFtools-Setup.exe",
+  "sha256": "af4490508a65059f0e93b91bb56827471bff0312c1199624d9ddab1a7a62f017",
+  "sig": "dK+z5ssnCLBjut0t6AZcCUWQoNIudRgIS4zV54/P09JFsazj+vgWZfaG8IgSs+tMH9U6a2k/BC1XKGdIM22YpA==",
   "restart": true,
   "notes": {
-    "en": "New installer: new look, Relight, Parallax and Smart Mask install separately, choose which After Effects versions show the panel, and What's new with pictures for each tool.",
-    "pt": "Instalador novo: visual novo, Relight, Parallax e Smart Mask instalados separados, escolha em quais versões do After Effects o painel aparece, e novidades com imagens de cada ferramenta."
+    "en": "Relight Light mode is now free. New Relight editor with a 3D camera and over 100 shadows, a faster Normal mode, keyframes in Parallax, a faster Smart Mask, a Video mode in 3D Depth and one folder for every result.",
+    "pt": "O modo Light do Relight agora é grátis. Editor novo do Relight com câmera 3D e mais de 100 sombras, modo Normal mais rápido, keyframes no Parallax, Smart Mask mais rápido, modo Video no 3D Depth e uma pasta só para todos os resultados."
   },
   "previous": {
-    "version": "1.8.44",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/8adbd89cc78036e0a1ecf826255e563f548959d8/EWFtools-Setup.exe",
-    "sha256": "1b93727da4384e744693f3879c63e64e191d41fbf3c96d273d2ea47248cff230",
-    "sig": "9GA+zKm1KMmekWO9HUDEjs61Awe5aooARHj8OL+H46eVmBxEdWmO3hxlgZd2hbiGYY0hbLT2ncTAwlcL5qLCVQ=="
+    "version": "1.8.45",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/41ea5709346e728c72421db2d71829a42bb741ed/EWFtools-Setup.exe",
+    "sha256": "72ee9b22d52321ee608ff98d8801277caea293bdec88d369a9c4b2cdcf876776",
+    "sig": "3z/MVPi9CQi7seCA7qqIDNroLq/NZAZloI4rt45E6qDuOhyr50BiS2AmXWIBubOqyXXbxL2y4uYNN6KeHO+2Sw=="
   }
 }
