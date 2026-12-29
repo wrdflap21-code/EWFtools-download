@@ -12,7 +12,7 @@
 
 > **Windows only.** EWFtools works on Windows 10 and 11 (64-bit). There is no macOS or Linux version.
 
-EWFtools is an After Effects panel made for anime editors. It cleans up a clip, adds the frames it is missing, makes it sharper, relights it and cuts the character out, all without leaving After Effects. Dead Frames and Interpolate up to 4× are free. The other tools need a Pro key.
+EWFtools is an After Effects panel made for anime editors. It cleans up a clip, adds the frames it is missing, makes it sharper, relights it and cuts the character out, all without leaving After Effects. Dead Frames, Interpolate up to 4× and Relight in Light mode are free. The rest needs a Pro key.
 
 ## Tools
 
@@ -24,8 +24,9 @@ EWFtools is an After Effects panel made for anime editors. It cleans up a clip, 
 | **Interpolate** | creates in-between frames, up to 4×, keeping transparency | ✔ | ✔ |
 | **Interpolate Max** | above 4×, up to 16×, with a mode made for anime, RIFE 4.26 for less ghosting, a mask that guides the character and an even pace for slow motion | | ✔ |
 | **Upscale** | raises the resolution, up to 8× | | ✔ |
-| **Relight** | puts new light in the scene, with manga shadows | | ✔ |
-| **Parallax** | splits an image into layers and moves a 3D camera in After Effects | | ✔ |
+| **Relight Light** | puts new light in the scene, with over 100 shadow shapes. Runs on any PC, no graphics card needed | ✔ | ✔ |
+| **Relight** | Normal mode, with finer volume from the graphics card, and a 3D camera that moves through the lit scene | | ✔ |
+| **Parallax** | splits an image into layers and moves a 3D camera in After Effects, with keyframes | | ✔ |
 | **3D Depth** (beta) | makes a stable depth map video of your clip and puts it on the timeline | | ✔ |
 | **Smart Mask** (beta) | click the character and get a cutout matte for the whole clip, sent to After Effects as a new comp with a Luma Matte | | ✔ |
 
@@ -35,7 +36,7 @@ EWFtools is an After Effects panel made for anime editors. It cleans up a clip, 
 
 <table align="center">
   <tr>
-    <td align="center"><img src="assets/win-home.png" alt="The panel home with every tool" width="270"><br><sub><b>Home</b>: every tool in one place</sub></td>
+    <td align="center"><img src="assets/win-home.png" alt="The panel home with every tool (Pro)" width="270"><br><sub><b>Home</b>: every tool in one place (without a key, only the free ones show)</sub></td>
     <td align="center"><img src="assets/win-dead.png" alt="Dead Frames removing repeated frames" width="300"><br><sub><b>Dead Frames</b>: clip, range and detection</sub></td>
     <td align="center"><img src="assets/win-themes.png" alt="The panel home, switching between three of its themes" width="270"><br><sub><b>Themes</b>: pick your look</sub></td>
   </tr>
@@ -52,6 +53,7 @@ EWFtools is an After Effects panel made for anime editors. It cleans up a clip, 
 
 | Version | What changed |
 |---|---|
+| **1.9.0** | **Relight** in Light mode is now free and runs on any PC. New Relight editor with a keyframe timeline, a speed graph, more light presets and over 100 shadow shapes, plus a 3D camera (Pro, uses the Parallax models). Normal mode is faster with the same quality. **Parallax** camera has keyframes. **Smart Mask** has a new window and is faster. **3D Depth** has a Video mode. Every result goes to a single folder that you choose, and a Windows notification tells you when a tool finishes. Without a key, only the free tools are shown. |
 | **1.8.45** | The **installer** has a new look. Relight, Parallax and Smart Mask now install and are removed separately, so you download only what you use. A new After Effects tab shows the versions on your PC and lets you choose where the panel appears. What's new is grouped by tool, with pictures that open large when you click them. |
 | **1.8.44** | **Interpolate** has a new 3-step tab. *Guide with the mask* moves the character apart from the background to reduce ghosting, and *Even pace* creates more frames where the motion is bigger, for smoother slow motion (both Pro). Scene changes cut straight in every model, and a notice tells you when the clip is too large for your graphics card. The **Dead Frames** result becomes the chosen clip in the other tabs. **Upscale** is simpler, without the single-frame preview. Choose the clip once and every tab uses it, in all themes. Fixes: the tutorial shows again in every tab, results keep the width of clips with non-square pixels, and the Smart Mask really stops when you cancel it. |
 | **1.8.43** | Better Smart Mask in Anime mode: more covered gaps between hair and fingers open and stay open from frame to frame, fewer lost strands and leftovers from other frames. Generating the matte takes longer than before. |
@@ -84,8 +86,9 @@ To free disk space later, click **Remove models** in the installer or in the pan
 | System | Windows 10 or 11, 64-bit (Windows only, no macOS or Linux) |
 | After Effects | 2022 or newer (built on 2027, older versions are not tested) |
 | Disk | about 1 GB for the free setup, up to about 20 GB with every Pro model |
-| Download per tool | Smart Mask 1.1 GB, Parallax 2 GB, Relight 4.1 GB. These three and Interpolate Max share an AI engine of 4.5 GB, downloaded once |
-| Relight, Parallax and Smart Mask | NVIDIA GPU. AMD Radeon RX 9000 and 7000 (including the RX 7600) is experimental. Relight runs much faster on AMD in Normal mode since 1.8.22, and has lighter modes for weaker cards |
+| Download per tool | Relight Light 60 MB, Smart Mask 1.1 GB, Parallax 2 GB, Relight 4.1 GB. The last three and Interpolate Max share an AI engine of 4.5 GB, downloaded once |
+| Relight Light | any PC, no graphics card needed |
+| Relight (Normal), Parallax and Smart Mask | NVIDIA GPU. AMD Radeon RX 9000 and 7000 (including the RX 7600) is experimental. Relight runs much faster on AMD in Normal mode since 1.8.22 |
 | Interpolate Max | NVIDIA, or AMD Radeon RX 9070 / 9060 XT / 7900 / 7800 XT / 7700 / 7650 / 7600 with an up-to-date driver (AMD is experimental) |
 
 ## Getting Pro
