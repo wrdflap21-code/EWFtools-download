@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>EWF</b> = <b>E</b>dit <b>W</b>ork <b>F</b>low &nbsp;·&nbsp; English, Português, Español &nbsp;·&nbsp; Windows &nbsp;·&nbsp; After Effects 2022+
+  <b>EWF</b> = <b>E</b>dit <b>W</b>ork <b>F</b>low &nbsp;·&nbsp; English, Português, Español &nbsp;·&nbsp; Windows &nbsp;·&nbsp; After Effects 2020+
 </p>
 
 > **Windows only.** EWFtools works on Windows 10 and 11 (64-bit). There is no macOS or Linux version.
@@ -74,7 +74,7 @@ The full list is in the panel (**Updates**) and in the installer (**What's new**
 
 1. Download `EWFtools-Setup.exe` and run it. It is not code-signed, so Windows may show "Windows protected your PC": click **More info**, then **Run anyway**.
 2. Choose what to install and click **Install**. Each tool can be installed on its own, and models are downloaded from their authors' own addresses.
-   - More than one After Effects? Open the **After Effects** tab and choose where the panel appears. After Effects 2021 and older are listed as not compatible.
+   - More than one After Effects? Open the **After Effects** tab and choose where the panel appears. After Effects 2020 and 2021 get their own copy of the panel. 2019 and older are listed as not compatible.
 3. Restart After Effects and open **Window > Extensions > EWFtools**.
 
 To free disk space later, click **Remove models** in the installer or in the panel's Install tab. You can download them again at any time.
@@ -84,7 +84,7 @@ To free disk space later, click **Remove models** in the installer or in the pan
 | | |
 |---|---|
 | System | Windows 10 or 11, 64-bit (Windows only, no macOS or Linux) |
-| After Effects | 2022 or newer (built on 2027, older versions are not tested) |
+| After Effects | 2020 or newer (built on 2027, also tested on 2020) |
 | Disk | about 1 GB for the free setup, up to about 20 GB with every Pro model |
 | Download per tool | Relight Light 60 MB, Smart Mask 1.1 GB, Parallax 2 GB, Relight 4.1 GB. The last three and Interpolate Max share an AI engine of 4.5 GB, downloaded once |
 | Relight Light | any PC, no graphics card needed |
