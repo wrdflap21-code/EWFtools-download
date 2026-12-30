@@ -1,12 +1,12 @@
 {
-  "version": "1.9.2",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/90bad357634060868e60ebb13e552e0a83b148db/EWFtools-Setup.exe",
-  "sha256": "165b035ba8f8c6006c6b7a690e805a15b490885e6eba6cf9704a8c254b24893a",
-  "sig": "ujbqScVcgZPpiMOmOF2qD4/T1MybNUZYoHMU/KxGQtLT/MB/Nx0BtYaG+qfjdN1gKhvvuZRwkHwpZoXvKs5W7g==",
+  "version": "1.9.3",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/6e54c40021610f03a086970d661a9f9fe1bac644/EWFtools-Setup.exe",
+  "sha256": "2ee13d47ed1c4978d685883d0932d1a6a36e46e118bbddc15038dc9b2cac6909",
+  "sig": "BzjorHcx1L4DY0z4eJQLe3H/iVn7M6+bmpWzqP2YW3g0bEs+pcst0hTsN2pX823rcaM0Yl3bqN7M4zd27CqjeQ==",
   "restart": true,
   "notes": {
-    "en": "Panel: EWFtools now installs on After Effects 2020 and 2021, as a separate copy. Interpolation: slow motion no longer stutters on repeated drawings or on the empty transparency of After Effects renders. Smart Mask: clicking after tracking shows the new selection. Installer: Remove models works while it is already open.",
-    "pt": "Painel: o EWFtools agora instala no After Effects 2020 e 2021, numa cópia separada. Interpolação: a câmera lenta não trava mais com desenhos repetidos nem com a transparência vazia dos renders do After. Smart Mask: clicar depois do tracking mostra a nova seleção. Instalador: Remover modelos funciona com ele já aberto."
+    "en": "Fixes the update being blocked by Windows Defender (a false alarm on the 1.9.2 installer). Includes everything from 1.9.2: After Effects 2020 and 2021, smoother slow motion, Smart Mask click after tracking.",
+    "pt": "Corrige a atualização bloqueada pelo Windows Defender (alarme falso no instalador 1.9.2). Traz tudo da 1.9.2: After Effects 2020 e 2021, câmera lenta mais lisa, clique depois do tracking no Smart Mask."
   },
   "previous": {
     "version": "1.9.1",
