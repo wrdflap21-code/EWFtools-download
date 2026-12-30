@@ -1,17 +1,17 @@
 {
-  "version": "1.9.1",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/503d3f2b476e3f567d5bdeb33cbd44b0a0b51245/EWFtools-Setup.exe",
-  "sha256": "b898ee835aa3da2069589364e6954386742f2448665768ce2f5c44c83381f633",
-  "sig": "W4vOUbeWOM/mOCUrb8px/pk+C+TbAa9iAXllZdNOyyjGkqSHcHxVh8GpcK0DW3KbKyU+zSSn6iDUWW+VWZy+QQ==",
-  "restart": false,
+  "version": "1.9.2",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/90bad357634060868e60ebb13e552e0a83b148db/EWFtools-Setup.exe",
+  "sha256": "165b035ba8f8c6006c6b7a690e805a15b490885e6eba6cf9704a8c254b24893a",
+  "sig": "ujbqScVcgZPpiMOmOF2qD4/T1MybNUZYoHMU/KxGQtLT/MB/Nx0BtYaG+qfjdN1gKhvvuZRwkHwpZoXvKs5W7g==",
+  "restart": true,
   "notes": {
-    "en": "Installer: fixed the error that stopped the installation on some PCs while preparing Python.",
-    "pt": "Instalador: corrigido o erro que parava a instalação em alguns PCs ao preparar o Python."
+    "en": "Panel: EWFtools now installs on After Effects 2020 and 2021, as a separate copy. Interpolation: slow motion no longer stutters on repeated drawings or on the empty transparency of After Effects renders. Smart Mask: clicking after tracking shows the new selection. Installer: Remove models works while it is already open.",
+    "pt": "Painel: o EWFtools agora instala no After Effects 2020 e 2021, numa cópia separada. Interpolação: a câmera lenta não trava mais com desenhos repetidos nem com a transparência vazia dos renders do After. Smart Mask: clicar depois do tracking mostra a nova seleção. Instalador: Remover modelos funciona com ele já aberto."
   },
   "previous": {
-    "version": "1.9.0",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/d85602d317e5b0fd5a0b01fe5309585aa6595f3a/EWFtools-Setup.exe",
-    "sha256": "af4490508a65059f0e93b91bb56827471bff0312c1199624d9ddab1a7a62f017",
-    "sig": "dK+z5ssnCLBjut0t6AZcCUWQoNIudRgIS4zV54/P09JFsazj+vgWZfaG8IgSs+tMH9U6a2k/BC1XKGdIM22YpA=="
+    "version": "1.9.1",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/503d3f2b476e3f567d5bdeb33cbd44b0a0b51245/EWFtools-Setup.exe",
+    "sha256": "b898ee835aa3da2069589364e6954386742f2448665768ce2f5c44c83381f633",
+    "sig": "W4vOUbeWOM/mOCUrb8px/pk+C+TbAa9iAXllZdNOyyjGkqSHcHxVh8GpcK0DW3KbKyU+zSSn6iDUWW+VWZy+QQ=="
   }
 }
