@@ -53,6 +53,7 @@ EWFtools is an After Effects panel made for anime editors. It cleans up a clip, 
 
 | Version | What changed |
 |---|---|
+| **1.9.5** | The Buy a key button in the panel and in the installer now opens the EWFtools page, right at the Free and Pro plans. |
 | **1.9.4** | When an error shows up you can send it to support with one click (your Discord @ is required). Fixes the 'too few frames' interpolation error. Updated graphics card list in Settings, now with GTX 1650 and 1660. |
 | **1.9.0** | **Relight** in Light mode is now free and runs on any PC. New Relight editor with a keyframe timeline, a speed graph, more light presets and over 100 shadow shapes, plus a 3D camera (Pro, uses the Parallax models). Normal mode is faster with the same quality. **Parallax** camera has keyframes. **Smart Mask** has a new window and is faster. **3D Depth** has a Video mode. Every result goes to a single folder that you choose, and a Windows notification tells you when a tool finishes. Without a key, only the free tools are shown. |
 | **1.8.45** | The **installer** has a new look. Relight, Parallax and Smart Mask now install and are removed separately, so you download only what you use. A new After Effects tab shows the versions on your PC and lets you choose where the panel appears. What's new is grouped by tool, with pictures that open large when you click them. |
