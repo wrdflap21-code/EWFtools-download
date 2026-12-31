@@ -89,7 +89,7 @@ To free disk space later, click **Remove models** in the installer or in the pan
 | Disk | about 1 GB for the free setup, up to about 20 GB with every Pro model |
 | Download per tool | Relight Light 60 MB, Smart Mask 1.1 GB, Parallax 2 GB, Relight 4.1 GB. The last three and Interpolate Max share an AI engine of 4.5 GB, downloaded once |
 | Relight Light | any PC, no graphics card needed |
-| Relight (Normal), Parallax and Smart Mask | NVIDIA GPU, or AMD Radeon RX 7000 and 9000. Tested on the RX 7800 XT and RX 7600; the other AMD cards should work, but have not been tested yet. Relight runs much faster on AMD in Normal mode since 1.8.22 |
+| Relight (Normal), Parallax and Smart Mask | NVIDIA RTX or GTX 16 series (GTX 10 and older are not supported), or AMD Radeon RX 7000 and 9000. Tested on the RX 7800 XT and RX 7600; the other AMD cards should work, but have not been tested yet. Relight runs much faster on AMD in Normal mode since 1.8.22 |
 | Interpolate Max | NVIDIA, or AMD Radeon RX 9070 / 9060 XT / 7900 / 7800 XT / 7700 / 7650 / 7600 with an up-to-date driver (tested on the RX 7800 XT and RX 7600) |
 
 ## Getting Pro
