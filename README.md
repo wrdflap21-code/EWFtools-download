@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/wrdflap21-code/EWFtools-download/raw/main/EWFtools-Setup.exe"><img src="assets/download.svg" alt="Download the EWFtools installer for Windows" width="260"></a>
   &nbsp;
-  <a href="https://ko-fi.com/flapwrd"><img src="assets/buy-key.svg" alt="Buy a Pro key on Ko-fi" width="170"></a>
+  <a href="https://ko-fi.com/s/af734327c8"><img src="assets/buy-key.svg" alt="Buy a Pro key on Ko-fi" width="170"></a>
 </p>
 
 <p align="center">
@@ -95,7 +95,7 @@ To free disk space later, click **Remove models** in the installer or in the pan
 ## Getting Pro
 
 1. Copy your **PC code** from the installer or from the panel (Settings > Key).
-2. Buy a key at [ko-fi.com/flapwrd](https://ko-fi.com/flapwrd) and send the PC code with your purchase.
+2. Buy a key at [ko-fi.com/s/af734327c8](https://ko-fi.com/s/af734327c8) and send the PC code with your purchase.
 3. Paste the key you receive and click **Activate**.
 
 The key is tied to your PC and keeps working after you reformat it. Keep it somewhere safe.
