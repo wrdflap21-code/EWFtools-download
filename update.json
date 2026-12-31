@@ -1,17 +1,17 @@
 {
-  "version": "1.9.4",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/cce5cb2d3ac8c73a2a7e2b1b2d6da99dc71475a2/EWFtools-Setup.exe",
-  "sha256": "deeceae5ac986aece132ee855bab5be944b89f661b31319013430e240c74a1be",
-  "sig": "94nWYb6WsJ4QJfG637w4XkBeaC8gxy73H3RkG4WfuJmNrZ3YAkYbWqoksWMoPS4gssfjCpHnMbLo6kb6uBJGgQ==",
+  "version": "1.9.5",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/89e159f0d2e331e9ec3fd66bca176b0377e7594b/EWFtools-Setup.exe",
+  "sha256": "0cb87b098bb1ee3044e8b07e9f41bf9304eb3ee543831ffcd0a3a9054be6d2d7",
+  "sig": "KXGA115KyegkEq7WeQz9ZMcuPS2yG7PNmqXY7CirkceLwhxXl2p9sTMaVkoLpLMIiRoElpQDQay2VX6Bkj2TlA==",
   "restart": true,
   "notes": {
-    "en": "When an error shows up you can now send it to support with one click (your Discord @ is required). Fixes the 'too few frames' interpolation error. Settings: updated list of graphics cards, now with GTX 1650 and 1660.",
-    "pt": "Quando der um erro, agora dá para enviar ao suporte com um clique (precisa do seu @ do Discord). Corrige o erro de poucos frames na interpolação. Ajustes: lista de placas atualizada, agora com GTX 1650 e 1660."
+    "en": "The Buy a key button now opens the EWFtools page, right at the Free and Pro plans.",
+    "pt": "O botão Comprar uma key agora abre a página do EWFtools direto nos planos Grátis e Pro."
   },
   "previous": {
-    "version": "1.9.3",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/6e54c40021610f03a086970d661a9f9fe1bac644/EWFtools-Setup.exe",
-    "sha256": "2ee13d47ed1c4978d685883d0932d1a6a36e46e118bbddc15038dc9b2cac6909",
-    "sig": "BzjorHcx1L4DY0z4eJQLe3H/iVn7M6+bmpWzqP2YW3g0bEs+pcst0hTsN2pX823rcaM0Yl3bqN7M4zd27CqjeQ=="
+    "version": "1.9.4",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/cce5cb2d3ac8c73a2a7e2b1b2d6da99dc71475a2/EWFtools-Setup.exe",
+    "sha256": "deeceae5ac986aece132ee855bab5be944b89f661b31319013430e240c74a1be",
+    "sig": "94nWYb6WsJ4QJfG637w4XkBeaC8gxy73H3RkG4WfuJmNrZ3YAkYbWqoksWMoPS4gssfjCpHnMbLo6kb6uBJGgQ=="
   }
 }
