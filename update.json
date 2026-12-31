@@ -1,17 +1,17 @@
 {
-  "version": "1.9.3",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/6e54c40021610f03a086970d661a9f9fe1bac644/EWFtools-Setup.exe",
-  "sha256": "2ee13d47ed1c4978d685883d0932d1a6a36e46e118bbddc15038dc9b2cac6909",
-  "sig": "BzjorHcx1L4DY0z4eJQLe3H/iVn7M6+bmpWzqP2YW3g0bEs+pcst0hTsN2pX823rcaM0Yl3bqN7M4zd27CqjeQ==",
+  "version": "1.9.4",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/cce5cb2d3ac8c73a2a7e2b1b2d6da99dc71475a2/EWFtools-Setup.exe",
+  "sha256": "deeceae5ac986aece132ee855bab5be944b89f661b31319013430e240c74a1be",
+  "sig": "94nWYb6WsJ4QJfG637w4XkBeaC8gxy73H3RkG4WfuJmNrZ3YAkYbWqoksWMoPS4gssfjCpHnMbLo6kb6uBJGgQ==",
   "restart": true,
   "notes": {
-    "en": "Fixes the update being blocked by Windows Defender (a false alarm on the 1.9.2 installer). Includes everything from 1.9.2: After Effects 2020 and 2021, smoother slow motion, Smart Mask click after tracking.",
-    "pt": "Corrige a atualização bloqueada pelo Windows Defender (alarme falso no instalador 1.9.2). Traz tudo da 1.9.2: After Effects 2020 e 2021, câmera lenta mais lisa, clique depois do tracking no Smart Mask."
+    "en": "When an error shows up you can now send it to support with one click (your Discord @ is required). Fixes the 'too few frames' interpolation error. Settings: updated list of graphics cards, now with GTX 1650 and 1660.",
+    "pt": "Quando der um erro, agora dá para enviar ao suporte com um clique (precisa do seu @ do Discord). Corrige o erro de poucos frames na interpolação. Ajustes: lista de placas atualizada, agora com GTX 1650 e 1660."
   },
   "previous": {
-    "version": "1.9.1",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/503d3f2b476e3f567d5bdeb33cbd44b0a0b51245/EWFtools-Setup.exe",
-    "sha256": "b898ee835aa3da2069589364e6954386742f2448665768ce2f5c44c83381f633",
-    "sig": "W4vOUbeWOM/mOCUrb8px/pk+C+TbAa9iAXllZdNOyyjGkqSHcHxVh8GpcK0DW3KbKyU+zSSn6iDUWW+VWZy+QQ=="
+    "version": "1.9.3",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/6e54c40021610f03a086970d661a9f9fe1bac644/EWFtools-Setup.exe",
+    "sha256": "2ee13d47ed1c4978d685883d0932d1a6a36e46e118bbddc15038dc9b2cac6909",
+    "sig": "BzjorHcx1L4DY0z4eJQLe3H/iVn7M6+bmpWzqP2YW3g0bEs+pcst0hTsN2pX823rcaM0Yl3bqN7M4zd27CqjeQ=="
   }
 }
