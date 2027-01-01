@@ -1,17 +1,17 @@
 {
-  "version": "1.9.7",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/425cc82fd1eead13175acbfeb1dab6b06f6a4a69/EWFtools-Setup.exe",
-  "sha256": "d453a94cb12c9113121d59478dfc3f79731bb972bebb02e70f68d1077a12af78",
-  "sig": "wgRmtNwO5CWwyDamzubbstbinDXr8+YN1zivyqdkO9r21WP84E3pQ2LRiQUECQnfcZ5qWCOLn3/HBzW9QnKezg==",
+  "version": "1.9.8",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/9600bd88b01a5fc3306384c816ffb7fd0c379596/EWFtools-Setup.exe",
+  "sha256": "9d9300cbc03781b78ae1abfdac824a88a43d47be8e9f6d4e47451f6baf933196",
+  "sig": "8LpPend3ejlic/ewc8YRjrHDM5JmEC0xlngrDolDT8ZnJg6qmJkP6ZqS93KY3nJ47jLb0t07DR4Zc8e8mH4lfg==",
   "restart": true,
   "notes": {
-    "en": "Relight (Normal mode) on AMD Radeon cards is now much faster, with the same image quality.",
-    "pt": "O Relight (modo Normal) em placas AMD Radeon ficou bem mais rápido, com a mesma qualidade de imagem."
+    "en": "Relight, 3D Camera, Parallax and Smart Mask now show a timer while they work, and how long it took when they finish.",
+    "pt": "Relight, 3D Camera, Parallax e Smart Mask agora mostram um relógio enquanto trabalham e, no fim, quanto demorou."
   },
   "previous": {
-    "version": "1.9.6",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/f0a10ed5281b6a2aa7065053a35e91c5a40d7aa4/EWFtools-Setup.exe",
-    "sha256": "0c670087720b3f8b394fe95ccadb1abffd8e106e8736375257e487887dee6374",
-    "sig": "rEz+FinexP/Rr3XCgZ4rPgoEgt9pyuxXNTnMEEIteVLWWtZfyqvGKYdeIQl3Rg0CPjNJgS0u4DJzoVAGNnB+Dg=="
+    "version": "1.9.7",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/425cc82fd1eead13175acbfeb1dab6b06f6a4a69/EWFtools-Setup.exe",
+    "sha256": "d453a94cb12c9113121d59478dfc3f79731bb972bebb02e70f68d1077a12af78",
+    "sig": "wgRmtNwO5CWwyDamzubbstbinDXr8+YN1zivyqdkO9r21WP84E3pQ2LRiQUECQnfcZ5qWCOLn3/HBzW9QnKezg=="
   }
 }
