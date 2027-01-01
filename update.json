@@ -1,17 +1,17 @@
 {
-  "version": "1.9.5",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/89e159f0d2e331e9ec3fd66bca176b0377e7594b/EWFtools-Setup.exe",
-  "sha256": "0cb87b098bb1ee3044e8b07e9f41bf9304eb3ee543831ffcd0a3a9054be6d2d7",
-  "sig": "KXGA115KyegkEq7WeQz9ZMcuPS2yG7PNmqXY7CirkceLwhxXl2p9sTMaVkoLpLMIiRoElpQDQay2VX6Bkj2TlA==",
+  "version": "1.9.6",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/f0a10ed5281b6a2aa7065053a35e91c5a40d7aa4/EWFtools-Setup.exe",
+  "sha256": "0c670087720b3f8b394fe95ccadb1abffd8e106e8736375257e487887dee6374",
+  "sig": "rEz+FinexP/Rr3XCgZ4rPgoEgt9pyuxXNTnMEEIteVLWWtZfyqvGKYdeIQl3Rg0CPjNJgS0u4DJzoVAGNnB+Dg==",
   "restart": true,
   "notes": {
-    "en": "The Buy a key button now opens the EWFtools page, right at the Free and Pro plans.",
-    "pt": "O botão Comprar uma key agora abre a página do EWFtools direto nos planos Grátis e Pro."
+    "en": "If the chosen layer changed (a Pre-compose, for example), the panel now warns you before starting instead of only at the end. A rendered composition now keeps the same length as the original layer.",
+    "pt": "Se a camada escolhida mudou (um Pre-compose, por exemplo), o painel agora avisa antes de começar, e não só no final. A composição renderizada agora fica do mesmo tamanho da camada original."
   },
   "previous": {
-    "version": "1.9.4",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/cce5cb2d3ac8c73a2a7e2b1b2d6da99dc71475a2/EWFtools-Setup.exe",
-    "sha256": "deeceae5ac986aece132ee855bab5be944b89f661b31319013430e240c74a1be",
-    "sig": "94nWYb6WsJ4QJfG637w4XkBeaC8gxy73H3RkG4WfuJmNrZ3YAkYbWqoksWMoPS4gssfjCpHnMbLo6kb6uBJGgQ=="
+    "version": "1.9.5",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/89e159f0d2e331e9ec3fd66bca176b0377e7594b/EWFtools-Setup.exe",
+    "sha256": "0cb87b098bb1ee3044e8b07e9f41bf9304eb3ee543831ffcd0a3a9054be6d2d7",
+    "sig": "KXGA115KyegkEq7WeQz9ZMcuPS2yG7PNmqXY7CirkceLwhxXl2p9sTMaVkoLpLMIiRoElpQDQay2VX6Bkj2TlA=="
   }
 }
