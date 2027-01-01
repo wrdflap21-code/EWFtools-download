@@ -1,17 +1,17 @@
 {
-  "version": "1.9.6",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/f0a10ed5281b6a2aa7065053a35e91c5a40d7aa4/EWFtools-Setup.exe",
-  "sha256": "0c670087720b3f8b394fe95ccadb1abffd8e106e8736375257e487887dee6374",
-  "sig": "rEz+FinexP/Rr3XCgZ4rPgoEgt9pyuxXNTnMEEIteVLWWtZfyqvGKYdeIQl3Rg0CPjNJgS0u4DJzoVAGNnB+Dg==",
+  "version": "1.9.7",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/425cc82fd1eead13175acbfeb1dab6b06f6a4a69/EWFtools-Setup.exe",
+  "sha256": "d453a94cb12c9113121d59478dfc3f79731bb972bebb02e70f68d1077a12af78",
+  "sig": "wgRmtNwO5CWwyDamzubbstbinDXr8+YN1zivyqdkO9r21WP84E3pQ2LRiQUECQnfcZ5qWCOLn3/HBzW9QnKezg==",
   "restart": true,
   "notes": {
-    "en": "If the chosen layer changed (a Pre-compose, for example), the panel now warns you before starting instead of only at the end. A rendered composition now keeps the same length as the original layer.",
-    "pt": "Se a camada escolhida mudou (um Pre-compose, por exemplo), o painel agora avisa antes de começar, e não só no final. A composição renderizada agora fica do mesmo tamanho da camada original."
+    "en": "Relight (Normal mode) on AMD Radeon cards is now much faster, with the same image quality.",
+    "pt": "O Relight (modo Normal) em placas AMD Radeon ficou bem mais rápido, com a mesma qualidade de imagem."
   },
   "previous": {
-    "version": "1.9.5",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/89e159f0d2e331e9ec3fd66bca176b0377e7594b/EWFtools-Setup.exe",
-    "sha256": "0cb87b098bb1ee3044e8b07e9f41bf9304eb3ee543831ffcd0a3a9054be6d2d7",
-    "sig": "KXGA115KyegkEq7WeQz9ZMcuPS2yG7PNmqXY7CirkceLwhxXl2p9sTMaVkoLpLMIiRoElpQDQay2VX6Bkj2TlA=="
+    "version": "1.9.6",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/f0a10ed5281b6a2aa7065053a35e91c5a40d7aa4/EWFtools-Setup.exe",
+    "sha256": "0c670087720b3f8b394fe95ccadb1abffd8e106e8736375257e487887dee6374",
+    "sig": "rEz+FinexP/Rr3XCgZ4rPgoEgt9pyuxXNTnMEEIteVLWWtZfyqvGKYdeIQl3Rg0CPjNJgS0u4DJzoVAGNnB+Dg=="
   }
 }
