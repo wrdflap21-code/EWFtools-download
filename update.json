@@ -1,17 +1,17 @@
 {
-  "version": "1.9.11",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/429402e7af2257dc45d48cfc38295af09b540a67/EWFtools-Setup.exe",
-  "sha256": "f6425c58296a50869d93455e5383135a0367848426c8284f5010b5d83882ac87",
-  "sig": "v+0LN7S71bLDjHtGCFyvDH+9TxqcoHCqgaqHKXIcVjZbOcIKwHg1czBm3TGjR+RkGDJ1o/8KIMLvORXodo+RKQ==",
+  "version": "1.9.12",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/aff21831de644e9a4bcb802e1da9c7aca9c372ba/EWFtools-Setup.exe",
+  "sha256": "8aade08040a329c226349a210275196f026b553ff502cce48b978c04da176ab5",
+  "sig": "qcVEnHkjMDqfKsNydYSj1pqviIGrMU6KeywRNRPCETE3gUwzcbfyZuM8moKvjK5LsFvvorSN0U7D38CO4kEHWg==",
   "restart": true,
   "notes": {
-    "en": "When an error appears in Relight, Parallax or Smart Mask, you can now send it to support with one button.",
-    "pt": "Quando der erro no Relight, no Parallax ou no Smart Mask, agora dá para enviar ao suporte com um botão."
+    "en": "Fixes a false antivirus alarm that blocked the installer.",
+    "pt": "Corrige um alarme falso do antivírus que bloqueava o instalador."
   },
   "previous": {
-    "version": "1.9.10",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/691fbc5b5255524fb01191af20671d173e2e3dc2/EWFtools-Setup.exe",
-    "sha256": "852122e8aca17c4672976ad2c757230e49d206f301ef49cf213aa1df991e15f1",
-    "sig": "95EzK6TAZAwEmpwD41iDl4tdJwdNxCBD1ttiiOEB6M/14FrJEn5OyBRSFIc3Rat472usOR5Ra33uAlPQYaxi3g=="
+    "version": "1.9.11",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/429402e7af2257dc45d48cfc38295af09b540a67/EWFtools-Setup.exe",
+    "sha256": "f6425c58296a50869d93455e5383135a0367848426c8284f5010b5d83882ac87",
+    "sig": "v+0LN7S71bLDjHtGCFyvDH+9TxqcoHCqgaqHKXIcVjZbOcIKwHg1czBm3TGjR+RkGDJ1o/8KIMLvORXodo+RKQ=="
   }
 }

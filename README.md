@@ -53,6 +53,7 @@ EWFtools is an After Effects panel made for anime editors. It cleans up a clip, 
 
 | Version | What changed |
 |---|---|
+| **1.9.12** | Fixes a false antivirus alarm that blocked the installer. |
 | **1.9.11** | When an error appears in Relight, Parallax or Smart Mask, you can now send it to support with one button. |
 | **1.9.10** | Relight repairs a missing library in more cases, and shows the reason if it cannot. |
 | **1.9.9** | Interpolation is faster with the same quality. Relight now repairs itself if a library is missing on your PC. |
