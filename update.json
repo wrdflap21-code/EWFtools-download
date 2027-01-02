@@ -1,17 +1,17 @@
 {
-  "version": "1.9.10",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/691fbc5b5255524fb01191af20671d173e2e3dc2/EWFtools-Setup.exe",
-  "sha256": "852122e8aca17c4672976ad2c757230e49d206f301ef49cf213aa1df991e15f1",
-  "sig": "95EzK6TAZAwEmpwD41iDl4tdJwdNxCBD1ttiiOEB6M/14FrJEn5OyBRSFIc3Rat472usOR5Ra33uAlPQYaxi3g==",
+  "version": "1.9.11",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/429402e7af2257dc45d48cfc38295af09b540a67/EWFtools-Setup.exe",
+  "sha256": "f6425c58296a50869d93455e5383135a0367848426c8284f5010b5d83882ac87",
+  "sig": "v+0LN7S71bLDjHtGCFyvDH+9TxqcoHCqgaqHKXIcVjZbOcIKwHg1czBm3TGjR+RkGDJ1o/8KIMLvORXodo+RKQ==",
   "restart": true,
   "notes": {
-    "en": "Relight repairs a missing library in more cases, and shows the reason if it cannot.",
-    "pt": "O Relight conserta uma biblioteca faltando em mais casos e mostra o motivo se não conseguir."
+    "en": "When an error appears in Relight, Parallax or Smart Mask, you can now send it to support with one button.",
+    "pt": "Quando der erro no Relight, no Parallax ou no Smart Mask, agora dá para enviar ao suporte com um botão."
   },
   "previous": {
-    "version": "1.9.9",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/e9103c52ee4982113c101ccc77f79ca37419a429/EWFtools-Setup.exe",
-    "sha256": "041d2cb6ad916b8258c98c1d59ecfeae0f1ef80197bd3bec98bd648cb0757291",
-    "sig": "t8co1+Siz8EAgKz3M40HzgmXFC/MfyCqnlixMOzPmswqelvwFtuV05pR2D/wyVv6y4EyREEmB28WVCF6scAoYg=="
+    "version": "1.9.10",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/691fbc5b5255524fb01191af20671d173e2e3dc2/EWFtools-Setup.exe",
+    "sha256": "852122e8aca17c4672976ad2c757230e49d206f301ef49cf213aa1df991e15f1",
+    "sig": "95EzK6TAZAwEmpwD41iDl4tdJwdNxCBD1ttiiOEB6M/14FrJEn5OyBRSFIc3Rat472usOR5Ra33uAlPQYaxi3g=="
   }
 }
