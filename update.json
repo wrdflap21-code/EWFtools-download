@@ -1,17 +1,17 @@
 {
-  "version": "1.9.9",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/e9103c52ee4982113c101ccc77f79ca37419a429/EWFtools-Setup.exe",
-  "sha256": "041d2cb6ad916b8258c98c1d59ecfeae0f1ef80197bd3bec98bd648cb0757291",
-  "sig": "t8co1+Siz8EAgKz3M40HzgmXFC/MfyCqnlixMOzPmswqelvwFtuV05pR2D/wyVv6y4EyREEmB28WVCF6scAoYg==",
+  "version": "1.9.10",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/691fbc5b5255524fb01191af20671d173e2e3dc2/EWFtools-Setup.exe",
+  "sha256": "852122e8aca17c4672976ad2c757230e49d206f301ef49cf213aa1df991e15f1",
+  "sig": "95EzK6TAZAwEmpwD41iDl4tdJwdNxCBD1ttiiOEB6M/14FrJEn5OyBRSFIc3Rat472usOR5Ra33uAlPQYaxi3g==",
   "restart": true,
   "notes": {
-    "en": "Interpolation is faster with the same quality. Relight now repairs itself if a library is missing on your PC.",
-    "pt": "A Interpolação está mais rápida, com a mesma qualidade. O Relight agora se conserta sozinho se faltar uma biblioteca no seu PC."
+    "en": "Relight repairs a missing library in more cases, and shows the reason if it cannot.",
+    "pt": "O Relight conserta uma biblioteca faltando em mais casos e mostra o motivo se não conseguir."
   },
   "previous": {
-    "version": "1.9.8",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/9600bd88b01a5fc3306384c816ffb7fd0c379596/EWFtools-Setup.exe",
-    "sha256": "9d9300cbc03781b78ae1abfdac824a88a43d47be8e9f6d4e47451f6baf933196",
-    "sig": "8LpPend3ejlic/ewc8YRjrHDM5JmEC0xlngrDolDT8ZnJg6qmJkP6ZqS93KY3nJ47jLb0t07DR4Zc8e8mH4lfg=="
+    "version": "1.9.9",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/e9103c52ee4982113c101ccc77f79ca37419a429/EWFtools-Setup.exe",
+    "sha256": "041d2cb6ad916b8258c98c1d59ecfeae0f1ef80197bd3bec98bd648cb0757291",
+    "sig": "t8co1+Siz8EAgKz3M40HzgmXFC/MfyCqnlixMOzPmswqelvwFtuV05pR2D/wyVv6y4EyREEmB28WVCF6scAoYg=="
   }
 }
