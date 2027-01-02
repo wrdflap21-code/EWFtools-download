@@ -53,6 +53,12 @@ EWFtools is an After Effects panel made for anime editors. It cleans up a clip, 
 
 | Version | What changed |
 |---|---|
+| **1.9.11** | When an error appears in Relight, Parallax or Smart Mask, you can now send it to support with one button. |
+| **1.9.10** | Relight repairs a missing library in more cases, and shows the reason if it cannot. |
+| **1.9.9** | Interpolation is faster with the same quality. Relight now repairs itself if a library is missing on your PC. |
+| **1.9.8** | Relight, 3D Camera, Parallax and Smart Mask now show a timer while they work, and how long it took when they finish. |
+| **1.9.7** | Relight (Normal mode) on AMD Radeon cards is now much faster, with the same image quality. |
+| **1.9.6** | If the chosen layer changed (a Pre-compose, for example), the panel now warns you before starting instead of only at the end. A rendered composition now keeps the same length as the original layer. |
 | **1.9.5** | The Buy a key button in the panel and in the installer now opens the EWFtools page, right at the Free and Pro plans. |
 | **1.9.4** | When an error shows up you can send it to support with one click (your Discord @ is required). Fixes the 'too few frames' interpolation error. Updated graphics card list in Settings, now with GTX 1650 and 1660. |
 | **1.9.0** | **Relight** in Light mode is now free and runs on any PC. New Relight editor with a keyframe timeline, a speed graph, more light presets and over 100 shadow shapes, plus a 3D camera (Pro, uses the Parallax models). Normal mode is faster with the same quality. **Parallax** camera has keyframes. **Smart Mask** has a new window and is faster. **3D Depth** has a Video mode. Every result goes to a single folder that you choose, and a Windows notification tells you when a tool finishes. Without a key, only the free tools are shown. |
