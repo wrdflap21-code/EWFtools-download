@@ -1,17 +1,17 @@
 {
-  "version": "1.9.8",
-  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/9600bd88b01a5fc3306384c816ffb7fd0c379596/EWFtools-Setup.exe",
-  "sha256": "9d9300cbc03781b78ae1abfdac824a88a43d47be8e9f6d4e47451f6baf933196",
-  "sig": "8LpPend3ejlic/ewc8YRjrHDM5JmEC0xlngrDolDT8ZnJg6qmJkP6ZqS93KY3nJ47jLb0t07DR4Zc8e8mH4lfg==",
+  "version": "1.9.9",
+  "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/e9103c52ee4982113c101ccc77f79ca37419a429/EWFtools-Setup.exe",
+  "sha256": "041d2cb6ad916b8258c98c1d59ecfeae0f1ef80197bd3bec98bd648cb0757291",
+  "sig": "t8co1+Siz8EAgKz3M40HzgmXFC/MfyCqnlixMOzPmswqelvwFtuV05pR2D/wyVv6y4EyREEmB28WVCF6scAoYg==",
   "restart": true,
   "notes": {
-    "en": "Relight, 3D Camera, Parallax and Smart Mask now show a timer while they work, and how long it took when they finish.",
-    "pt": "Relight, 3D Camera, Parallax e Smart Mask agora mostram um relógio enquanto trabalham e, no fim, quanto demorou."
+    "en": "Interpolation is faster with the same quality. Relight now repairs itself if a library is missing on your PC.",
+    "pt": "A Interpolação está mais rápida, com a mesma qualidade. O Relight agora se conserta sozinho se faltar uma biblioteca no seu PC."
   },
   "previous": {
-    "version": "1.9.7",
-    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/425cc82fd1eead13175acbfeb1dab6b06f6a4a69/EWFtools-Setup.exe",
-    "sha256": "d453a94cb12c9113121d59478dfc3f79731bb972bebb02e70f68d1077a12af78",
-    "sig": "wgRmtNwO5CWwyDamzubbstbinDXr8+YN1zivyqdkO9r21WP84E3pQ2LRiQUECQnfcZ5qWCOLn3/HBzW9QnKezg=="
+    "version": "1.9.8",
+    "url": "https://raw.githubusercontent.com/wrdflap21-code/EWFtools-download/9600bd88b01a5fc3306384c816ffb7fd0c379596/EWFtools-Setup.exe",
+    "sha256": "9d9300cbc03781b78ae1abfdac824a88a43d47be8e9f6d4e47451f6baf933196",
+    "sig": "8LpPend3ejlic/ewc8YRjrHDM5JmEC0xlngrDolDT8ZnJg6qmJkP6ZqS93KY3nJ47jLb0t07DR4Zc8e8mH4lfg=="
   }
 }
